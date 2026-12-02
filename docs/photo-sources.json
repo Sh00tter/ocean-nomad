@@ -1,0 +1,14 @@
+{
+  "notice": "Illustrative Unsplash stock images. These do not depict Ocean Nomad, its rooms, its team or confirmed services. Replace with owner-approved photographs before launch. Unsplash license: https://unsplash.com/license",
+  "sources": {
+    "surf": "https://images.unsplash.com/photo-1502680390469-be75c86b636f",
+    "coast": "https://images.unsplash.com/photo-1455729552865-3658a5d39692",
+    "room": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+    "interior": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+    "yoga": "https://images.unsplash.com/photo-1506126613408-eca07ce68773",
+    "dunes": "https://images.unsplash.com/photo-1509316785289-025f5b846b35",
+    "coastline": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda",
+    "sunset": "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1",
+    "food": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38"
+  }
+}

@@ -1,0 +1,8 @@
+---
+import Mark from '../layout/Mark.astro';
+import { pathFor, type Lang } from '../../lib/routes';
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const fr = lang === 'fr';
+---
+<section class="booking-cta container"><Mark /><span class="eyebrow">{fr ? 'L’océan vous attend' : 'The ocean is calling'}</span><h2>{fr ? 'À vous d’écrire' : 'A little less ordinary.'}<br/><em>{fr ? 'la suite.' : 'A little more you.'}</em></h2><p>{fr ? 'Quelques dates, quelques envies. Commençons par là.' : 'A few dates. A few daydreams. Let’s start there.'}</p><a class="button" href={pathFor('book', lang)}>{fr ? 'Imaginer mon séjour' : 'Let’s plan your escape'}</a></section>
