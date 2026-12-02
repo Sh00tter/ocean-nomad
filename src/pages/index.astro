@@ -1,5 +1,6 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import HomePage from '../components/sections/HomePage.astro';
+import ExperienceMarquee from '../components/sections/ExperienceMarquee';
 ---
-<SiteLayout page="home" lang="en"><HomePage lang="en" /></SiteLayout>
+<SiteLayout page="home" lang="en"><HomePage lang="en"><ExperienceMarquee slot="gallery" lang="en" client:visible /></HomePage></SiteLayout>
