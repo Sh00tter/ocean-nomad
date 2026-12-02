@@ -1,0 +1,21 @@
+---
+import { pathFor, type Page, type Lang } from '../../lib/routes';
+interface Props { page: Page; lang: Lang; }
+const { page, lang } = Astro.props;
+---
+<nav class="language-switch" aria-label={lang === 'fr' ? 'Langue' : 'Language'}>
+  <a href={pathFor(page, 'en')} lang="en" hreflang="en" aria-current={lang === 'en' ? 'true' : undefined} data-language-link>EN</a>
+  <span aria-hidden="true">/</span>
+  <a href={pathFor(page, 'fr')} lang="fr" hreflang="fr" aria-current={lang === 'fr' ? 'true' : undefined} data-language-link>FR</a>
+</nav>
+<script>
+  // The allowlisted booking selections are retained when switching language.
+  import { validPackage, validRoom } from '../../data/catalog';
+  const query = new URLSearchParams(location.search);
+  const safe = new URLSearchParams();
+  if (validPackage(query.get('package'))) safe.set('package', query.get('package')!);
+  if (validRoom(query.get('room'))) safe.set('room', query.get('room')!);
+  document.querySelectorAll<HTMLAnchorElement>('[data-language-link]').forEach(link => {
+    if (safe.size) link.search = safe.toString();
+  });
+</script>
