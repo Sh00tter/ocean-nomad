@@ -15,6 +15,7 @@ const { page, lang } = Astro.props;
   const safe = new URLSearchParams();
   if (validPackage(query.get('package'))) safe.set('package', query.get('package')!);
   if (validRoom(query.get('room'))) safe.set('room', query.get('room')!);
+  if (['MAD', 'EUR', 'GBP'].includes(query.get('currency') || '')) safe.set('currency', query.get('currency')!);
   document.querySelectorAll<HTMLAnchorElement>('[data-language-link]').forEach(link => {
     if (safe.size) link.search = safe.toString();
   });

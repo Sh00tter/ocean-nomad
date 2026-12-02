@@ -1,9 +1,7 @@
+import routeMap from '../data/routes.json';
 export type Lang = 'en' | 'fr';
 export type Page = 'home' | 'accommodation' | 'surf' | 'activities' | 'about' | 'book';
-export const routes: Record<Lang, Record<Page, string>> = {
-  en: { home: '/', accommodation: '/accommodation', surf: '/surf', activities: '/activities', about: '/about', book: '/book' },
-  fr: { home: '/fr', accommodation: '/fr/hebergement', surf: '/fr/surf', activities: '/fr/activites', about: '/fr/a-propos', book: '/fr/reservation' },
-};
+export const routes: Record<Lang, Record<Page, string>> = routeMap;
 export const pages = Object.keys(routes.en) as Page[];
 export const pathFor = (page: Page, lang: Lang) => routes[lang][page];
 export function identifyPath(pathname: string): { page: Page; lang: Lang } | undefined {

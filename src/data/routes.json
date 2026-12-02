@@ -1,0 +1,4 @@
+{
+  "en": { "home": "/", "accommodation": "/accommodation", "surf": "/surf", "activities": "/activities", "about": "/about", "book": "/book" },
+  "fr": { "home": "/fr", "accommodation": "/fr/hebergement", "surf": "/fr/surf", "activities": "/fr/activites", "about": "/fr/a-propos", "book": "/fr/reservation" }
+}
