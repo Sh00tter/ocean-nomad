@@ -1,0 +1,75 @@
+# Ocean Nomad — next session handoff
+
+Saved on 3 December 2026, Africa/Casablanca.
+
+## Resume here
+
+The project is already implemented in `C:\Users\marouan\Documents\ocean nomad`. Continue in this repository; do not recreate the starter. Read the original requirements in [prompt.md](../prompt.md) and the setup guide in [README.md](../README.md).
+
+The user asked to save our work so we can continue tomorrow. There is no new feature request or unresolved code change pending. The next session should begin with the user reviewing the site and choosing the next changes.
+
+## What we built
+
+- Astro with the Node adapter, React islands, TypeScript, Tailwind CSS 4, self-hosted DM Sans and Instrument Serif, Lucide, Zod, sharp and optional Resend.
+- An editorial coastal design: ivory, ocean blue, sage, clay and brown; a surfing hero, asymmetrical photos, large serif headings and responsive layouts.
+- All 12 English/French public pages: Home, Accommodation, Surf, Activities, About and Book. See `src/data/routes.json` for the exact URLs.
+- Shared header/footer, mobile navigation, page-preserving language switches and a contact/WhatsApp control driven by configuration.
+- A CSS-animated experience gallery with pause, mobile scrolling and reduced-motion support; room lightboxes with keyboard controls and focus return; surf programme filters and quote-currency selection.
+- Booking, contact, newsletter and health API endpoints. Booking accepts validated room/programme links and optional session-storage preferences. It records enquiries and never confirms reservations automatically.
+- Strict validation, origin/content-type/method checks, bounded JSON payloads, honeypot, per-IP limits, process-local deduplication, escaped emails and optional Turnstile widgets with server verification.
+- Private, synced JSONL storage before success; saved enquiries survive email failure. A persistent disk is required in production.
+- Responsive hashed WebP generation, unique page metadata, canonical/hreflang tags, structured data, sitemap, robots and an EN/FR SEO map.
+- Production Node server with security headers, caching, real 404 responses and legacy `?lang=en/fr` redirects.
+
+## Run tomorrow
+
+Dependencies are already installed. From the project folder:
+
+```powershell
+npm run dev
+```
+
+Use the Local URL Astro prints. The last successful launch used **http://127.0.0.1:3001/** because another program occupied port 3000. That page was checked and returned HTTP 200. The process may not remain running between sessions; restart it if needed. Do not stop an unrelated process just to reclaim port 3000.
+
+For a production build preview:
+
+```powershell
+npm run build
+npm run preview
+```
+
+The production preview uses **http://127.0.0.1:3100/** and saves test requests under ignored `output/preview-data/`.
+
+## Checks already run
+
+- `npm run check`: 0 errors, warnings or hints.
+- `npm test`: successful production build and **26 passing tests**, 0 failures.
+- `npm audit --json`: **0 reported vulnerabilities**.
+- Image generation reused all 54 generated WebP files from 9 source photographs.
+- Production-browser checks passed for programme filtering/currency, keyboard lightbox, focus return, gallery pause/reduced motion, all 12 mobile layouts, blocked session storage, and actual booking/contact/newsletter form submissions. No browser page or console errors were observed.
+- Browser testing found a fast first click could arrive before hydration. Room galleries and programme filters now use `client:idle`; the animated gallery and relevant forms warm up near the viewport. The updated build was rechecked.
+
+These results are from the implementation session, not newly rerun for this documentation-only save. Details and verification limits are in [verification.md](verification.md). Local screenshots and browser QA code are in ignored `output/playwright/`.
+
+## What still needs the owner
+
+Business content is deliberately marked as provisional. Do not invent prices, facilities, testimonials, team biographies, exact location or service availability.
+
+- Actual villa/room/team/activity photographs and permission to publish them.
+- Verified room names, beds, capacity, amenities, prices, programme inclusions and booking terms. `room-1`, `room-2`, `first-wave`, `ocean-rhythm` and `nomad-soul-yoga` are demonstration entries.
+- Official phone/WhatsApp, email, exact address, founder/team story and genuine testimonials.
+- Approved privacy details, retention policy and newsletter/unsubscribe operations.
+- Domain, hosting account, persistent volume and optional Resend/Turnstile credentials.
+
+No live emails or real Turnstile challenges were verified without credentials. No hosting account was provisioned, site published, custom domain connected or DNS changed. Deployment is prepared, not completed. The development site remains noindex until configured with a real HTTPS domain.
+
+Read [content-needed.md](content-needed.md), [deployment.md](deployment.md), [security-and-operations.md](security-and-operations.md), and [seo-map.md](seo-map.md). `render.yaml` is a prepared paid Node-service/persistent-disk blueprint; importing it would provision resources. Sites Worker hosting does not meet the requested persistent Node filesystem design.
+
+## Git and working conventions
+
+- Git is initialized on `main`, with separate commits for phases 1–10. The last implementation/delivery commit before this handoff was `d938c86`.
+- The working tree was clean before saving this note. This handoff and its README link are committed locally as well.
+- `.env`, runtime records, dependencies, build output and QA artifacts are ignored. No remote backup or push was performed in this session.
+- Follow `prompt.md`: explain important decisions simply, retain the bilingual routes, use React only for interactive islands, avoid fabricated business claims, and commit completed changes.
+- Rate limits and deduplication last 15 minutes in one Node process and reset on restart; use one instance for the current JSONL design.
+- Rebuild after changing public environment variables. Never commit secrets or put private keys in `PUBLIC_` variables.

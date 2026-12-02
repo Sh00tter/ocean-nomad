@@ -2,6 +2,8 @@
 
 An editorial, bilingual surf camp and villa website for Imsouane, Morocco. Built with Astro, React islands, TypeScript, Tailwind CSS 4 and the Astro Node adapter. All 12 public pages are built as static HTML; only the API runs on demand.
 
+Continuing a previous session? Read the [saved handoff](docs/handoff.md) for completed work, verification and next steps.
+
 ## Start locally
 
 Node.js 22.23.4 or later is required; Node 24 LTS is recommended. From this folder:
