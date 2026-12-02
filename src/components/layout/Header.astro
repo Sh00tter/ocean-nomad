@@ -9,7 +9,7 @@ const navigation: Page[] = ['accommodation', 'surf', 'activities', 'about'];
 ---
 <a class="skip-link" href="#main">{lang === 'fr' ? 'Aller au contenu' : 'Skip to content'}</a>
 <header class="site-header container">
-  <a class="brand" href={pathFor('home', lang)} aria-label="Ocean Nomad · Home"><Mark class="brand-symbol" /><span class="brand-type">ocean nomad<small>Imsouane · Morocco</small></span></a>
+  <a class="brand" href={pathFor('home', lang)} aria-label={lang === 'fr' ? 'Ocean Nomad · Accueil' : 'Ocean Nomad · Home'}><Mark class="brand-symbol" /><span class="brand-type">ocean nomad<small>Imsouane · {lang === 'fr' ? 'Maroc' : 'Morocco'}</small></span></a>
   <nav class="desktop-nav" aria-label={lang === 'fr' ? 'Navigation principale' : 'Main navigation'}>{navigation.map(item => <a href={pathFor(item, lang)} aria-current={page === item ? 'page' : undefined}>{labels[lang][item]}</a>)}</nav>
   <div class="header-actions">
     <LanguageSwitcher page={page} lang={lang} />

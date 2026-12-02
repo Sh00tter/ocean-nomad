@@ -3,4 +3,4 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import HomePage from '../../components/sections/HomePage.astro';
 import ExperienceMarquee from '../../components/sections/ExperienceMarquee';
 ---
-<SiteLayout page="home" lang="fr"><HomePage lang="fr"><ExperienceMarquee slot="gallery" lang="fr" client:visible /></HomePage></SiteLayout>
+<SiteLayout page="home" lang="fr"><HomePage lang="fr"><ExperienceMarquee slot="gallery" lang="fr" client:visible={{rootMargin: '400px'}} /></HomePage></SiteLayout>

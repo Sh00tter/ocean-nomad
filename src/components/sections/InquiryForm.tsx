@@ -57,6 +57,7 @@ export default function InquiryForm({ lang, kind }: { lang: Lang; kind: 'booking
       const response = await fetch(`/api/${kind}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
       const result = await response.json();
       if (!response.ok) {
+        if (response.status === 409) requestId.current = '';
         const message = response.status === 429 ? (fr ? 'Trop de demandes. Veuillez patienter quelques minutes.' : 'Too many requests. Please wait a few minutes before trying again.') : (fr ? 'Vérifiez les champs et réessayez. Si le problème persiste, contactez-nous.' : 'Please check your details and try again. If this continues, contact us.');
         setStatus({ success: false, message });
         return;

@@ -13,7 +13,7 @@ const navigation: Page[] = ['home', 'accommodation', 'surf', 'activities', 'abou
   <div class="footer-top">
     <div><a class="brand" href={pathFor('home', lang)}><Mark class="brand-symbol" /><span class="brand-type">ocean nomad<small>Imsouane · Morocco</small></span></a><p>{fr ? 'Des vagues, du lien et le temps de vivre.' : 'For the waves, the people, and the in-between.'}</p>{contactEmail && <p><a href={`mailto:${contactEmail}`}>{contactEmail}</a></p>}{whatsappUrl && <p><a href={whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp</a></p>}</div>
     <nav class="footer-links" aria-label={fr ? 'Pied de page' : 'Footer navigation'}>{navigation.map(page => <a href={pathFor(page, lang)}>{labels[lang][page]}</a>)}</nav>
-    <div class="footer-newsletter"><h3>{fr ? 'Un peu d’océan dans votre boîte mail.' : 'A little ocean in your inbox.'}</h3><Newsletter lang={lang} client:visible /></div>
+    <div class="footer-newsletter"><h3>{fr ? 'Un peu d’océan dans votre boîte mail.' : 'A little ocean in your inbox.'}</h3><Newsletter lang={lang} client:visible={{rootMargin: '400px'}} /></div>
   </div>
   <div class="footer-wordmark" aria-hidden="true">ocean nomad</div>
   <div class="footer-bottom"><span>© {new Date().getUTCFullYear()} Ocean Nomad</span><span>{fr ? 'Photos d’illustration · Détails du séjour à confirmer' : 'Illustrative photography · Stay details to be confirmed'}</span><a href={`${pathFor('about', lang)}#privacy`}>{fr ? 'Confidentialité' : 'Privacy & your data'}</a></div>

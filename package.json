@@ -13,7 +13,8 @@
     "prebuild": "npm run images",
     "build": "astro build",
     "start": "node --env-file-if-exists=.env scripts/start.mjs",
-    "preview": "node --env-file-if-exists=.env scripts/start.mjs",
+    "preview": "node --env-file-if-exists=.env scripts/preview.mjs",
+    "pretest": "npm run build",
     "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
