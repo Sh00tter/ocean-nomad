@@ -43,6 +43,7 @@ For production preview, run `npm run build` before `npm run preview`. The previe
 
 - Six English and six French pages, page-preserving language links, legacy `?lang=` redirects, real 404 responses.
 - An editorial homepage, responsive local images, CSS-driven moving gallery, keyboard-accessible room lightboxes and programme filters.
+- Five villa rooms with 24 owner-supplied photographs, an animated room selector, swipeable galleries and a homepage room preview. Room descriptions cover visible details; rates and guest limits remain on enquiry.
 - Booking selections from validated query parameters; optional session storage contains only room/programme preferences, never guest information.
 - Live bilingual stay summaries, date-picker limits matching server validation, accessible field feedback and safe retries after interrupted submissions.
 - Booking, contact and newsletter JSON endpoints with validation, origin checks, bounded payloads, honeypot, rate limiting and process-local deduplication.
@@ -50,7 +51,7 @@ For production preview, run `npm run build` before `npm run preview`. The previe
 - Optional Cloudflare Turnstile with mounted widgets and matching server verification.
 - Page-specific metadata, canonical/hreflang tags, sitemap, robots, social previews and minimal verified structured data.
 
-The public content is an honest development version: stock photography and sample room/programme concepts are marked. No real prices, facilities, team biographies or reviews were invented. The site stays `noindex` until `PUBLIC_SITE_URL` is a real HTTPS domain.
+The room photographs were supplied by the owner and show the villa. Surf/activity stock imagery and sample programmes remain marked. No prices, occupancy limits, unverified facilities, team biographies or reviews were invented. The site stays `noindex` until `PUBLIC_SITE_URL` is a real HTTPS domain.
 
 ## Where to edit
 

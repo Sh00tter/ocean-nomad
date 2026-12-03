@@ -1,0 +1,16 @@
+---
+import Photo from '../Photo.astro';
+import { rooms, photos } from '../../data/catalog';
+import { pathFor, type Lang } from '../../lib/routes';
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const fr = lang === 'fr';
+---
+<section class="container section stay-preview" aria-labelledby="stay-preview-heading">
+  <div class="section-heading"><div><span class="eyebrow">{fr ? 'Entrez, vous êtes chez vous' : 'A little look around'}</span><h2 id="stay-preview-heading">{fr ? 'À chaque chambre, ' : 'Five rooms. '}<em>{fr ? 'son rythme.' : 'Your rhythm.'}</em></h2></div><a class="text-link" href={`${pathFor('accommodation', lang)}#rooms`}>{fr ? 'Explorer les chambres' : 'Step inside the villa'} ↗</a></div>
+  <div class="stay-preview-rooms">{rooms.map((room, index) => <a class="stay-preview-room" href={`${pathFor('accommodation', lang)}#${room.id}`}>
+    <div class="stay-preview-photo"><Photo name={room.images[0]} alt={photos[room.images[0]].alt[lang]} sizes="(max-width: 760px) 65vw, 20vw" /><span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span></div>
+    <h3>{room.name[lang]} <span aria-hidden="true">↗</span></h3>
+    <p>{room.features[0]?.[lang]}</p>
+  </a>)}</div>
+</section>

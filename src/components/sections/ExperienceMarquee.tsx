@@ -8,7 +8,7 @@ export default function ExperienceMarquee({ lang }: { lang: Lang }) {
   const [paused, setPaused] = useState(false);
   const frames = [
     { image: 'surf', label: fr ? 'Suivre la vague' : 'Follow the wave', href: pathFor('surf', lang), wide: true },
-    { image: 'interior', label: fr ? 'L’esprit villa' : 'Villa state of mind', href: pathFor('accommodation', lang) },
+    { image: 'villa-room-3-01', label: fr ? 'L’esprit villa' : 'Villa state of mind', href: pathFor('accommodation', lang), actual: true },
     { image: 'dunes', label: 'Sandboarding', href: `${pathFor('activities', lang)}#sandboarding` },
     { image: 'dunes', label: fr ? 'L’envie d’aventure' : 'A little adventure', href: `${pathFor('activities', lang)}#quad-adventures`, wide: true },
     { image: 'yoga', label: fr ? 'Le temps de respirer' : 'A moment to breathe', href: `${pathFor('activities', lang)}#yoga`, wide: true },
@@ -21,9 +21,9 @@ export default function ExperienceMarquee({ lang }: { lang: Lang }) {
     <div className="marquee-viewport"><div className={`marquee-track${paused ? ' paused' : ''}`}>
       {[false, true].map(duplicate => <div className="marquee-group" key={String(duplicate)} aria-hidden={duplicate || undefined} inert={duplicate || undefined}>{frames.map(frame => {
         const image = imageFor(frame.image);
-        return <a key={frame.image} className={`marquee-photo${frame.wide ? ' landscape' : ''}`} href={frame.href} tabIndex={duplicate ? -1 : undefined} aria-label={frame.label}><img src={image.src} srcSet={image.srcSet} sizes={frame.wide ? '(max-width: 760px) 75vw, 420px' : '(max-width: 760px) 75vw, 290px'} width={image.width} height={image.height} alt={`${frame.label} · ${fr ? 'photo d’illustration' : 'illustrative photo'}`} loading="lazy" decoding="async" /><span>{frame.label}</span></a>;
+        return <a key={frame.href} className={`marquee-photo${frame.wide ? ' landscape' : ''}`} href={frame.href} tabIndex={duplicate ? -1 : undefined} aria-label={frame.label}><img src={image.src} srcSet={image.srcSet} sizes={frame.wide ? '(max-width: 760px) 75vw, 420px' : '(max-width: 760px) 75vw, 290px'} width={image.width} height={image.height} alt={`${frame.label}${frame.actual ? '' : ` · ${fr ? 'photo d’illustration' : 'illustrative photo'}`}`} loading="lazy" decoding="async" /><span>{frame.label}</span></a>;
       })}</div>)}
     </div></div>
-    <p className="marquee-caption container">{fr ? 'Images d’inspiration. Activités et prestations à confirmer pour vos dates.' : 'An inspiration board. Activities and services are to be confirmed for your dates.'}</p>
+    <p className="marquee-caption container">{fr ? 'Photos réelles de la villa et images d’inspiration pour les activités. Prestations à confirmer pour vos dates.' : 'Actual villa photography alongside activity inspiration. Services are to be confirmed for your dates.'}</p>
   </section>;
 }

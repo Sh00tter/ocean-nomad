@@ -40,7 +40,7 @@ Every public page has one H1, unique metadata, a canonical URL, EN/FR/x-default 
 - Internal links: /book; /surf; /about
 - Current title / description / H1: none (new project)
 - Proposed title: Surf Villa & Accommodation in Imsouane | Ocean Nomad
-- Proposed description: Explore the Ocean Nomad villa concept in Imsouane. Ask about room options, availability and the details that matter for your Morocco surf stay.
+- Proposed description: Step inside Ocean Nomad’s five villa rooms in Imsouane. Browse real photographs, explore the shared and balcony rooms, and enquire about your stay.
 - Proposed H1: A slower kind of stay.
 
 ### EN /surf
@@ -106,7 +106,7 @@ Every public page has one H1, unique metadata, a canonical URL, EN/FR/x-default 
 - Internal links: /fr/reservation; /fr/surf; /fr/a-propos
 - Current title / description / H1: none (new project)
 - Proposed title: Villa Surf et Hébergement à Imsouane | Ocean Nomad
-- Proposed description: Découvrez le projet de villa Ocean Nomad à Imsouane. Renseignez-vous sur les chambres, les disponibilités et les détails de votre séjour surf au Maroc.
+- Proposed description: Entrez dans les cinq chambres de la villa Ocean Nomad à Imsouane. Découvrez les photos, le dortoir et la chambre avec balcon, puis préparez votre séjour.
 - Proposed H1: Le goût de prendre son temps.
 
 ### FR /fr/surf

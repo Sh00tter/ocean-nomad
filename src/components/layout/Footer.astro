@@ -16,5 +16,5 @@ const navigation: Page[] = ['home', 'accommodation', 'surf', 'activities', 'abou
     <div class="footer-newsletter"><h3>{fr ? 'Un peu d’océan dans votre boîte mail.' : 'A little ocean in your inbox.'}</h3><Newsletter lang={lang} client:visible={{rootMargin: '400px'}} /></div>
   </div>
   <div class="footer-wordmark" aria-hidden="true">ocean nomad</div>
-  <div class="footer-bottom"><span>© {new Date().getUTCFullYear()} Ocean Nomad</span><span>{fr ? 'Photos d’illustration · Détails du séjour à confirmer' : 'Illustrative photography · Stay details to be confirmed'}</span><a href={`${pathFor('about', lang)}#privacy`}>{fr ? 'Confidentialité' : 'Privacy & your data'}</a></div>
+  <div class="footer-bottom"><span>© {new Date().getUTCFullYear()} Ocean Nomad</span><span>{fr ? 'Photos de la villa · Inspirations surf et activités' : 'Villa photography · Surf & activity inspiration'}</span><a href={`${pathFor('about', lang)}#privacy`}>{fr ? 'Confidentialité' : 'Privacy & your data'}</a></div>
 </div></footer>

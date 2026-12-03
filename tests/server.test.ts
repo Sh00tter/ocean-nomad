@@ -6,6 +6,8 @@ import { startTestServer } from './server-helper';
 import { booking } from './fixtures';
 import { pages, pathFor } from '../src/lib/routes';
 import { metadata } from '../src/data/site';
+import { rooms } from '../src/data/catalog';
+import { imageFor } from '../src/lib/images';
 let server: Awaited<ReturnType<typeof startTestServer>>;
 let builtOrigin: string;
 const headers = { Origin: 'http://localhost:3000', 'Content-Type': 'application/json' };
@@ -37,6 +39,10 @@ test('all 12 public pages serve static bilingual HTML with unique SEO and recipr
     titles.add(title);
     descriptions.add(html.match(/<meta name="description" content="(.*?)"/)?.[1]);
     for (const image of html.matchAll(/<img\s[^>]+>/g)) { assert.match(image[0], /width="\d+"/); assert.match(image[0], /height="\d+"/); assert.match(image[0], /loading="(?:lazy|eager)"/); }
+    if (page === 'accommodation') for (const room of rooms) {
+      assert.ok(html.includes(`id="${room.id}"`), `Room ${room.id} is absent from initial HTML`);
+      assert.ok(html.includes(imageFor(room.images[0]).src), `Room ${room.id} photograph is absent from initial HTML`);
+    }
   }
   assert.equal(titles.size, 12);
   assert.equal(descriptions.size, 12);
@@ -93,7 +99,7 @@ test('booking rejects invalid IDs, oversized payloads and honeypots before persi
   assert.equal((await post('booking', { padding: 'x'.repeat(20000) })).status, 413);
   assert.equal((await post('booking', booking({ website: 'bot-site' }))).status, 400);
 });
-const validBooking = booking();
+const validBooking = booking({ roomId: 'room-5' });
 test('valid booking and duplicate return one saved record and never confirm a reservation', async () => {
   const first = await post('booking', validBooking);
   assert.equal(first.status, 201);

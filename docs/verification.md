@@ -2,6 +2,21 @@
 
 Verified locally on 3 December 2026 (Africa/Casablanca). Dependency installation and the first design checks began on 2 December. Environment: Windows PowerShell, Node 24.13.0, npm 11.6.2.
 
+## Villa-room photographs and animation follow-up
+
+Verified on 3 December 2026 after importing 24 owner-supplied photos from five room folders:
+
+- Inspected contact sheets for all 41 source images and selected 24 room, detail, bathroom and balcony views. Source files were copied without modification. Capacities, rates and private/shared bathroom arrangements were not inferred.
+- `npm run check`: catalogue validation and Astro/TypeScript diagnostics passed without errors, warnings or hints.
+- `npm test`: successful production build, 34 passing tests, 0 failures. After the final mobile-tab visibility change, rebuilt and reran `npx tsx --test tests/*.test.ts`: all 34 passed. Route tests now check every room and cover photo in initial HTML, and the persisted booking test uses the added `room-5` ID.
+- `npm run images`: 111 new outputs were generated on first import; subsequent builds reused all 165 WebP outputs from 33 source photographs.
+- Playwright passed against the development server and the final production preview with its normal CSP: five room tabs and correct photo sets; photo-specific EN/FR descriptions; three visible detail lines per room; matching enquiry links; keyboard tab wrapping/Home; photo arrows/thumbnails/wrapping; full-screen navigation/Escape/focus return; retained selected room in language links and homepage deep links.
+- A mobile browser context with touch enabled passed gallery swipes using dispatched touch events, tap controls, French copy, booking-summary preference, horizontal overflow checks and active-tab visibility. Reduced-motion emulation disabled photo animation.
+- A JavaScript-disabled production context displayed all five rooms and 24 native image links. An initial fallback issue with Tailwind's important hidden rule was fixed and rechecked under the production CSP.
+- Desktop and French mobile screenshots were inspected. No browser page or console errors occurred in the successful production check. `git diff --check` passed. No dependencies changed.
+
+Ignored artifacts are in `output/room-review/` and `output/playwright/villa-checks.js`, `villa-rooms-desktop.png`, `villa-rooms-fr-mobile.png`, `villa-preview-fr-mobile.png`. These checks do not establish live availability, pricing or a deployed business launch.
+
 ## Catalogue follow-up
 
 Reverified on 3 December 2026 after moving the room/programme catalogue into JSON and connecting optional approved details and per-photo descriptions:

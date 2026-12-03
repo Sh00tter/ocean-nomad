@@ -6,9 +6,22 @@ Saved on 3 December 2026, Africa/Casablanca.
 
 The project is already implemented in `C:\Users\marouan\Documents\ocean nomad`. Continue in this repository; do not recreate the starter. Read the original requirements in [prompt.md](../prompt.md) and the setup guide in [README.md](../README.md).
 
-The user subsequently asked to check the project and continue coding. Booking-form improvements and preparation for the real content catalogue are complete and verified. Continue in this checkout; the remaining launch work still requires verified owner content and hosting configuration.
+The latest user request was to add villa-room photographs from the Desktop to the Stay section, with short details and animation. This is complete: five rooms, 24 selected photographs, an animated room selector/gallery and a homepage preview. Continue in this checkout; the development server requested by the user is running at `http://127.0.0.1:3000/` unless it has been stopped since this handoff.
 
-## Latest follow-up: real-content catalogue
+## Latest follow-up: villa photographs and room browsing
+
+- Found 41 photographs in `Desktop/rooms villa`, grouped into `room1 dortoir`, `room2`, `romm3`, `room4` and `room5  with balcon`. Inspected all five sets and copied 24 selected pictures into `public/images/rooms/`. Desktop originals were not modified. The source-to-asset mapping is in [photo-sources.json](photo-sources.json).
+- `room-1` through `room-5` now contain the actual room photos and bilingual descriptions of visible details. Names are descriptive labels: shared, cosy, sunlit, double/single and balcony rooms. Capacity, rates and private-bathroom arrangements were not inferred; numeric capacity and pricing remain `null`.
+- `RoomShowcase.tsx` provides five accessible room tabs, keyboard navigation, room hash links and matching language-switch hashes. The active tab stays visible in the mobile scroll strip.
+- `RoomGallery.tsx` provides animated image changes, hover zoom, thumbnails, previous/next controls, photo counts, touch swipes and keyboard/full-screen viewing with focus return. Reduced motion is respected. A no-JavaScript fallback exposes all rooms and 24 photo links; its CSS deliberately overrides Tailwind's hidden rule inside the base layer.
+- `StayPreview.astro` adds five photo links on the homepage. The villa preview and marquee also use the supplied photographs. Stay copy, booking notes, footer captions, accommodation metadata and the SEO map reflect the actual room photos.
+- Image generation added 111 responsive WebP files; subsequent runs reuse all 165 outputs from 33 sources. The site continues to use stock inspiration imagery outside the room content.
+- Verification: production build succeeded; all 34 tests passed, including initial HTML containing every room and its cover photo and a booking submission using `room-5`. Browser QA passed against both development and the production server with enforced CSP: all five room sets, photo captions/details, tab/keyboard wrapping, arrows/thumbnails, lightbox/focus, emulated touch swipe, mobile EN/FR links/summary, reduced motion and no-JavaScript fallback. No browser errors were observed.
+- Ignored review artifacts: `output/room-review/` contains contact sheets, the source index and import scripts. `output/playwright/villa-checks.js`, `villa-rooms-desktop.png`, `villa-rooms-fr-mobile.png` and `villa-preview-fr-mobile.png` record browser QA. The temporary production preview was stopped after checking; keep the user's development server running.
+
+Remaining business information is listed in [content-needed.md](content-needed.md). Surf programmes and their inclusions remain provisional. No hosting, real prices, occupancy limits, live email or Turnstile setup was added.
+
+## Earlier follow-up: real-content catalogue
 
 - Room/programme details and room-gallery photo descriptions now live in `src/data/catalog.json`. Pages, booking choices, the stay summary and API allowlists share its stable IDs.
 - Added optional verified capacities, room features, programme durations/inclusions and MAD amounts with mandatory bilingual price explanations. Approval flags control display of these additional facts. All five current entries remain demonstrations, with no actual prices or capacities entered.

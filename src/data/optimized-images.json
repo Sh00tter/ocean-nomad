@@ -259,5 +259,569 @@
         "src": "/images/optimized/yoga-9a207a2327a9-1800.webp"
       }
     ]
+  },
+  "villa-room-1-01": {
+    "src": "/images/optimized/villa-room-1-01-fa45546bebe8-1280.webp",
+    "srcSet": "/images/optimized/villa-room-1-01-fa45546bebe8-320.webp 320w, /images/optimized/villa-room-1-01-fa45546bebe8-640.webp 640w, /images/optimized/villa-room-1-01-fa45546bebe8-960.webp 960w, /images/optimized/villa-room-1-01-fa45546bebe8-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-1-01-fa45546bebe8-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-1-01-fa45546bebe8-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-1-01-fa45546bebe8-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-1-01-fa45546bebe8-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-1-01-fa45546bebe8-1280.webp"
+      }
+    ]
+  },
+  "villa-room-1-02": {
+    "src": "/images/optimized/villa-room-1-02-2a989e441bb9-1280.webp",
+    "srcSet": "/images/optimized/villa-room-1-02-2a989e441bb9-320.webp 320w, /images/optimized/villa-room-1-02-2a989e441bb9-640.webp 640w, /images/optimized/villa-room-1-02-2a989e441bb9-960.webp 960w, /images/optimized/villa-room-1-02-2a989e441bb9-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-1-02-2a989e441bb9-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-1-02-2a989e441bb9-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-1-02-2a989e441bb9-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-1-02-2a989e441bb9-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-1-02-2a989e441bb9-1280.webp"
+      }
+    ]
+  },
+  "villa-room-1-03": {
+    "src": "/images/optimized/villa-room-1-03-006fccf5dcee-1280.webp",
+    "srcSet": "/images/optimized/villa-room-1-03-006fccf5dcee-320.webp 320w, /images/optimized/villa-room-1-03-006fccf5dcee-640.webp 640w, /images/optimized/villa-room-1-03-006fccf5dcee-960.webp 960w, /images/optimized/villa-room-1-03-006fccf5dcee-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-1-03-006fccf5dcee-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-1-03-006fccf5dcee-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-1-03-006fccf5dcee-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-1-03-006fccf5dcee-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-1-03-006fccf5dcee-1280.webp"
+      }
+    ]
+  },
+  "villa-room-1-04": {
+    "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-1280.webp",
+    "srcSet": "/images/optimized/villa-room-1-04-7f45a5eb61f3-320.webp 320w, /images/optimized/villa-room-1-04-7f45a5eb61f3-640.webp 640w, /images/optimized/villa-room-1-04-7f45a5eb61f3-960.webp 960w, /images/optimized/villa-room-1-04-7f45a5eb61f3-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-1-04-7f45a5eb61f3-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-1280.webp"
+      }
+    ]
+  },
+  "villa-room-1-05": {
+    "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-1280.webp",
+    "srcSet": "/images/optimized/villa-room-1-05-cc897a02a3a4-320.webp 320w, /images/optimized/villa-room-1-05-cc897a02a3a4-640.webp 640w, /images/optimized/villa-room-1-05-cc897a02a3a4-960.webp 960w, /images/optimized/villa-room-1-05-cc897a02a3a4-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-1-05-cc897a02a3a4-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-1280.webp"
+      }
+    ]
+  },
+  "villa-room-2-01": {
+    "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-1280.webp",
+    "srcSet": "/images/optimized/villa-room-2-01-c13b8b7ee842-320.webp 320w, /images/optimized/villa-room-2-01-c13b8b7ee842-640.webp 640w, /images/optimized/villa-room-2-01-c13b8b7ee842-960.webp 960w, /images/optimized/villa-room-2-01-c13b8b7ee842-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-2-01-c13b8b7ee842-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-1280.webp"
+      }
+    ]
+  },
+  "villa-room-2-02": {
+    "src": "/images/optimized/villa-room-2-02-863847a827f4-1280.webp",
+    "srcSet": "/images/optimized/villa-room-2-02-863847a827f4-320.webp 320w, /images/optimized/villa-room-2-02-863847a827f4-640.webp 640w, /images/optimized/villa-room-2-02-863847a827f4-960.webp 960w, /images/optimized/villa-room-2-02-863847a827f4-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-2-02-863847a827f4-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-2-02-863847a827f4-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-2-02-863847a827f4-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-2-02-863847a827f4-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-2-02-863847a827f4-1280.webp"
+      }
+    ]
+  },
+  "villa-room-2-03": {
+    "src": "/images/optimized/villa-room-2-03-27e296f607bb-1280.webp",
+    "srcSet": "/images/optimized/villa-room-2-03-27e296f607bb-320.webp 320w, /images/optimized/villa-room-2-03-27e296f607bb-640.webp 640w, /images/optimized/villa-room-2-03-27e296f607bb-960.webp 960w, /images/optimized/villa-room-2-03-27e296f607bb-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-2-03-27e296f607bb-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-2-03-27e296f607bb-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-2-03-27e296f607bb-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-2-03-27e296f607bb-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-2-03-27e296f607bb-1280.webp"
+      }
+    ]
+  },
+  "villa-room-2-04": {
+    "src": "/images/optimized/villa-room-2-04-2901af59156f-1280.webp",
+    "srcSet": "/images/optimized/villa-room-2-04-2901af59156f-320.webp 320w, /images/optimized/villa-room-2-04-2901af59156f-640.webp 640w, /images/optimized/villa-room-2-04-2901af59156f-960.webp 960w, /images/optimized/villa-room-2-04-2901af59156f-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-2-04-2901af59156f-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-2-04-2901af59156f-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-2-04-2901af59156f-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-2-04-2901af59156f-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-2-04-2901af59156f-1280.webp"
+      }
+    ]
+  },
+  "villa-room-2-05": {
+    "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-1280.webp",
+    "srcSet": "/images/optimized/villa-room-2-05-c4cf8cea2763-320.webp 320w, /images/optimized/villa-room-2-05-c4cf8cea2763-640.webp 640w, /images/optimized/villa-room-2-05-c4cf8cea2763-960.webp 960w, /images/optimized/villa-room-2-05-c4cf8cea2763-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-2-05-c4cf8cea2763-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-1280.webp"
+      }
+    ]
+  },
+  "villa-room-3-01": {
+    "src": "/images/optimized/villa-room-3-01-134a4fb264a7-960.webp",
+    "srcSet": "/images/optimized/villa-room-3-01-134a4fb264a7-320.webp 320w, /images/optimized/villa-room-3-01-134a4fb264a7-640.webp 640w, /images/optimized/villa-room-3-01-134a4fb264a7-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-3-01-134a4fb264a7-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-3-01-134a4fb264a7-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-3-01-134a4fb264a7-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-3-01-134a4fb264a7-960.webp"
+      }
+    ]
+  },
+  "villa-room-3-02": {
+    "src": "/images/optimized/villa-room-3-02-ac0558c3b0b0-960.webp",
+    "srcSet": "/images/optimized/villa-room-3-02-ac0558c3b0b0-320.webp 320w, /images/optimized/villa-room-3-02-ac0558c3b0b0-640.webp 640w, /images/optimized/villa-room-3-02-ac0558c3b0b0-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-3-02-ac0558c3b0b0-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-3-02-ac0558c3b0b0-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-3-02-ac0558c3b0b0-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-3-02-ac0558c3b0b0-960.webp"
+      }
+    ]
+  },
+  "villa-room-3-03": {
+    "src": "/images/optimized/villa-room-3-03-981ec8358e07-960.webp",
+    "srcSet": "/images/optimized/villa-room-3-03-981ec8358e07-320.webp 320w, /images/optimized/villa-room-3-03-981ec8358e07-640.webp 640w, /images/optimized/villa-room-3-03-981ec8358e07-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-3-03-981ec8358e07-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-3-03-981ec8358e07-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-3-03-981ec8358e07-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-3-03-981ec8358e07-960.webp"
+      }
+    ]
+  },
+  "villa-room-3-04": {
+    "src": "/images/optimized/villa-room-3-04-6b0a35485a65-960.webp",
+    "srcSet": "/images/optimized/villa-room-3-04-6b0a35485a65-320.webp 320w, /images/optimized/villa-room-3-04-6b0a35485a65-640.webp 640w, /images/optimized/villa-room-3-04-6b0a35485a65-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-3-04-6b0a35485a65-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-3-04-6b0a35485a65-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-3-04-6b0a35485a65-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-3-04-6b0a35485a65-960.webp"
+      }
+    ]
+  },
+  "villa-room-4-01": {
+    "src": "/images/optimized/villa-room-4-01-66e99af0ebe6-960.webp",
+    "srcSet": "/images/optimized/villa-room-4-01-66e99af0ebe6-320.webp 320w, /images/optimized/villa-room-4-01-66e99af0ebe6-640.webp 640w, /images/optimized/villa-room-4-01-66e99af0ebe6-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-4-01-66e99af0ebe6-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-4-01-66e99af0ebe6-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-4-01-66e99af0ebe6-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-4-01-66e99af0ebe6-960.webp"
+      }
+    ]
+  },
+  "villa-room-4-02": {
+    "src": "/images/optimized/villa-room-4-02-3e060bc4de06-960.webp",
+    "srcSet": "/images/optimized/villa-room-4-02-3e060bc4de06-320.webp 320w, /images/optimized/villa-room-4-02-3e060bc4de06-640.webp 640w, /images/optimized/villa-room-4-02-3e060bc4de06-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-4-02-3e060bc4de06-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-4-02-3e060bc4de06-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-4-02-3e060bc4de06-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-4-02-3e060bc4de06-960.webp"
+      }
+    ]
+  },
+  "villa-room-4-03": {
+    "src": "/images/optimized/villa-room-4-03-328f5bc970d4-960.webp",
+    "srcSet": "/images/optimized/villa-room-4-03-328f5bc970d4-320.webp 320w, /images/optimized/villa-room-4-03-328f5bc970d4-640.webp 640w, /images/optimized/villa-room-4-03-328f5bc970d4-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-4-03-328f5bc970d4-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-4-03-328f5bc970d4-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-4-03-328f5bc970d4-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-4-03-328f5bc970d4-960.webp"
+      }
+    ]
+  },
+  "villa-room-4-04": {
+    "src": "/images/optimized/villa-room-4-04-dee37300d024-960.webp",
+    "srcSet": "/images/optimized/villa-room-4-04-dee37300d024-320.webp 320w, /images/optimized/villa-room-4-04-dee37300d024-640.webp 640w, /images/optimized/villa-room-4-04-dee37300d024-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-4-04-dee37300d024-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-4-04-dee37300d024-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-4-04-dee37300d024-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-4-04-dee37300d024-960.webp"
+      }
+    ]
+  },
+  "villa-room-4-05": {
+    "src": "/images/optimized/villa-room-4-05-133c892ec0c5-960.webp",
+    "srcSet": "/images/optimized/villa-room-4-05-133c892ec0c5-320.webp 320w, /images/optimized/villa-room-4-05-133c892ec0c5-640.webp 640w, /images/optimized/villa-room-4-05-133c892ec0c5-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-4-05-133c892ec0c5-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-4-05-133c892ec0c5-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-4-05-133c892ec0c5-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-4-05-133c892ec0c5-960.webp"
+      }
+    ]
+  },
+  "villa-room-5-01": {
+    "src": "/images/optimized/villa-room-5-01-ed8be8409195-1280.webp",
+    "srcSet": "/images/optimized/villa-room-5-01-ed8be8409195-320.webp 320w, /images/optimized/villa-room-5-01-ed8be8409195-640.webp 640w, /images/optimized/villa-room-5-01-ed8be8409195-960.webp 960w, /images/optimized/villa-room-5-01-ed8be8409195-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-5-01-ed8be8409195-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-5-01-ed8be8409195-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-5-01-ed8be8409195-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-5-01-ed8be8409195-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-5-01-ed8be8409195-1280.webp"
+      }
+    ]
+  },
+  "villa-room-5-02": {
+    "src": "/images/optimized/villa-room-5-02-611c3a5550e1-1280.webp",
+    "srcSet": "/images/optimized/villa-room-5-02-611c3a5550e1-320.webp 320w, /images/optimized/villa-room-5-02-611c3a5550e1-640.webp 640w, /images/optimized/villa-room-5-02-611c3a5550e1-960.webp 960w, /images/optimized/villa-room-5-02-611c3a5550e1-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-5-02-611c3a5550e1-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-5-02-611c3a5550e1-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-5-02-611c3a5550e1-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-5-02-611c3a5550e1-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-5-02-611c3a5550e1-1280.webp"
+      }
+    ]
+  },
+  "villa-room-5-03": {
+    "src": "/images/optimized/villa-room-5-03-98b7298ecc16-1280.webp",
+    "srcSet": "/images/optimized/villa-room-5-03-98b7298ecc16-320.webp 320w, /images/optimized/villa-room-5-03-98b7298ecc16-640.webp 640w, /images/optimized/villa-room-5-03-98b7298ecc16-960.webp 960w, /images/optimized/villa-room-5-03-98b7298ecc16-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-5-03-98b7298ecc16-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-5-03-98b7298ecc16-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-5-03-98b7298ecc16-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-5-03-98b7298ecc16-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-5-03-98b7298ecc16-1280.webp"
+      }
+    ]
+  },
+  "villa-room-5-04": {
+    "src": "/images/optimized/villa-room-5-04-61fb45835f34-1280.webp",
+    "srcSet": "/images/optimized/villa-room-5-04-61fb45835f34-320.webp 320w, /images/optimized/villa-room-5-04-61fb45835f34-640.webp 640w, /images/optimized/villa-room-5-04-61fb45835f34-960.webp 960w, /images/optimized/villa-room-5-04-61fb45835f34-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-5-04-61fb45835f34-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-5-04-61fb45835f34-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-5-04-61fb45835f34-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-5-04-61fb45835f34-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-5-04-61fb45835f34-1280.webp"
+      }
+    ]
+  },
+  "villa-room-5-05": {
+    "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-1280.webp",
+    "srcSet": "/images/optimized/villa-room-5-05-d3c0ee3a315b-320.webp 320w, /images/optimized/villa-room-5-05-d3c0ee3a315b-640.webp 640w, /images/optimized/villa-room-5-05-d3c0ee3a315b-960.webp 960w, /images/optimized/villa-room-5-05-d3c0ee3a315b-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/villa-room-5-05-d3c0ee3a315b-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-1280.webp"
+      }
+    ]
   }
 }

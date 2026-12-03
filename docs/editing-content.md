@@ -1,8 +1,8 @@
 # Adding the real room and surf catalogue
 
-Edit [src/data/catalog.json](../src/data/catalog.json) for room names, descriptions, capacities, features, programme durations, inclusions, prices and room-gallery photo descriptions. English and French versions belong together in the same entry. The catalogue currently contains demonstration concepts, with no approved capacities, services or prices.
+Edit [src/data/catalog.json](../src/data/catalog.json) for room names, descriptions, capacities, features, programme durations, inclusions, prices and room-gallery photo descriptions. English and French versions belong together in the same entry. Five rooms now contain owner-supplied photographs and details visible in them. Programmes remain demonstration concepts; capacities, rates and inclusions remain unconfirmed.
 
-The accommodation page, surf programmes, booking choices, stay summary and API ID validation all read this catalogue. Keep each `id` stable so existing links such as `/book?room=room-1` keep working. Removing an entry removes its ID from valid enquiry selections.
+The accommodation page, homepage room preview, surf programmes, booking choices, stay summary and API ID validation all read this catalogue. Keep each `id` stable so existing links such as `/book?room=room-1` keep working. Removing an entry removes its ID from valid enquiry selections. Room links such as `/accommodation#room-5` open the matching room in the animated selector.
 
 ## Room fields
 
