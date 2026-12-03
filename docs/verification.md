@@ -2,6 +2,19 @@
 
 Verified locally on 3 December 2026 (Africa/Casablanca). Dependency installation and the first design checks began on 2 December. Environment: Windows PowerShell, Node 24.13.0, npm 11.6.2.
 
+## Catalogue follow-up
+
+Reverified on 3 December 2026 after moving the room/programme catalogue into JSON and connecting optional approved details and per-photo descriptions:
+
+- `npm run check`: content validation succeeded; 0 Astro/TypeScript errors, warnings or hints.
+- `npm test`: images reused, content validation succeeded, production build succeeded, 34 tests passed and 0 failed.
+- New tests reject duplicate IDs, missing translations, unknown fields, invalid amounts/capacities, missing price bases and missing photo references. They render test-only programme fixtures in both languages, checking that approved prices/inclusions appear and unapproved additional facts do not appear in the component content. Separate gallery fixtures check image descriptions and illustration warnings. These fixture prices are not business data and were never added to the website catalogue.
+- Production-browser regression checks passed: all 12 mobile layouts; programme filtering/currency links; keyboard gallery/focus; marquee pause/reduced motion; blocked storage; actual booking/contact/newsletter preview submissions. No browser page or console errors were observed.
+- Additional browser checks passed in English and French for individual image descriptions through thumbnail/keyboard changes, retained stock-photo warnings, all three programme categories and programme/currency links reaching the form and live summary. Inspected a French mobile room screenshot.
+- `git diff --check` passed. Searched generated client JavaScript for Zod implementation markers and found none; catalogue schema validation stays in development/build tooling. No dependencies changed and the initial audit was not repeated.
+
+Artifacts remain in ignored `output/playwright/`: `catalog-checks.js`, `catalog-room-fr-mobile.png` and the existing regression script/screenshots. No owner-approved photos, real rates or contact details were supplied. No live emails, real Turnstile challenges, hosting or custom domain were configured or verified.
+
 ## Booking-form follow-up
 
 Reverified on 3 December 2026 after adding the stay summary, shared date-picker bounds, field feedback and submission retry improvements:

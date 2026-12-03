@@ -1,13 +1,9 @@
 import type { Lang } from '../lib/routes';
-export const rooms = [
-  { id: 'room-1', name: { en: 'Room concept one', fr: 'Concept chambre un' }, images: ['room', 'interior', 'coast'] },
-  { id: 'room-2', name: { en: 'Room concept two', fr: 'Concept chambre deux' }, images: ['interior', 'room', 'sunset'] },
-];
-export const packages = [
-  { id: 'first-wave', category: 'learn', name: { en: 'The first wave', fr: 'La première vague' }, description: { en: 'Interested in learning? Tell us your experience and ask about lesson options.', fr: 'Envie d’apprendre ? Parlez-nous de votre niveau et demandez les options de cours.' }, priceMAD: null as number | null },
-  { id: 'ocean-rhythm', category: 'progress', name: { en: 'Ocean rhythm', fr: 'Rythme océan' }, description: { en: 'A starting point for your next surf chapter. Coaching and equipment to be confirmed.', fr: 'Un point de départ pour progresser. Coaching et matériel à confirmer.' }, priceMAD: null as number | null },
-  { id: 'nomad-soul-yoga', category: 'balance', name: { en: 'Nomad soul · surf & yoga', fr: 'Nomad soul · surf et yoga' }, description: { en: 'Share your interest in surf and yoga. Sessions, inclusions and availability are unconfirmed.', fr: 'Partagez vos envies de surf et de yoga. Séances, prestations et disponibilités à confirmer.' }, priceMAD: null as number | null },
-];
+import type { Catalog } from '../lib/catalog-schema';
+import content from './catalog.json';
+
+// Validated by content:check before dev/check/build. Keep Zod out of React islands.
+export const { rooms, packages, photos } = content as Catalog;
 export const validRoom = (id: unknown): id is string => typeof id === 'string' && rooms.some(r => r.id === id);
 export const validPackage = (id: unknown): id is string => typeof id === 'string' && packages.some(p => p.id === id);
 export const activities: { id: string; image: string; name: Record<Lang, string>; description: Record<Lang, string> }[] = [

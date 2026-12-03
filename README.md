@@ -29,6 +29,7 @@ Do not put secrets in a `PUBLIC_` variable or commit `.env`. The site works with
 | --- | --- |
 | `npm run dev` | Live development on port 3000, or the next free port |
 | `npm run check` | Astro and TypeScript diagnostics |
+| `npm run content:check` | Validate the bilingual catalogue, price details and room-photo references |
 | `npm run images` | Generate/reuse hashed responsive WebP images and thumbnails |
 | `npm run build` | Optimize images, build static pages and compile the Node API |
 | `npm start` | Serve the production build with security headers and redirects |
@@ -57,7 +58,8 @@ The public content is an honest development version: stock photography and sampl
 | --- | --- |
 | `src/styles/global.css` | Colours, self-hosted typography and responsive design |
 | `src/data/site.ts` | Bilingual navigation and metadata |
-| `src/data/catalog.ts` | Demo room IDs, programme IDs and activity text |
+| `src/data/catalog.json` | Room/programme catalogue, approval flags, prices and room-gallery descriptions |
+| `src/data/catalog.ts` | Shared catalogue exports, ID validation and activity text |
 | `src/components/sections/` | Homepage, inner-page content and React islands |
 | `src/assets/images/` | Source photographs |
 | `public/images/rooms/` | Additional owner-supplied room photos; unique filenames required |
@@ -67,6 +69,8 @@ The public content is an honest development version: stock photography and sampl
 | `tests/` | Automated tests against an actual production server and isolated test storage |
 
 Replace source images with owner-approved photographs and run `npm run images`. Asset hashes depend on source bytes and settings, so unchanged outputs are reused. Build runs this automatically; no external photo downloads occur during a normal build. Update image descriptions when replacing photos.
+
+Follow [the content editing guide](docs/editing-content.md) to add verified room details, programme inclusions and real prices. The same catalogue drives pages, booking selections and server validation. Development, diagnostics and builds check it automatically.
 
 ## Before launch
 

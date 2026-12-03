@@ -2,6 +2,8 @@
 
 Only the supplied name, surf camp/villa concept and Imsouane/Morocco location have been treated as business facts. The following remain placeholders or unconfigured features.
 
+Room/programme facts and room-gallery photo descriptions can now be entered in `src/data/catalog.json`. Follow [the editing guide](editing-content.md); `npm run content:check` checks translations, IDs, prices and image references. All current entries still await owner approval.
+
 ## Brand and photographs
 
 - Final logo, business identity and preferred brand spelling.

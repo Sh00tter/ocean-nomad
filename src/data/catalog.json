@@ -1,0 +1,79 @@
+{
+  "photos": {
+    "room": {
+      "alt": { "en": "A warmly lit bedroom with a double bed and a garden-facing window", "fr": "Une chambre à la lumière chaude avec un lit double et une fenêtre sur un jardin" },
+      "illustrative": true
+    },
+    "interior": {
+      "alt": { "en": "A bright living room with sofas, plants and large windows", "fr": "Un salon lumineux avec des canapés, des plantes et de grandes fenêtres" },
+      "illustrative": true
+    },
+    "coast": {
+      "alt": { "en": "A surfer riding a turquoise wave", "fr": "Un surfeur sur une vague turquoise" },
+      "illustrative": true
+    },
+    "sunset": {
+      "alt": { "en": "Pink sunset light over a rocky shoreline", "fr": "La lumière rose du couchant sur un rivage rocheux" },
+      "illustrative": true
+    }
+  },
+  "rooms": [
+    {
+      "id": "room-1",
+      "approved": false,
+      "name": { "en": "Room concept one", "fr": "Concept chambre un" },
+      "description": { "en": "Illustrative photography. Occupancy, amenities and pricing are unconfirmed.", "fr": "Photographies d’illustration. Capacité, équipements et tarif non confirmés." },
+      "capacity": null,
+      "features": [],
+      "priceMAD": null,
+      "priceDetails": null,
+      "images": ["room", "interior", "coast"]
+    },
+    {
+      "id": "room-2",
+      "approved": false,
+      "name": { "en": "Room concept two", "fr": "Concept chambre deux" },
+      "description": { "en": "Illustrative photography. Occupancy, amenities and pricing are unconfirmed.", "fr": "Photographies d’illustration. Capacité, équipements et tarif non confirmés." },
+      "capacity": null,
+      "features": [],
+      "priceMAD": null,
+      "priceDetails": null,
+      "images": ["interior", "room", "sunset"]
+    }
+  ],
+  "packages": [
+    {
+      "id": "first-wave",
+      "approved": false,
+      "category": "learn",
+      "name": { "en": "The first wave", "fr": "La première vague" },
+      "description": { "en": "Interested in learning? Tell us your experience and ask about lesson options.", "fr": "Envie d’apprendre ? Parlez-nous de votre niveau et demandez les options de cours." },
+      "duration": null,
+      "inclusions": [],
+      "priceMAD": null,
+      "priceDetails": null
+    },
+    {
+      "id": "ocean-rhythm",
+      "approved": false,
+      "category": "progress",
+      "name": { "en": "Ocean rhythm", "fr": "Rythme océan" },
+      "description": { "en": "A starting point for your next surf chapter. Coaching and equipment to be confirmed.", "fr": "Un point de départ pour progresser. Coaching et matériel à confirmer." },
+      "duration": null,
+      "inclusions": [],
+      "priceMAD": null,
+      "priceDetails": null
+    },
+    {
+      "id": "nomad-soul-yoga",
+      "approved": false,
+      "category": "balance",
+      "name": { "en": "Nomad soul · surf & yoga", "fr": "Nomad soul · surf et yoga" },
+      "description": { "en": "Share your interest in surf and yoga. Sessions, inclusions and availability are unconfirmed.", "fr": "Partagez vos envies de surf et de yoga. Séances, prestations et disponibilités à confirmer." },
+      "duration": null,
+      "inclusions": [],
+      "priceMAD": null,
+      "priceDetails": null
+    }
+  ]
+}

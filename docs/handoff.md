@@ -6,9 +6,21 @@ Saved on 3 December 2026, Africa/Casablanca.
 
 The project is already implemented in `C:\Users\marouan\Documents\ocean nomad`. Continue in this repository; do not recreate the starter. Read the original requirements in [prompt.md](../prompt.md) and the setup guide in [README.md](../README.md).
 
-The user subsequently asked to check the project and start the next coding work. A booking-form improvement is now complete and verified. Continue in this checkout; the remaining launch work still requires verified owner content and hosting configuration.
+The user subsequently asked to check the project and continue coding. Booking-form improvements and preparation for the real content catalogue are complete and verified. Continue in this checkout; the remaining launch work still requires verified owner content and hosting configuration.
 
-## Latest follow-up: booking experience
+## Latest follow-up: real-content catalogue
+
+- Room/programme details and room-gallery photo descriptions now live in `src/data/catalog.json`. Pages, booking choices, the stay summary and API allowlists share its stable IDs.
+- Added optional verified capacities, room features, programme durations/inclusions and MAD amounts with mandatory bilingual price explanations. Approval flags control display of these additional facts. All five current entries remain demonstrations, with no actual prices or capacities entered.
+- Galleries use English/French descriptions for each photograph and retain illustration warnings unless the actual photos have been supplied and approved.
+- `npm run content:check` catches missing translations, duplicate IDs, invalid amounts, missing price explanations and missing image references. It runs before development, diagnostics and builds; build validation follows image generation. The schema is not included in client JavaScript.
+- Read [editing-content.md](editing-content.md) for the exact editing workflow. Global introduction copy, facilities, activities and privacy notices still need separate review; per-entry approval does not approve the whole site.
+- Verification: `npm run check` reported 0 errors/warnings/hints; `npm test` built the project and passed all 34 tests. New tests cover validation, approved/demonstration programme rendering, pricing and gallery descriptions.
+- Reran the existing browser checks: all 12 mobile layouts, filters, quote preferences, keyboard gallery/focus, reduced motion, blocked storage and real preview booking/contact/newsletter submissions. Additional EN/FR checks verified individual photo descriptions, all programme filters and catalogue-to-booking links. No browser errors were observed.
+- Ignored artifacts: `output/playwright/catalog-checks.js` and `catalog-room-fr-mobile.png`.
+- No real owner assets were found in the project or in a connected Drive search. A question requesting official contact details and room facts was sent in chat; none had been provided when this update was saved. No live deployment or external account configuration was performed.
+
+## Earlier follow-up: booking experience
 
 - Added a live EN/FR stay summary: dates, nights, guests, room/programme preferences and quote currency, with no invented prices or availability.
 - Shared date bounds now drive both validation and the date pickers: 1–60 nights, departure after arrival and a two-year horizon. Browser limits refresh on hydration and when returning to the tab, so static builds do not keep an old arrival minimum.
@@ -79,7 +91,7 @@ Read [content-needed.md](content-needed.md), [deployment.md](deployment.md), [se
 
 ## Git and working conventions
 
-- Git is initialized on `main`, with separate commits for phases 1–10, the initial handoff and the booking-form follow-up. Use `git log` for the latest local commit.
+- Git is initialized on `main`, with separate commits for phases 1–10, the initial handoff and subsequent improvements. Use `git log` for the latest local commit.
 - `.env`, runtime records, dependencies, build output and QA artifacts are ignored. No remote backup or push was performed in this session.
 - Follow `prompt.md`: explain important decisions simply, retain the bilingual routes, use React only for interactive islands, avoid fabricated business claims, and commit completed changes.
 - Rate limits and deduplication last 15 minutes in one Node process and reset on restart; use one instance for the current JSONL design.

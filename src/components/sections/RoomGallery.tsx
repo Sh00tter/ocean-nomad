@@ -1,15 +1,18 @@
 import { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react';
 import { imageFor } from '../../lib/images';
+import type { Catalog } from '../../lib/catalog-schema';
 import type { Lang } from '../../lib/routes';
 
-export default function RoomGallery({ images, name, lang }: { images: string[]; name: string; lang: Lang }) {
+export default function RoomGallery({ images, name, lang, photographs }: { images: string[]; name: string; lang: Lang; photographs: Catalog['photos'] }) {
   const fr = lang === 'fr';
   const [index, setIndex] = useState(0);
   const [open, setOpen] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const image = imageFor(images[index]);
+  const photo = photographs[images[index]];
+  const illustrative = images.some(source => photographs[source].illustrative);
   const change = (by: number) => setIndex(value => (value + by + images.length) % images.length);
   useEffect(() => {
     if (open) dialog.current?.showModal();
@@ -21,11 +24,11 @@ export default function RoomGallery({ images, name, lang }: { images: string[]; 
     document.body.style.overflow = 'hidden';
     return () => { document.body.style.overflow = overflow; };
   }, [open]);
-  const alt = `${name} · ${fr ? 'photo d’illustration, pas la chambre réelle' : 'illustrative photograph, not the actual room'} · ${index + 1}/${images.length}`;
+  const alt = `${name} · ${photo.alt[lang]}${photo.illustrative ? ` · ${fr ? 'photo d’illustration, pas la chambre réelle' : 'illustrative photograph, not the actual room'}` : ''} · ${index + 1}/${images.length}`;
   return <div className="room-gallery">
     <button type="button" className="gallery-main" ref={trigger} onClick={() => setOpen(true)} aria-label={fr ? `Ouvrir la galerie : ${name}` : `Open gallery: ${name}`}><img src={image.src} srcSet={image.srcSet} sizes="(max-width: 760px) 100vw, 90vw" width={image.width} height={image.height} loading="lazy" decoding="async" alt={alt} /><span className="gallery-expand"><Expand size={15} aria-hidden="true" />{fr ? 'Voir les photos' : 'Take a closer look'}</span></button>
     <div className="gallery-thumbs" aria-label={fr ? 'Choisir une photo' : 'Choose a photo'}>{images.map((source, i) => <button key={`${source}-${i}`} type="button" aria-pressed={i === index} aria-label={`${fr ? 'Photo' : 'Photograph'} ${i + 1}`} onClick={() => setIndex(i)}><img src={imageFor(source).thumbnail} alt="" width="160" height="107" loading="lazy" /></button>)}</div>
-    <p className="image-note">{fr ? 'Galerie de démonstration · Photos et détails des chambres à fournir.' : 'Demonstration gallery · Actual room photos and details are needed.'}</p>
+    <p className="image-note">{illustrative ? (fr ? 'Photos d’illustration · Les photographies réelles sont encore à fournir.' : 'Illustrative photography · Actual room photographs are still needed.') : (fr ? 'Photographies de la chambre' : 'Room photography')}</p>
     <dialog className="lightbox" ref={dialog} aria-label={name} onClose={() => { setOpen(false); trigger.current?.focus(); }} onClick={event => { if (event.target === event.currentTarget) setOpen(false); }} onKeyDown={event => { if (event.key === 'ArrowRight') { event.preventDefault(); change(1); } if (event.key === 'ArrowLeft') { event.preventDefault(); change(-1); } }}>
       <div className="lightbox-controls"><span>{name} · {index + 1}/{images.length}</span><button type="button" aria-label={fr ? 'Photo précédente' : 'Previous photograph'} onClick={() => change(-1)}><ChevronLeft size={20} /></button><button type="button" aria-label={fr ? 'Photo suivante' : 'Next photograph'} onClick={() => change(1)}><ChevronRight size={20} /></button><button type="button" aria-label={fr ? 'Fermer la galerie' : 'Close gallery'} onClick={() => setOpen(false)}><X size={20} /></button></div>
       {open && <img src={image.src} srcSet={image.srcSet} sizes="95vw" width={image.width} height={image.height} alt={alt} decoding="async" />}
