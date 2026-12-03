@@ -43,6 +43,7 @@ For production preview, run `npm run build` before `npm run preview`. The previe
 - Six English and six French pages, page-preserving language links, legacy `?lang=` redirects, real 404 responses.
 - An editorial homepage, responsive local images, CSS-driven moving gallery, keyboard-accessible room lightboxes and programme filters.
 - Booking selections from validated query parameters; optional session storage contains only room/programme preferences, never guest information.
+- Live bilingual stay summaries, date-picker limits matching server validation, accessible field feedback and safe retries after interrupted submissions.
 - Booking, contact and newsletter JSON endpoints with validation, origin checks, bounded payloads, honeypot, rate limiting and process-local deduplication.
 - Private, synced JSONL storage before success. Optional Resend notification and guest acknowledgement. **No automatic booking confirmation or payment collection.**
 - Optional Cloudflare Turnstile with mounted widgets and matching server verification.

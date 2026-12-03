@@ -152,7 +152,8 @@ em { font-weight: 400; }
 .faq p { margin-top: 1rem; font-size: .875rem; }
 .form-panel { border: 1px solid var(--line); padding: clamp(1.25rem, 3.5vw, 3rem); border-radius: 5px; background: #f8f5ef; }
 .form-panel h2 { font-size: 3rem; margin-bottom: 2rem; }
-.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; border: 0; padding: 0; margin: 0; min-width: 0; }
+.form-grid > .full { grid-column: 1/-1; }
 .form-field { display: flex; flex-direction: column; gap: .45rem; min-width: 0; }
 .form-field.full { grid-column: 1/-1; }
 .form-field label { font-size: .8125rem; font-weight: 500; }
@@ -165,6 +166,15 @@ select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmln
 .form-message.success { background: #dfe9df; }
 .form-message.error { background: #f1dfd6; }
 .form-helper { font-size: .75rem; grid-column: 1/-1; }
+.form-field [aria-invalid=true] { border-color: #903e2e; }
+.field-error { color: #903e2e; font-size: .75rem; line-height: 1.5; }
+.stay-summary { padding: 1.25rem; border: 1px solid var(--line); border-radius: 3px; background: #a5bdb026; min-width: 0; }
+.stay-summary h3 { font-family: var(--font-sans); font-size: .875rem; font-weight: 600; line-height: 1.5; letter-spacing: 0; }
+.stay-summary .stay-summary-dates { font-size: .875rem; margin-top: .65rem; }
+.stay-summary dl { margin-block: 1rem; font-size: .8125rem; }
+.stay-summary dl div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: .75rem; padding-block: .4rem; border-top: 1px solid var(--line); }
+.stay-summary dt { color: #6b5c50; }
+.stay-summary dd { margin: 0; overflow-wrap: anywhere; }
 .honeypot { position: absolute !important; left: -10000px !important; width: 1px !important; height: 1px !important; overflow: hidden !important; }
 .newsletter-form { display: flex; border-bottom: 1px solid #f2ede480; padding-block: .6rem; gap: .5rem; margin-top: 1rem; }
 .newsletter-form input[type=email] { background: transparent; border: 0; outline-offset: 2px; min-width: 0; flex: 1; color: var(--color-ivory); font-size: .8125rem; padding: .5rem 0; }

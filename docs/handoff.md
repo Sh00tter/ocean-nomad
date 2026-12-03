@@ -6,7 +6,19 @@ Saved on 3 December 2026, Africa/Casablanca.
 
 The project is already implemented in `C:\Users\marouan\Documents\ocean nomad`. Continue in this repository; do not recreate the starter. Read the original requirements in [prompt.md](../prompt.md) and the setup guide in [README.md](../README.md).
 
-The user asked to save our work so we can continue tomorrow. There is no new feature request or unresolved code change pending. The next session should begin with the user reviewing the site and choosing the next changes.
+The user subsequently asked to check the project and start the next coding work. A booking-form improvement is now complete and verified. Continue in this checkout; the remaining launch work still requires verified owner content and hosting configuration.
+
+## Latest follow-up: booking experience
+
+- Added a live EN/FR stay summary: dates, nights, guests, room/programme preferences and quote currency, with no invented prices or availability.
+- Shared date bounds now drive both validation and the date pickers: 1–60 nights, departure after arrival and a two-year horizon. Browser limits refresh on hydration and when returning to the tab, so static builds do not keep an old arrival minimum.
+- Booking and contact forms show translated feedback beside rejected fields, associate errors with their inputs and focus the first field requiring attention. Service failures have separate messages and retain the entered details.
+- Forms lock while sending. Unchanged retries reuse the request ID; edited details get a new ID. Guest details stay in memory and are never saved in browser storage.
+- Verification: `npm run check` reported no errors, warnings or hints; the production build succeeded; all 29 automated tests passed; `git diff --check` passed.
+- Browser checks covered real validation failures and corrected submissions, a saved enquiry with a deliberately lost response followed by a same-reference retry, a simulated service outage, EN/FR summaries, blocked session storage and mobile layouts. Expected network errors were produced by the deliberate failures; no unexpected page errors were observed.
+- Local QA artifacts: `output/playwright/booking-checks.js`, `stay-summary-desktop.png` and `stay-summary-fr-mobile.png`. Artifacts and preview submissions remain ignored by Git.
+
+See [verification.md](verification.md) for the distinction between this follow-up and the initial implementation checks. The next useful step is replacing the marked demonstration content with owner-approved facts, then configuring and verifying the live deployment.
 
 ## What we built
 
@@ -40,7 +52,7 @@ npm run preview
 
 The production preview uses **http://127.0.0.1:3100/** and saves test requests under ignored `output/preview-data/`.
 
-## Checks already run
+## Initial implementation checks
 
 - `npm run check`: 0 errors, warnings or hints.
 - `npm test`: successful production build and **26 passing tests**, 0 failures.
@@ -67,8 +79,7 @@ Read [content-needed.md](content-needed.md), [deployment.md](deployment.md), [se
 
 ## Git and working conventions
 
-- Git is initialized on `main`, with separate commits for phases 1–10. The last implementation/delivery commit before this handoff was `d938c86`.
-- The working tree was clean before saving this note. This handoff and its README link are committed locally as well.
+- Git is initialized on `main`, with separate commits for phases 1–10, the initial handoff and the booking-form follow-up. Use `git log` for the latest local commit.
 - `.env`, runtime records, dependencies, build output and QA artifacts are ignored. No remote backup or push was performed in this session.
 - Follow `prompt.md`: explain important decisions simply, retain the bilingual routes, use React only for interactive islands, avoid fabricated business claims, and commit completed changes.
 - Rate limits and deduplication last 15 minutes in one Node process and reset on restart; use one instance for the current JSONL design.

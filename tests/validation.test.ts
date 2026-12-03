@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { validDate, validStay } from '../src/lib/dates';
+import { stayDateBounds, stayNights, validDate, validStay } from '../src/lib/dates';
+import { inquiryFieldErrors } from '../src/lib/inquiry-errors';
 import { bookingSchema, contactSchema, newsletterSchema } from '../src/server/validation';
 import { languageRedirect, identifyPath } from '../src/lib/routes';
 import { RateLimiter } from '../src/server/limits';
@@ -16,6 +17,42 @@ test('date validation rejects impossible dates, reversed ranges, past dates, exc
   assert.equal(validStay(futureDate(1), futureDate(62)), false);
   assert.equal(validStay(futureDate(800), futureDate(807)), false);
   assert.equal(validStay(futureDate(1), futureDate(8)), true);
+});
+test('stay length counts calendar nights across leap days and clock changes', () => {
+  assert.equal(stayNights('2028-02-28', '2028-03-01'), 2);
+  assert.equal(stayNights('2027-03-27', '2027-03-29'), 2);
+  assert.equal(stayNights('2027-10-30', '2027-11-01'), 2);
+  assert.equal(stayNights('2027-02-29', '2027-03-01'), null);
+  assert.equal(stayNights('2027-03-01', '2027-03-01'), null);
+  assert.equal(stayNights('2027-03-02', '2027-03-01'), null);
+});
+test('date-picker bounds match validation at the 60-night and two-year limits', () => {
+  const today = '2026-12-03';
+  const normal = stayDateBounds('2026-12-10', today);
+  assert.equal(normal.earliestArrival, today);
+  assert.equal(normal.latestArrival, '2028-12-02');
+  assert.equal(normal.earliestDeparture, '2026-12-11');
+  assert.equal(normal.latestDeparture, '2027-02-08');
+  assert.equal(validStay('2026-12-10', normal.earliestDeparture, today), true);
+  assert.equal(validStay('2026-12-10', normal.latestDeparture, today), true);
+  assert.equal(validStay('2026-12-10', '2027-02-09', today), false);
+  const lastNight = stayDateBounds('2028-12-02', today);
+  assert.equal(lastNight.earliestDeparture, '2028-12-03');
+  assert.equal(lastNight.latestDeparture, '2028-12-03');
+  assert.equal(validStay('2028-12-02', '2028-12-03', today), true);
+  assert.equal(validStay('2028-12-03', '2028-12-04', today), false);
+  assert.equal(validStay('2026-12-02', '2026-12-04', today), false);
+  assert.equal(stayDateBounds('', today).earliestDeparture, '2026-12-04');
+  assert.equal(stayDateBounds('invalid', today).latestDeparture, '2028-12-03');
+  assert.equal(validStay('2028-02-29', '2028-03-01', '2026-03-01'), true);
+});
+test('form feedback accepts only known fields and uses local translated copy', () => {
+  const fields = ['phone', 'departure', '__proto__', 'constructor', '<script>', { name: 'email' }, 'requestId'];
+  const english = inquiryFieldErrors(fields, 'en', true);
+  const french = inquiryFieldErrors(fields, 'fr', true);
+  assert.deepEqual(Object.keys(english), ['phone', 'departure']);
+  assert.notEqual(english.phone, french.phone);
+  assert.deepEqual(inquiryFieldErrors('<script>', 'en', false), {});
 });
 test('booking schema rejects header injection, bad selections, unknown fields and missing consent', () => {
   const valid = booking();
