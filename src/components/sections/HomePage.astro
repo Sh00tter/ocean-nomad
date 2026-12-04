@@ -3,6 +3,7 @@ import Photo from '../Photo.astro';
 import Mark from '../layout/Mark.astro';
 import BookingCTA from './BookingCTA.astro';
 import StayPreview from './StayPreview.astro';
+import CoastMap from './CoastMap.astro';
 import { pathFor, type Lang } from '../../lib/routes';
 interface Props { lang: Lang; }
 const { lang } = Astro.props;
@@ -28,5 +29,6 @@ const previews = [
 <StayPreview lang={lang} />
 <slot name="gallery" />
 <section class="destination" aria-labelledby="destination-heading"><div class="destination-photo"><Photo name="coastline" alt={fr ? 'La lumière du soir sur une plage — photographie d’illustration' : 'Evening light along a beach — illustrative photograph'} sizes="(max-width: 760px) 100vw, 50vw" /></div><div class="destination-copy"><span class="eyebrow">{fr ? 'Quelque part entre terre et mer' : 'A small place. A different pace.'}</span><h2 id="destination-heading">{fr ? 'Imsouane.' : 'Oh, Imsouane.'}<br/><em>{fr ? 'Tout simplement.' : 'You’ll understand.'}</em></h2><p>{fr ? 'Un village de pêcheurs sur la côte atlantique du Maroc, connu pour sa baie et sa culture surf. Un lieu à découvrir avec curiosité et respect, entre Agadir et Essaouira.' : 'A fishing village on Morocco’s Atlantic coast, known for its bay and its surf culture. A place to discover with curiosity and care, between Agadir and Essaouira.'}</p><a class="text-link" href={`${pathFor('about', lang)}#location`}>{fr ? 'Découvrir la destination' : 'A little more about the place'}</a></div></section>
+<CoastMap lang={lang} />
 <div class="quote-section container"><span class="eyebrow">{fr ? 'L’esprit nomade' : 'The nomad state of mind'}</span><p>{fr ? '« Ne rien précipiter. Sauf, peut-être, le prochain départ. »' : '“There’s a whole lot of life between the waves.”'}</p><span class="small">{fr ? 'Une pensée Ocean Nomad' : 'An Ocean Nomad thought'}</span></div>
 <BookingCTA lang={lang} />

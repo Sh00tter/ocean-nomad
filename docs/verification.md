@@ -1,6 +1,19 @@
 # Verification performed
 
-Verified locally on 3 December 2026 (Africa/Casablanca). Dependency installation and the first design checks began on 2 December. Environment: Windows PowerShell, Node 24.13.0, npm 11.6.2.
+Latest verification: 4 December 2026 (Africa/Casablanca); earlier checks are dated below. Dependency installation and the first design checks began on 2 December. Environment: Windows PowerShell, Node 24.13.0, npm 11.6.2.
+
+## Animated coastal map follow-up
+
+Verified on 4 December 2026:
+
+- `npm run check`: content validation passed; zero Astro/TypeScript errors, warnings or hints.
+- `npm test`: successful production build; all 34 existing tests passed. No dependencies changed.
+- Playwright verified all five selectable destinations and matching details/map links, native keyboard arrow selection, pause/resume for waves and marker ripples, and reduced-motion behavior. Selection also worked in a JavaScript-disabled browser context.
+- All six map pages (Home, Surf and About in EN/FR) fit 320, 390, 600, 768, 1024 and 1440-pixel viewports with no clipped spot labels or horizontal page overflow. A French label initially clipped at 320 pixels; the shorter label passed the repeated checks.
+- Repeated the browser checks against the final production preview with its normal enforced CSP. Markers use compiled CSS rather than inline style attributes. No console or page errors were recorded.
+- Inspected desktop and French mobile screenshots. These are in ignored `output/playwright/coast-map-desktop.png` and `coast-map-fr-mobile.png`; the repeatable browser check is `coast-map-checks.js` in the same folder.
+
+The [regional tourism guide](https://explore-agadirsoussmassa.com/en/circuit-surf-trip-in-the-souss-massa/) supports the destination descriptions. This illustrated map is explicitly not to scale; it does not give a villa location, verified road directions, travel times or live surf conditions. Google Maps links search for the named destination.
 
 ## Villa-room photographs and animation follow-up
 

@@ -1,0 +1,175 @@
+---
+import type { Lang } from '../../lib/routes';
+
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const fr = lang === 'fr';
+const spots = [
+  {
+    id: 'imsouane', name: 'Imsouane',
+    subtitle: fr ? 'La Baie · La Cathédrale' : 'The Bay · Cathedral',
+    tag: fr ? 'Là où tout commence' : 'Where it all begins',
+    description: fr ? 'Un village de pêcheurs, une baie et deux spots à découvrir. La Baie et la Cathédrale donnent chacune un autre visage à l’océan.' : 'A fishing village, a sweeping bay and two spots to discover. The Bay and Cathedral each offer a different side of the ocean.',
+    query: 'Imsouane Morocco',
+  },
+  {
+    id: 'tamri', name: 'Tamri',
+    subtitle: fr ? 'Plage · Embouchure' : 'Beach · River mouth',
+    tag: fr ? 'Plus au sud' : 'A little farther south',
+    description: fr ? 'Une plage ouverte sur l’Atlantique, près de l’embouchure. Un autre paysage sur la côte entre Imsouane et Taghazout.' : 'An open Atlantic beach beside a river mouth. A different stretch of coast between Imsouane and Taghazout.',
+    query: 'Tamri Beach Morocco',
+  },
+  {
+    id: 'boilers', name: 'Boilers',
+    subtitle: fr ? 'Cap Ghir · Spot de surf' : 'Cap Ghir · Surf spot',
+    tag: fr ? 'Au détour du cap' : 'Around the headland',
+    description: fr ? 'Un spot rocheux près du cap Ghir, au sud de Tamri. Une vague puissante réservée aux surfeurs expérimentés.' : 'A rocky surf spot near Cap Ghir, south of Tamri. A powerful wave for experienced surfers.',
+    query: 'Boilers surf spot Morocco',
+  },
+  {
+    id: 'taghazout', name: 'Taghazout',
+    subtitle: fr ? 'Anchor Point · Village surf' : 'Anchor Point · Surf village',
+    tag: fr ? 'La culture surf' : 'A little surf culture',
+    description: fr ? 'Un village tourné vers le surf, avec Anchor Point et plusieurs autres spots le long de la côte.' : 'A village shaped by surf, with Anchor Point and more breaks along the coast.',
+    query: 'Taghazout Morocco',
+  },
+  {
+    id: 'tamraght', name: 'Tamraght',
+    subtitle: 'Devil’s Rock · Banana Point',
+    tag: fr ? 'En direction d’Agadir' : 'On the way to Agadir',
+    description: fr ? 'Au sud de Taghazout, explorez la côte autour de Devil’s Rock et Banana Point, près d’Aourir.' : 'South of Taghazout, explore the coast around Devil’s Rock and Banana Point, near Aourir.',
+    query: 'Tamraght Morocco',
+  },
+];
+---
+
+<section class="coast-section container section" id="coast-map" aria-labelledby="coast-heading">
+  <div class="section-heading">
+    <div><span class="eyebrow">{fr ? 'Imsouane et ses environs' : 'Imsouane & a little beyond'}</span><h2 id="coast-heading">{fr ? 'Suivez ' : 'Follow '}<em>{fr ? 'la côte.' : 'the coast.'}</em></h2></div>
+    <p>{fr ? 'Un coin d’Atlantique, quelques spots à découvrir. Touchez un point et laissez votre curiosité faire le reste.' : 'A little stretch of the Atlantic. A few places to get curious about. Tap a spot and see where the coast takes you.'}</p>
+  </div>
+
+  <fieldset class="coast-explorer">
+    <legend class="sr-only">{fr ? 'Choisir un spot sur la côte' : 'Choose a spot along the coast'}</legend>
+    <div class="coast-map">
+      <div class="coast-map-top"><span>{fr ? 'Côte atlantique · Maroc' : 'Atlantic coast · Morocco'}</span><span class="coast-compass" aria-label={fr ? 'Le nord est en haut' : 'North is up'}><svg width="12" height="22" viewBox="0 0 12 22" fill="none" aria-hidden="true"><path d="M6 21V2M1 7L6 2L11 7" stroke="currentColor" stroke-width="1.3" /></svg>N</span></div>
+      <svg class="coast-illustration" viewBox="0 0 700 600" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <path d="M416 -20C409 29 405 66 390 100C374 138 334 180 305 225C280 262 267 293 290 325C310 354 348 386 370 425C390 462 405 482 420 510C443 550 480 581 497 620H720V-20Z" fill="#eae5d9" />
+        <path d="M416 -20C409 29 405 66 390 100C374 138 334 180 305 225C280 262 267 293 290 325C310 354 348 386 370 425C390 462 405 482 420 510C443 550 480 581 497 620" stroke="#cba88e" stroke-width="12" stroke-linecap="round" />
+        <path d="M416 -20C409 29 405 66 390 100C374 138 334 180 305 225C280 262 267 293 290 325C310 354 348 386 370 425C390 462 405 482 420 510C443 550 480 581 497 620" stroke="#827765" stroke-width="1.5" />
+        <path class="coast-foam" d="M387 -20C380 38 380 61 365 93C346 137 309 173 280 215C247 264 246 302 269 337C295 374 323 394 347 436C368 475 381 495 398 525C417 559 456 600 472 620" stroke="#f7faf5" stroke-width="2" stroke-dasharray="2 13" stroke-linecap="round" />
+        <g class="coast-wave coast-wave-one" stroke="#47747a" stroke-opacity=".4" stroke-width="1.5" stroke-linecap="round"><path d="M83 153Q93 143 103 153T123 153T143 153" /><path d="M156 380Q166 370 176 380T196 380T216 380" /></g>
+        <g class="coast-wave coast-wave-two" stroke="#47747a" stroke-opacity=".4" stroke-width="1.5" stroke-linecap="round"><path d="M150 168Q160 158 170 168T190 168T210 168" /><path d="M85 460Q95 450 105 460T125 460T145 460" /></g>
+        <g stroke="#827765" stroke-opacity=".25" stroke-width="1.2" stroke-linejoin="round"><path d="M502 201L527 162L553 201M515 182L527 186L537 179M541 201L564 174L586 201" /><path d="M495 359L513 332L533 359M524 359L550 319L576 359M537 339L550 344L560 334" /></g>
+        <text x="115" y="270" fill="#3f6970" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="38">{fr ? 'Océan' : 'Atlantic'}</text>
+        <text x="130" y="309" fill="#3f6970" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="38">{fr ? 'Atlantique' : 'Ocean'}</text>
+      </svg>
+
+      {spots.map(spot => <label class:list={['coast-pin', { 'coast-pin-home': spot.id === 'imsouane' }]} data-location={spot.id}>
+        <input class="sr-only" type="radio" name="coastal-spot" value={spot.id} checked={spot.id === 'imsouane'} aria-controls={`coast-detail-${spot.id}`} />
+        <span class="coast-pin-dot" aria-hidden="true"></span>
+        <span class="coast-pin-label"><span>{spot.name}</span>{spot.id === 'imsouane' && <small>{fr ? 'Baie · Cathédrale' : 'The Bay · Cathedral'}</small>}</span>
+      </label>)}
+      <label class="coast-pause"><input type="checkbox" /><span>{fr ? 'Mettre en pause' : 'Pause animation'}</span></label>
+      <span class="coast-map-south">{fr ? 'Vers Agadir' : 'Towards Agadir'}</span>
+    </div>
+
+    <div class="coast-sidebar">
+      <span class="coast-instruction"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z" /><circle cx="12" cy="9" r="2.5" /></svg>{fr ? 'Choisissez votre escale' : 'Pick a little stop along the way'}</span>
+      <div class="coast-details" aria-live="polite" aria-atomic="true">
+        {spots.map(spot => <article class="coast-detail" data-spot={spot.id} id={`coast-detail-${spot.id}`}>
+          <span class="eyebrow">{spot.tag}</span>
+          <h3>{spot.name}<span>.</span></h3>
+          <p class="coast-spot-subtitle">{spot.subtitle}</p>
+          <p class="coast-spot-description">{spot.description}</p>
+          <a class="text-link" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(spot.query)}`} target="_blank" rel="noopener noreferrer">{fr ? 'Voir sur Google Maps' : 'Open in Google Maps'}<span class="sr-only">{fr ? ' (nouvel onglet)' : ' (new tab)'}</span></a>
+        </article>)}
+      </div>
+      <div class="coast-footnote"><svg width="48" height="20" viewBox="0 0 48 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 8Q7 2 13 8T25 8T37 8T49 8M1 17Q7 11 13 17T25 17T37 17T49 17" /></svg><p>{fr ? 'Les vagues changent. Choisissez votre spot selon les conditions du jour et les conseils locaux.' : 'The ocean has its own rhythm. Choose your spot with the day’s conditions and local guidance in mind.'}</p></div>
+    </div>
+  </fieldset>
+  <div class="coast-caption"><p>{fr ? 'Carte illustrée · Emplacements indicatifs · Pas à l’échelle' : 'Illustrated map · Approximate locations · Not to scale'}</p><a href={fr ? 'https://explore-agadirsoussmassa.com/fr/surf-trip-maroc/' : 'https://explore-agadirsoussmassa.com/en/circuit-surf-trip-in-the-souss-massa/'} target="_blank" rel="noopener noreferrer">{fr ? 'Le guide de la côte' : 'Explore the coastal guide'}<span class="sr-only">{fr ? ' (nouvel onglet)' : ' (new tab)'}</span></a></div>
+</section>
+
+<style>
+  .coast-section { scroll-margin-top: 2rem; }
+  .coast-section .section-heading h2 { margin-top: 1rem; }
+  .coast-explorer { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 5px; overflow: hidden; min-width: 0; background: #b9d0d1; }
+  .coast-map { position: relative; isolation: isolate; background: #b9d0d1; aspect-ratio: 7/6; min-width: 0; overflow: hidden; align-self: center; }
+  .coast-illustration { display: block; width: 100%; height: 100%; }
+  .coast-map-top { position: absolute; inset: 1.5rem 1.5rem auto; display: flex; justify-content: space-between; align-items: start; gap: 1rem; z-index: 1; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
+  .coast-compass { display: flex; flex-direction: column; align-items: center; gap: .3rem; font-size: .75rem; }
+  .coast-pin { position: absolute; left: var(--pin-x); top: var(--pin-y); display: flex; align-items: center; gap: .75rem; min-height: 44px; transform: translate(-22px, -50%); cursor: pointer; z-index: 2; }
+  .coast-pin[data-location=imsouane] { --pin-x: 55.7143%; --pin-y: 16.6667%; }
+  .coast-pin[data-location=tamri] { --pin-x: 43.5714%; --pin-y: 37.5%; }
+  .coast-pin[data-location=boilers] { --pin-x: 41.4286%; --pin-y: 54.1667%; }
+  .coast-pin[data-location=taghazout] { --pin-x: 52.8571%; --pin-y: 70.8333%; }
+  .coast-pin[data-location=tamraght] { --pin-x: 60%; --pin-y: 85%; }
+  .coast-pin-dot { display: grid; place-items: center; position: relative; flex: 0 0 44px; height: 44px; }
+  .coast-pin-dot::before { content: ''; position: absolute; width: 30px; height: 30px; border: 1px solid #365c59; border-radius: 50%; opacity: 0; }
+  .coast-pin-dot::after { content: ''; width: 11px; height: 11px; border: 2px solid #f2ede4; border-radius: 50%; background: #514034; box-shadow: 0 0 0 1px #514034; transition: background .2s, transform .2s; }
+  .coast-pin-label { font-size: .9375rem; line-height: 1.3; padding: .35rem .5rem; border-radius: 3px; transition: background .2s; }
+  .coast-pin-label > span { display: block; }
+  .coast-pin-label small { display: block; font-size: .75rem; margin-top: .3rem; white-space: nowrap; }
+  .coast-pin-home .coast-pin-label > span { font-family: var(--font-editorial); font-size: clamp(1.6rem, 2.7vw, 2.5rem); line-height: 1; }
+  .coast-pin:has(input:checked) .coast-pin-dot::after { background: #365c59; box-shadow: 0 0 0 1px #365c59; transform: scale(1.2); }
+  .coast-pin:has(input:checked) .coast-pin-dot::before { opacity: 1; animation: coast-ripple 3s ease-out infinite; }
+  .coast-pin:has(input:checked) .coast-pin-label, .coast-pin:hover .coast-pin-label { background: #f2ede4e6; }
+  .coast-pin:has(input:focus-visible) .coast-pin-label { outline: 2px solid #2c6471; outline-offset: 4px; }
+  .coast-map-south { position: absolute; right: 1.5rem; bottom: 1.25rem; font-size: .75rem; letter-spacing: .06em; }
+  .coast-pause { position: absolute; bottom: 1rem; left: 1.5rem; display: flex; gap: .5rem; align-items: center; min-height: 28px; font-size: .75rem; cursor: pointer; }
+  .coast-pause input { accent-color: #365c59; width: 14px; height: 14px; }
+  .coast-explorer:has(.coast-pause input:checked) :is(.coast-wave, .coast-foam),
+  .coast-explorer:has(.coast-pause input:checked) .coast-pin-dot::before { animation-play-state: paused; }
+  .coast-sidebar { display: flex; flex-direction: column; justify-content: space-between; padding: clamp(1.5rem, 3.8vw, 4rem); min-width: 0; background: var(--color-ivory); }
+  .coast-instruction { display: flex; align-items: center; gap: .65rem; font-size: .875rem; padding-bottom: 2rem; color: #6b5c50; }
+  .coast-detail { display: none; }
+  .coast-explorer:has(input[value=imsouane]:checked) [data-spot=imsouane],
+  .coast-explorer:has(input[value=tamri]:checked) [data-spot=tamri],
+  .coast-explorer:has(input[value=boilers]:checked) [data-spot=boilers],
+  .coast-explorer:has(input[value=taghazout]:checked) [data-spot=taghazout],
+  .coast-explorer:has(input[value=tamraght]:checked) [data-spot=tamraght] { display: block; animation: coast-detail-in .35s ease both; }
+  .coast-detail .eyebrow { font-size: .75rem; letter-spacing: .1em; }
+  .coast-detail h3 { font-size: clamp(2.8rem, 4vw, 4.5rem); margin-block: 1rem .75rem; }
+  .coast-detail h3 > span { color: #759687; }
+  .coast-spot-subtitle { font-size: .875rem; color: #6b5c50; }
+  .coast-spot-description { margin-block: 1.5rem; font-size: 1rem; line-height: 1.7; }
+  .coast-footnote { display: grid; gap: .8rem; border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1.5rem; }
+  .coast-footnote > svg { color: #688577; }
+  .coast-footnote p { font-size: .875rem; color: #6b5c50; }
+  .coast-caption { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem 2rem; flex-wrap: wrap; padding-top: 1rem; font-size: .75rem; color: #6b5c50; }
+  .coast-caption a { text-decoration: underline; text-underline-offset: 3px; }
+  .coast-wave { animation: coast-wave-drift 6s ease-in-out infinite alternate; }
+  .coast-wave-two { animation-delay: -3s; animation-duration: 7s; }
+  .coast-foam { animation: coast-foam-in 5s ease-in-out 2 alternate both; }
+  @keyframes coast-wave-drift { from { transform: translateX(-6px); opacity: .5; } to { transform: translateX(8px); opacity: 1; } }
+  @keyframes coast-ripple { 0% { transform: scale(.65); opacity: .65; } 100% { transform: scale(1.7); opacity: 0; } }
+  @keyframes coast-foam-in { from { opacity: .3; } to { opacity: .85; } }
+  @keyframes coast-detail-in { from { transform: translateY(6px); opacity: .4; } to { transform: translateY(0); opacity: 1; } }
+  @media (max-width: 1000px) {
+    .coast-explorer { grid-template-columns: minmax(0, 1fr); }
+    .coast-map { width: 100%; }
+    .coast-pin { gap: .25rem; }
+  }
+  @media (max-width: 760px) {
+    .coast-map { aspect-ratio: 7/6; min-height: 390px; }
+    .coast-illustration { position: absolute; inset: 0; }
+    .coast-map-top { inset: 1rem 1rem auto; font-size: .6875rem; }
+    .coast-sidebar { padding: 1.75rem; }
+    .coast-details { min-height: 270px; }
+    .coast-instruction { padding-bottom: 1.5rem; }
+    .coast-detail h3 { font-size: 3.25rem; }
+    .coast-pin-label { font-size: .875rem; }
+    .coast-pin-home .coast-pin-label > span { font-size: 1.75rem; }
+    .coast-pin-label small { font-size: .6875rem; }
+    .coast-pin-home { flex-direction: row-reverse; transform: translate(calc(-100% + 22px), -50%); text-align: right; }
+    .coast-pause { left: 1rem; bottom: .5rem; font-size: .6875rem; }
+    .coast-map-south { right: 1rem; bottom: .75rem; font-size: .6875rem; }
+    .coast-footnote { margin-top: 1.5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .coast-wave, .coast-foam, .coast-pin-dot::before, .coast-detail { animation: none !important; }
+    .coast-pin-dot::after, .coast-pin-label { transition: none; }
+    .coast-pause { display: none; }
+  }
+</style>

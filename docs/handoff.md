@@ -1,14 +1,22 @@
 # Ocean Nomad — next session handoff
 
-Saved on 3 December 2026, Africa/Casablanca.
+Saved on 4 December 2026, Africa/Casablanca.
 
 ## Resume here
 
 The project is already implemented in `C:\Users\marouan\Documents\ocean nomad`. Continue in this repository; do not recreate the starter. Read the original requirements in [prompt.md](../prompt.md) and the setup guide in [README.md](../README.md).
 
-The latest user request was to add villa-room photographs from the Desktop to the Stay section, with short details and animation. This is complete: five rooms, 24 selected photographs, an animated room selector/gallery and a homepage preview. Continue in this checkout; the development server requested by the user is running at `http://127.0.0.1:3000/` unless it has been stopped since this handoff.
+The latest user request was a simple animated map showing Imsouane and nearby spots. This is complete on Home, Surf and About in English and French. Continue in this checkout; the development server requested by the user is running at `http://127.0.0.1:3000/` unless it has been stopped since this handoff. Open `/#coast-map` to see the addition.
 
-## Latest follow-up: villa photographs and room browsing
+## Latest follow-up: animated coastal map
+
+- `CoastMap.astro` draws a simple SVG coastline with Imsouane (Bay and Cathedral), Tamri, Boilers, Taghazout and Tamraght. Native radio controls select bilingual details and a Google Maps search link; no JavaScript, map library or external tiles are needed.
+- CSS animates waves and the selected marker. A native checkbox pauses both; reduced motion removes animation. Pin positions use compiled CSS so they work under the production CSP.
+- The map is illustrative and explicitly not to scale. Spot descriptions were checked against the [regional tourism surf guide](https://explore-agadirsoussmassa.com/en/circuit-surf-trip-in-the-souss-massa/), linked below the map. No property coordinates, drive times or live conditions were invented.
+- Final checks: `npm run check` reported zero errors/warnings/hints; `npm test` built production and passed all 34 tests. Playwright passed against development and the final production preview: selection, keyboard arrows, map links, pause/resume, reduced motion, no-JavaScript operation and all six map pages at 320, 390, 600, 768, 1024 and 1440 pixels. No browser errors occurred. A clipped French label at 320 pixels was shortened and rechecked.
+- Ignored browser artifacts: `output/playwright/coast-map-checks.js`, `coast-map-desktop.png` and `coast-map-fr-mobile.png`. The temporary production preview was stopped after verification; keep the user's development server running.
+
+## Earlier follow-up: villa photographs and room browsing
 
 - Found 41 photographs in `Desktop/rooms villa`, grouped into `room1 dortoir`, `room2`, `romm3`, `room4` and `room5  with balcon`. Inspected all five sets and copied 24 selected pictures into `public/images/rooms/`. Desktop originals were not modified. The source-to-asset mapping is in [photo-sources.json](photo-sources.json).
 - `room-1` through `room-5` now contain the actual room photos and bilingual descriptions of visible details. Names are descriptive labels: shared, cosy, sunlit, double/single and balcony rooms. Capacity, rates and private-bathroom arrangements were not inferred; numeric capacity and pricing remain `null`.
