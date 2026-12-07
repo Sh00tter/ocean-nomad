@@ -1,12 +1,20 @@
 # Ocean Nomad — next session handoff
 
-Saved on 4 December 2026, Africa/Casablanca.
+Saved on 7 December 2026, Africa/Casablanca.
 
 ## Resume here
 
 The project is already implemented in `C:\Users\marouan\Documents\ocean nomad`. Continue in this repository; do not recreate the starter. Read the original requirements in [prompt.md](../prompt.md) and the setup guide in [README.md](../README.md).
 
-The latest user request was a simple animated map showing Imsouane and nearby spots. This is complete on Home, Surf and About in English and French. Continue in this checkout; the development server requested by the user is running at `http://127.0.0.1:3000/` unless it has been stopped since this handoff. Open `/#coast-map` to see the addition.
+The latest user request was an SEO strategy. This is saved in [seo-strategy.md](seo-strategy.md), with the refreshed [12-page metadata map](seo-map.md) and [CSV](seo-map.csv). Continue in this checkout. The earlier animated coastal map remains complete on Home, Surf and About in English and French.
+
+## Latest follow-up: project review and SEO strategy
+
+- Rechecked the project on 7 December: production build succeeded; all 34 tests passed; content validation and Astro/TypeScript reported no errors, warnings or hints; npm audit reported zero vulnerabilities. Browser checks passed all 12 pages at 320 and 390 pixels, plus map selection, room deep links, lightbox keyboard/focus behavior and a French booking room preference. No browser errors were observed. Temporary browser/preview processes were closed.
+- Researched current English/French search samples, three first-party camp sites and official Google guidance. `docs/seo-strategy.md` covers page/topic ownership, owner-dependent content, guide briefs, technical launch checks, conditional Business Profile eligibility, a 90-day work schedule and measurement. It makes no volume or ranking forecasts.
+- Fixed `scripts/seo-map.ts` so current metadata describes the existing repository rather than saying “None — new project”. Regenerated both maps for all 12 pages, narrowed keyword ownership and proposed clearer local headings. Proposed headings have not been applied to website copy; existing titles/descriptions are retained pending approved service details.
+- Validation after the report changes: generator completed, all 12 CSV routes were unique with populated current metadata, local documentation links resolved, `npm run check` passed with zero errors/warnings/hints and `git diff --check` passed. No runtime application code changed for the strategy.
+- Current configuration enables indexing directives when `PUBLIC_SITE_URL` becomes a non-placeholder HTTPS origin; this is not an owner-approval gate. Review content and staging access before public deployment. No hosting, indexing submission, analytics, Business Profile or external account changes were made. Acquisition attribution and live field performance remain unmeasured.
 
 ## Latest follow-up: animated coastal map
 
