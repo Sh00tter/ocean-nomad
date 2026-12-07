@@ -1,6 +1,6 @@
 # Owner information needed before launch
 
-Only the supplied name, surf camp/villa concept and Imsouane/Morocco location have been treated as business facts. The following remain placeholders or unconfigured features.
+The supplied name, surf camp/villa concept, Imsouane/Morocco location, actual room photographs and owner-confirmed surf shops have been treated as business facts. The following remain placeholders or unconfigured features.
 
 Room/programme facts and room-gallery photo descriptions can be entered in `src/data/catalog.json`. Follow [the editing guide](editing-content.md); `npm run content:check` checks translations, IDs, prices and image references. Five room photo sets and visible room details are now supplied; programmes, rates, occupancy limits and operational details still need confirmation.
 
@@ -22,8 +22,10 @@ Stock sources, their license link and the selected room-photo provenance are rec
 
 ## Surf and activities
 
+- Confirmed by the owner on 7 December 2026: Ocean Nomad has two surf shops, **Magic Bay** and **Reef Point**, with a wide selection of surfboards and surf equipment. This is now included on Home, Surf and About in English and French.
+- Still needed for the shops: actual photographs, precise addresses/map locations, opening hours, contact details, specific board/equipment range and brands, prices, and sales/rental arrangements. No equipment is advertised as automatically included in a stay or programme.
 - Confirm the programme names and IDs: `first-wave`, `ocean-rhythm`, `nomad-soul-yoga` are demonstration entries.
-- Lesson levels, instructor qualifications, group sizes, schedule, safety arrangements, equipment, insurance, age limits and inclusions.
+- Lesson levels, instructor qualifications, group sizes, schedule, safety arrangements, programme-specific equipment/inclusions, insurance and age limits.
 - Actual programme durations and prices. The currency selector currently records a quote preference; no conversion rates or prices are fabricated.
 - Which yoga, sandboarding, quad, excursion, food and fishing experiences are actually offered; licensed operators, access, transport, safety rules, costs and seasonal availability.
 

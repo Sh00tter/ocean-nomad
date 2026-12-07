@@ -2,13 +2,13 @@ import { writeFile, mkdir } from 'node:fs/promises';
 import { metadata } from '../src/data/site';
 import { pages, pathFor, type Lang, type Page } from '../src/lib/routes';
 const keywords = {
-  en: { home: 'surf camp Imsouane; surf camp Morocco; Morocco surf holiday', accommodation: 'accommodation Imsouane; surf villa Imsouane; rooms Imsouane', surf: 'surf lessons Imsouane; beginner surf lessons Imsouane; Imsouane longboard; Imsouane or Taghazout; surf trip Morocco', activities: 'things to do in Imsouane; Imsouane activities', about: 'Ocean Nomad Imsouane; Ocean Nomad contact; how to get to Imsouane', book: 'Ocean Nomad booking; Imsouane surf stay enquiry' },
-  fr: { home: 'surf camp Imsouane; surf camp Maroc; séjour surf Maroc', accommodation: 'hébergement Imsouane; villa surf Imsouane; chambres Imsouane', surf: 'cours de surf Imsouane; cours de surf débutant Imsouane; longboard Imsouane; Taghazout ou Imsouane; surf trip Maroc', activities: 'que faire à Imsouane; activités Imsouane', about: 'Ocean Nomad Imsouane; contact Ocean Nomad; comment aller à Imsouane', book: 'réservation Ocean Nomad; demande séjour surf Imsouane' },
+  en: { home: 'surf camp Imsouane; surf camp Morocco; Morocco surf holiday', accommodation: 'accommodation Imsouane; surf villa Imsouane; rooms Imsouane', surf: 'Magic Bay surf shop; Reef Point surf shop; surfboards and equipment; surf lessons Imsouane; beginner surf lessons Imsouane; Imsouane longboard; Imsouane or Taghazout; surf trip Morocco', activities: 'things to do in Imsouane; Imsouane activities', about: 'Ocean Nomad Imsouane; Ocean Nomad contact; how to get to Imsouane', book: 'Ocean Nomad booking; Imsouane surf stay enquiry' },
+  fr: { home: 'surf camp Imsouane; surf camp Maroc; séjour surf Maroc', accommodation: 'hébergement Imsouane; villa surf Imsouane; chambres Imsouane', surf: 'surf shop Magic Bay; surf shop Reef Point; planches et matériel de surf; cours de surf Imsouane; cours de surf débutant Imsouane; longboard Imsouane; Taghazout ou Imsouane; surf trip Maroc', activities: 'que faire à Imsouane; activités Imsouane', about: 'Ocean Nomad Imsouane; contact Ocean Nomad; comment aller à Imsouane', book: 'réservation Ocean Nomad; demande séjour surf Imsouane' },
 };
 const priorities: Record<Page, string> = {
   home: 'Primary camp overview; clear Imsouane introduction; links to rooms and surf; approved differentiators and non-room photos',
   accommodation: 'Keep five real room galleries; confirm names, occupancy, bathroom arrangements, amenities and price basis; useful room comparison',
-  surf: 'Lesson/longboard planning answers and Imsouane–Taghazout comparison implemented; confirm services, qualifications, equipment, duration, group sizes, inclusions and prices before promising offers',
+  surf: 'Owner-confirmed Magic Bay and Reef Point shops with boards/equipment implemented; lesson/longboard planning and destination comparison retained; confirm shop addresses, hours, photos, prices and rental/sales terms separately',
   activities: 'Useful destination guidance; distinguish independent visitor ideas from confirmed services; verify operators, transport and availability',
   about: 'Official contact details and exact property location; owner/team story; dated travel sources and approved privacy notice',
   book: 'Clear enquiry process; dates and selected room/programme; approved terms and privacy; no confirmation claim',
@@ -50,6 +50,8 @@ const research = [
   '- [Google: noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing): robots blocking alone does not guarantee exclusion from search.',
   '',
   'Competitor information informs search intent only. No competitor prices, amenities or testimonials were copied into Ocean Nomad content.',
+  '',
+  'Owner-confirmed update, 7 December 2026: Magic Bay and Reef Point are Ocean Nomad’s two surf shops with a wide selection of surfboards and equipment. These names and facts now appear on Home, Surf and About in both languages. Shop addresses, hours, prices and rental/sales terms have not been supplied; programme approval remains separate.',
   '',
   '## Implementation',
   '',

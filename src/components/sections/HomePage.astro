@@ -4,6 +4,7 @@ import Mark from '../layout/Mark.astro';
 import BookingCTA from './BookingCTA.astro';
 import StayPreview from './StayPreview.astro';
 import CoastMap from './CoastMap.astro';
+import SurfShops from './SurfShops.astro';
 import { pathFor, type Lang } from '../../lib/routes';
 interface Props { lang: Lang; }
 const { lang } = Astro.props;
@@ -27,6 +28,7 @@ const previews = [
 </section>
 <section class="experiences container section" aria-labelledby="experiences-heading"><div class="section-heading"><div><span class="eyebrow">{fr ? 'À chacun son voyage' : 'Make it your kind of getaway'}</span><h2 id="experiences-heading">{fr ? 'Trois façons de' : 'Less routine.'}<br/><em>{fr ? 'vivre l’océan.' : 'More living.'}</em></h2></div><p>{fr ? 'Un endroit où poser vos valises. Des vagues à découvrir. Et de la place pour l’imprévu.' : 'Somewhere to settle in. Something new to try. And a little space to see where the day takes you.'}</p></div><div class="editorial-grid">{previews.map(item => <article class="editorial-tile"><a class="tile-photo" href={pathFor(item.page, lang)} aria-label={item.link}><Photo name={item.image} alt={item.page === 'accommodation' ? (fr ? 'La chambre avec balcon d’Ocean Nomad' : 'Ocean Nomad’s balcony room') : `${item.label} · ${fr ? 'photo d’illustration' : 'illustrative photograph'}`} sizes="(max-width: 760px) 90vw, 30vw" /></a><div class="tile-title"><h3>{item.title}</h3><span>{item.label}</span></div><p>{item.text}</p><a class="text-link" href={pathFor(item.page, lang)}>{item.link}</a></article>)}</div><p class="image-note">{fr ? 'Photos réelles pour les chambres. Images d’inspiration pour le surf et les activités. Tarifs et prestations sur demande.' : 'Actual room photography. Inspiration images for surf and activities. Pricing and inclusions on enquiry.'}</p></section>
 <StayPreview lang={lang} />
+<SurfShops lang={lang} compact />
 <slot name="gallery" />
 <section class="destination" aria-labelledby="destination-heading"><div class="destination-photo"><Photo name="sandy-beach-sunset-illustration" alt={fr ? 'La lumière du soir sur une plage — photographie d’illustration' : 'Evening light along a beach — illustrative photograph'} sizes="(max-width: 760px) 100vw, 50vw" /></div><div class="destination-copy"><span class="eyebrow">{fr ? 'Quelque part entre terre et mer' : 'A small place. A different pace.'}</span><h2 id="destination-heading">{fr ? 'Imsouane.' : 'Oh, Imsouane.'}<br/><em>{fr ? 'Tout simplement.' : 'You’ll understand.'}</em></h2><p>{fr ? 'Un village de pêcheurs sur la côte atlantique du Maroc, connu pour sa baie et sa culture surf. Un lieu à découvrir avec curiosité et respect, entre Agadir et Essaouira.' : 'A fishing village on Morocco’s Atlantic coast, known for its bay and its surf culture. A place to discover with curiosity and care, between Agadir and Essaouira.'}</p><a class="text-link" href={`${pathFor('about', lang)}#location`}>{fr ? 'Découvrir la destination' : 'A little more about the place'}</a></div></section>
 <CoastMap lang={lang} />

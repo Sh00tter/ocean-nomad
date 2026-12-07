@@ -6,9 +6,17 @@ Saved on 7 December 2026, Africa/Casablanca.
 
 The project is already implemented in `C:\Users\marouan\Documents\ocean nomad`. Continue in this repository; do not recreate the starter. Read the original requirements in [prompt.md](../prompt.md) and the setup guide in [README.md](../README.md).
 
-The latest user request was to apply descriptive image filenames for SEO. All 33 source photos and their 165 optimized versions now have descriptive names; the branded social image was renamed too. All image references and provenance are current. The earlier keyword work is implemented in EN/FR and recorded in [keyword-research.md](keyword-research.md). The [strategy](seo-strategy.md), [12-page metadata map](seo-map.md) and [CSV](seo-map.csv) are current. Continue in this checkout.
+The latest user request was to add the two owner-confirmed surf shops, Magic Bay and Reef Point, with their wide range of surfboards and equipment. This is implemented on Home, Surf and About in EN/FR, including metadata. The descriptive image filenames and earlier keyword work remain current; see [keyword-research.md](keyword-research.md), the [strategy](seo-strategy.md), [12-page metadata map](seo-map.md) and [CSV](seo-map.csv). Continue in this checkout.
 
-## Latest follow-up: descriptive image filenames
+## Latest follow-up: Magic Bay and Reef Point surf shops
+
+- The owner confirmed two surf shops and a wide selection of surfboards and equipment on 7 December. Shared shop data lives in `src/data/surf-shops.ts`; `SurfShops.astro` provides the static bilingual section with decorative surfboard drawings, individual shop anchors and links to the contact section.
+- Added a homepage preview, the full section on Surf and a short shop introduction on About in both languages. The old unverified equipment placeholder now reflects the confirmed board/equipment range. Updated the six page descriptions, SEO reports, keyword record and outstanding-content checklist.
+- Shop addresses, hours, photographs, prices, brands and sales/rental terms have not been supplied. No specific programme inclusions were inferred. Existing room/programme IDs and approval flags remain unchanged.
+- Verification: catalogue/Astro/TypeScript checks passed with zero diagnostics; production build succeeded; all 34 tests passed. Production-browser checks passed all six affected pages at 320, 390, 768 and 1280 pixels, with no horizontal overflow, missing shop names, broken loaded images or browser errors. French homepage-to-shop and shop-to-contact navigation passed. Desktop and French mobile screenshots were inspected.
+- Ignored browser artifacts: `output/playwright/surf-shops-checks.js`, `surf-shops-desktop.png` and `surf-shops-fr-mobile.png`. No dependencies or live deployment changed. Keep the user-requested development server running at `http://127.0.0.1:3000`.
+
+## Earlier follow-up: descriptive image filenames
 
 - Renamed 24 real room photos using brand, visible room/detail and confirmed Imsouane location, for example `ocean-nomad-balcony-room-imsouane.jpg`. Nine stock files now describe their subjects with an `illustration` suffix and no unverified location. Desktop originals were not modified.
 - Renamed all 165 optimized WebP files while preserving their content hashes and width suffixes. Renamed the branded social card to `ocean-nomad-imsouane-social-card.png` and updated Open Graph/Twitter references and generation. SHA-256 checks verified all 199 renamed image files were byte-for-byte unchanged. `npm run images` reused all 165 outputs, with zero image regeneration.

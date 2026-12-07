@@ -2,6 +2,18 @@
 
 Latest verification: 7 December 2026 (Africa/Casablanca); earlier checks are dated below. Dependency installation and the first design checks began on 2 December. Environment: Windows PowerShell, Node 24.13.0, npm 11.6.2.
 
+## Magic Bay and Reef Point surf shops follow-up
+
+Verified on 7 December 2026 after adding the two owner-confirmed shops:
+
+- `npm run check` passed catalogue validation with zero Astro/TypeScript errors, warnings or hints. Production build succeeded and all 34 existing tests passed. No dependencies changed.
+- Production-browser checks passed Home, Surf and About in both languages at 320, 390, 768 and 1280 pixels: 24 successful page/viewport checks, one H1 per page, both shop names present, updated descriptions, no horizontal overflow, no broken loaded images and no browser errors.
+- The French homepage shop link reached `/fr/surf#magic-bay`; the equipment contact link reached `/fr/a-propos#contact`. Both anchor targets exist.
+- Inspected desktop and 320-pixel French mobile screenshots of the new shop section. The section uses static text and decorative SVG boards, without implying that stock photography depicts the shops.
+- SEO reports were regenerated for all 12 pages. `git diff --check` passed. Shop addresses, hours, photographs, prices and sales/rental terms remain owner-dependent; no programme approval flags were changed.
+
+Ignored artifacts are in `output/playwright/surf-shops-checks.js`, `surf-shops-desktop.png` and `surf-shops-fr-mobile.png`. No live deployment or ranking measurement was performed.
+
 ## Descriptive image filename follow-up
 
 Verified on 7 December 2026:

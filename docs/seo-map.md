@@ -23,6 +23,8 @@ Primary sources reviewed:
 
 Competitor information informs search intent only. No competitor prices, amenities or testimonials were copied into Ocean Nomad content.
 
+Owner-confirmed update, 7 December 2026: Magic Bay and Reef Point are Ocean Nomad’s two surf shops with a wide selection of surfboards and equipment. These names and facts now appear on Home, Surf and About in both languages. Shop addresses, hours, prices and rental/sales terms have not been supplied; programme approval remains separate.
+
 ## Implementation
 
 Every public page has one H1, unique metadata, a canonical URL, EN/FR/x-default alternates, Open Graph/Twitter metadata and BreadcrumbList. LodgingBusiness includes only the supplied name and Imsouane/Morocco locality, with no invented rates, reviews, street address or coordinates. The sitemap contains 12 pages. Booking queries canonicalize to the base page. Unknown pages return HTTP 404.
@@ -37,8 +39,8 @@ With the current local configuration, HTML includes noindex and robots disallows
 - Internal links: /surf; /accommodation; /activities; /about; /book
 - Current title: Surf Camp & Villa in Imsouane, Morocco | Ocean Nomad
 - Proposed title (retained): Surf Camp & Villa in Imsouane, Morocco | Ocean Nomad
-- Current description: Plan your Morocco surf holiday in Imsouane with Ocean Nomad. Explore five villa rooms, compare surf stay ideas and enquire about dates and availability.
-- Proposed description (retained): Plan your Morocco surf holiday in Imsouane with Ocean Nomad. Explore five villa rooms, compare surf stay ideas and enquire about dates and availability.
+- Current description: Surf and stay with Ocean Nomad in Imsouane. Five villa rooms and two surf shops, Magic Bay and Reef Point, with a wide range of surfboards and equipment.
+- Proposed description (retained): Surf and stay with Ocean Nomad in Imsouane. Five villa rooms and two surf shops, Magic Bay and Reef Point, with a wide range of surfboards and equipment.
 - Current H1: Surf & stay in Imsouane.
 - Proposed H1 (implemented): Surf & stay in Imsouane.
 
@@ -58,13 +60,13 @@ With the current local configuration, HTML includes noindex and robots disallows
 ### EN /surf
 
 - Intent: Commercial investigation
-- Keywords: surf lessons Imsouane; beginner surf lessons Imsouane; Imsouane longboard; Imsouane or Taghazout; surf trip Morocco
-- Priorities: Lesson/longboard planning answers and Imsouane–Taghazout comparison implemented; confirm services, qualifications, equipment, duration, group sizes, inclusions and prices before promising offers
+- Keywords: Magic Bay surf shop; Reef Point surf shop; surfboards and equipment; surf lessons Imsouane; beginner surf lessons Imsouane; Imsouane longboard; Imsouane or Taghazout; surf trip Morocco
+- Priorities: Owner-confirmed Magic Bay and Reef Point shops with boards/equipment implemented; lesson/longboard planning and destination comparison retained; confirm shop addresses, hours, photos, prices and rental/sales terms separately
 - Internal links: /book; /activities; /accommodation
 - Current title: Surf in Imsouane: Lessons & Surf Trip Ideas | Ocean Nomad
 - Proposed title (retained): Surf in Imsouane: Lessons & Surf Trip Ideas | Ocean Nomad
-- Current description: Planning surf lessons or a longboard trip in Imsouane? Explore the Bay, compare Imsouane and Taghazout, and ask about Ocean Nomad’s proposed surf stays.
-- Proposed description (retained): Planning surf lessons or a longboard trip in Imsouane? Explore the Bay, compare Imsouane and Taghazout, and ask about Ocean Nomad’s proposed surf stays.
+- Current description: Meet Magic Bay and Reef Point, Ocean Nomad’s two surf shops. Explore a wide selection of surfboards and equipment, and plan your Imsouane surf stay.
+- Proposed description (retained): Meet Magic Bay and Reef Point, Ocean Nomad’s two surf shops. Explore a wide selection of surfboards and equipment, and plan your Imsouane surf stay.
 - Current H1: Surf in Imsouane, at your pace.
 - Proposed H1 (implemented): Surf in Imsouane, at your pace.
 
@@ -89,8 +91,8 @@ With the current local configuration, HTML includes noindex and robots disallows
 - Internal links: /book; /surf; /accommodation
 - Current title: Our Story & Contact in Imsouane | Ocean Nomad
 - Proposed title (retained): Our Story & Contact in Imsouane | Ocean Nomad
-- Current description: Meet the idea behind Ocean Nomad, a surf camp and villa in Imsouane, Morocco. Discover the destination, plan your journey and get in touch.
-- Proposed description (retained): Meet the idea behind Ocean Nomad, a surf camp and villa in Imsouane, Morocco. Discover the destination, plan your journey and get in touch.
+- Current description: Meet Ocean Nomad, its villa and two surf shops, Magic Bay and Reef Point. Discover Imsouane and get in touch about rooms, surfboards and surf equipment.
+- Proposed description (retained): Meet Ocean Nomad, its villa and two surf shops, Magic Bay and Reef Point. Discover Imsouane and get in touch about rooms, surfboards and surf equipment.
 - Current H1: A place. A feeling. A little freedom.
 - Proposed H1 (not applied): Ocean Nomad, Imsouane.
 
@@ -115,8 +117,8 @@ With the current local configuration, HTML includes noindex and robots disallows
 - Internal links: /fr/surf; /fr/hebergement; /fr/activites; /fr/a-propos; /fr/reservation
 - Current title: Surf Camp et Villa à Imsouane, Maroc | Ocean Nomad
 - Proposed title (retained): Surf Camp et Villa à Imsouane, Maroc | Ocean Nomad
-- Current description: Préparez votre séjour surf au Maroc à Imsouane avec Ocean Nomad. Découvrez cinq chambres de villa et nos idées de séjour, puis demandez les disponibilités.
-- Proposed description (retained): Préparez votre séjour surf au Maroc à Imsouane avec Ocean Nomad. Découvrez cinq chambres de villa et nos idées de séjour, puis demandez les disponibilités.
+- Current description: Surf et séjour à Imsouane avec Ocean Nomad. Cinq chambres de villa et deux surf shops, Magic Bay et Reef Point, pour les planches et le matériel de surf.
+- Proposed description (retained): Surf et séjour à Imsouane avec Ocean Nomad. Cinq chambres de villa et deux surf shops, Magic Bay et Reef Point, pour les planches et le matériel de surf.
 - Current H1: Surf et séjour à Imsouane.
 - Proposed H1 (implemented): Surf et séjour à Imsouane.
 
@@ -136,13 +138,13 @@ With the current local configuration, HTML includes noindex and robots disallows
 ### FR /fr/surf
 
 - Intent: Commercial investigation
-- Keywords: cours de surf Imsouane; cours de surf débutant Imsouane; longboard Imsouane; Taghazout ou Imsouane; surf trip Maroc
-- Priorities: Lesson/longboard planning answers and Imsouane–Taghazout comparison implemented; confirm services, qualifications, equipment, duration, group sizes, inclusions and prices before promising offers
+- Keywords: surf shop Magic Bay; surf shop Reef Point; planches et matériel de surf; cours de surf Imsouane; cours de surf débutant Imsouane; longboard Imsouane; Taghazout ou Imsouane; surf trip Maroc
+- Priorities: Owner-confirmed Magic Bay and Reef Point shops with boards/equipment implemented; lesson/longboard planning and destination comparison retained; confirm shop addresses, hours, photos, prices and rental/sales terms separately
 - Internal links: /fr/reservation; /fr/activites; /fr/hebergement
 - Current title: Surf à Imsouane : Cours et Idées de Séjour | Ocean Nomad
 - Proposed title (retained): Surf à Imsouane : Cours et Idées de Séjour | Ocean Nomad
-- Current description: Envie de cours de surf ou de longboard à Imsouane ? Découvrez la Baie, comparez Imsouane et Taghazout et renseignez-vous sur nos projets de séjour surf.
-- Proposed description (retained): Envie de cours de surf ou de longboard à Imsouane ? Découvrez la Baie, comparez Imsouane et Taghazout et renseignez-vous sur nos projets de séjour surf.
+- Current description: Découvrez Magic Bay et Reef Point, les deux surf shops Ocean Nomad : un grand choix de planches et de matériel pour préparer votre séjour surf à Imsouane.
+- Proposed description (retained): Découvrez Magic Bay et Reef Point, les deux surf shops Ocean Nomad : un grand choix de planches et de matériel pour préparer votre séjour surf à Imsouane.
 - Current H1: Le surf à Imsouane, à votre rythme.
 - Proposed H1 (implemented): Le surf à Imsouane, à votre rythme.
 
@@ -167,8 +169,8 @@ With the current local configuration, HTML includes noindex and robots disallows
 - Internal links: /fr/reservation; /fr/surf; /fr/hebergement
 - Current title: Notre Histoire et Contact à Imsouane | Ocean Nomad
 - Proposed title (retained): Notre Histoire et Contact à Imsouane | Ocean Nomad
-- Current description: Découvrez l’esprit Ocean Nomad, un projet de surf camp et de villa à Imsouane au Maroc. Explorez la destination, préparez votre trajet et contactez-nous.
-- Proposed description (retained): Découvrez l’esprit Ocean Nomad, un projet de surf camp et de villa à Imsouane au Maroc. Explorez la destination, préparez votre trajet et contactez-nous.
+- Current description: Découvrez Ocean Nomad, sa villa et ses deux surf shops, Magic Bay et Reef Point. Parlons de votre séjour à Imsouane, des planches et du matériel de surf.
+- Proposed description (retained): Découvrez Ocean Nomad, sa villa et ses deux surf shops, Magic Bay et Reef Point. Parlons de votre séjour à Imsouane, des planches et du matériel de surf.
 - Current H1: Un lieu. Une émotion. La liberté.
 - Proposed H1 (not applied): Ocean Nomad, Imsouane.
 

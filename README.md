@@ -45,6 +45,7 @@ For production preview, run `npm run build` before `npm run preview`. The previe
 - An editorial homepage, responsive local images, CSS-driven moving gallery, keyboard-accessible room lightboxes and programme filters.
 - An animated coastal map on Home, Surf and About in both languages, with five selectable destinations, Google Maps links, keyboard controls and reduced-motion support. It works without JavaScript.
 - Five villa rooms with 24 owner-supplied photographs, an animated room selector, swipeable galleries and a homepage room preview. Room descriptions cover visible details; rates and guest limits remain on enquiry.
+- Owner-confirmed surf shops **Magic Bay** and **Reef Point**, with a wide choice of surfboards and surf equipment, featured on Home, Surf and About in both languages.
 - Booking selections from validated query parameters; optional session storage contains only room/programme preferences, never guest information.
 - Live bilingual stay summaries, date-picker limits matching server validation, accessible field feedback and safe retries after interrupted submissions.
 - Booking, contact and newsletter JSON endpoints with validation, origin checks, bounded payloads, honeypot, rate limiting and process-local deduplication.

@@ -4,6 +4,8 @@ Research and implementation: 7 December 2026, Africa/Casablanca. The owner reque
 
 ## What makes a keyword useful here
 
+Owner-confirmed shop update: Magic Bay and Reef Point are Ocean Nomad's two surf shops, with a wide selection of surfboards and equipment. Their names and the equipment range now appear on Home, Surf and About in both languages, including relevant metadata. The page map includes these branded terms; no new volume estimates were inferred from this owner information. Exact shop locations, rental/sales terms and programme inclusions remain separate facts to confirm.
+
 Prioritise a close match to Ocean Nomad's Imsouane location and the visitor's next decision: choosing a camp, comparing a room, planning lessons or making an enquiry. Regional terms can introduce that decision; destination comparisons can help visitors considering Taghazout discover Imsouane. These are relevance/intent judgments, not measured search-volume or conversion rankings. Search Console, Keyword Planner and a paid keyword dataset were not available; no monthly volumes, difficulty numbers or ranking guarantees are supplied.
 
 ## Research evidence
