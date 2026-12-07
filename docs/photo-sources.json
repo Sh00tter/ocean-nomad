@@ -1,15 +1,15 @@
 {
   "notice": "Illustrative Unsplash stock images. These do not depict Ocean Nomad, its rooms, its team or confirmed services. Replace with owner-approved photographs before launch. Unsplash license: https://unsplash.com/license",
   "sources": {
-    "surf": "https://images.unsplash.com/photo-1502680390469-be75c86b636f",
-    "coast": "https://images.unsplash.com/photo-1455729552865-3658a5d39692",
-    "room": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
-    "interior": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
-    "yoga": "https://images.unsplash.com/photo-1506126613408-eca07ce68773",
-    "dunes": "https://images.unsplash.com/photo-1509316785289-025f5b846b35",
-    "coastline": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda",
-    "sunset": "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1",
-    "food": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38"
+    "surfer-inside-turquoise-wave-illustration": "https://images.unsplash.com/photo-1502680390469-be75c86b636f",
+    "surfer-riding-turquoise-wave-illustration": "https://images.unsplash.com/photo-1455729552865-3658a5d39692",
+    "double-bed-bedroom-illustration": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+    "living-room-sofas-plants-illustration": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+    "seated-yoga-meditation-illustration": "https://images.unsplash.com/photo-1506126613408-eca07ce68773",
+    "desert-sand-dunes-illustration": "https://images.unsplash.com/photo-1509316785289-025f5b846b35",
+    "sandy-beach-sunset-illustration": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda",
+    "pink-sunset-rocky-shore-illustration": "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1",
+    "avocado-pomegranate-salad-illustration": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38"
   },
   "ownerPhotographs": {
     "providedBy": "User, with instructions to use the villa room photographs on the Stay section.",
@@ -17,99 +17,99 @@
     "note": "24 selected images from 41 photographs in five room folders. Original files were copied without modification. Room labels are descriptive; capacities, rates and private-bathroom arrangements were not inferred.",
     "files": [
       {
-        "asset": "villa-room-1-01.jpg",
+        "asset": "ocean-nomad-dormitory-bunk-beds-imsouane.jpg",
         "source": "room1 dortoir\\WhatsApp Image 2026-11-02 at 20.20.53 (1).jpeg"
       },
       {
-        "asset": "villa-room-1-02.jpg",
+        "asset": "ocean-nomad-dormitory-terracotta-floor-imsouane.jpg",
         "source": "room1 dortoir\\WhatsApp Image 2026-11-02 at 20.20.52 (10).jpeg"
       },
       {
-        "asset": "villa-room-1-03.jpg",
+        "asset": "ocean-nomad-bunk-bed-storage-drawers-imsouane.jpg",
         "source": "room1 dortoir\\WhatsApp Image 2026-11-02 at 20.20.53.jpeg"
       },
       {
-        "asset": "villa-room-1-04.jpg",
+        "asset": "ocean-nomad-dormitory-bathroom-doorway-imsouane.jpg",
         "source": "room1 dortoir\\WhatsApp Image 2026-11-02 at 20.20.52.jpeg"
       },
       {
-        "asset": "villa-room-1-05.jpg",
+        "asset": "ocean-nomad-dormitory-tiled-shower-imsouane.jpg",
         "source": "room1 dortoir\\WhatsApp Image 2026-11-02 at 20.20.48.jpeg"
       },
       {
-        "asset": "villa-room-2-01.jpg",
+        "asset": "ocean-nomad-cosy-room-wooden-beds-imsouane.jpg",
         "source": "room2\\WhatsApp Image 2026-11-02 at 20.18.20 (3).jpeg"
       },
       {
-        "asset": "villa-room-2-02.jpg",
+        "asset": "ocean-nomad-cosy-room-woven-details-imsouane.jpg",
         "source": "room2\\WhatsApp Image 2026-11-02 at 20.18.20 (5).jpeg"
       },
       {
-        "asset": "villa-room-2-03.jpg",
+        "asset": "ocean-nomad-cosy-room-doorway-imsouane.jpg",
         "source": "room2\\WhatsApp Image 2026-11-02 at 20.18.20 (6).jpeg"
       },
       {
-        "asset": "villa-room-2-04.jpg",
+        "asset": "ocean-nomad-cosy-room-washbasin-doorway-imsouane.jpg",
         "source": "room2\\WhatsApp Image 2026-11-02 at 20.18.19 (3).jpeg"
       },
       {
-        "asset": "villa-room-2-05.jpg",
+        "asset": "ocean-nomad-cosy-room-tiled-bathroom-imsouane.jpg",
         "source": "room2\\WhatsApp Image 2026-11-02 at 20.18.19.jpeg"
       },
       {
-        "asset": "villa-room-3-01.jpg",
+        "asset": "ocean-nomad-sunlit-room-amber-window-imsouane.jpg",
         "source": "romm3\\WhatsApp Image 2026-11-02 at 20.22.33 (7).jpeg"
       },
       {
-        "asset": "villa-room-3-02.jpg",
+        "asset": "ocean-nomad-sunlit-room-patterned-floor-imsouane.jpg",
         "source": "romm3\\WhatsApp Image 2026-11-02 at 20.22.33 (1).jpeg"
       },
       {
-        "asset": "villa-room-3-03.jpg",
+        "asset": "ocean-nomad-sunlit-room-woven-decor-imsouane.jpg",
         "source": "romm3\\WhatsApp Image 2026-11-02 at 20.22.33 (6).jpeg"
       },
       {
-        "asset": "villa-room-3-04.jpg",
+        "asset": "ocean-nomad-sunlit-room-entrance-imsouane.jpg",
         "source": "romm3\\WhatsApp Image 2026-11-02 at 20.22.33.jpeg"
       },
       {
-        "asset": "villa-room-4-01.jpg",
+        "asset": "ocean-nomad-double-single-room-imsouane.jpg",
         "source": "room4\\WhatsApp Image 2026-11-02 at 20.23.33.jpeg"
       },
       {
-        "asset": "villa-room-4-02.jpg",
+        "asset": "ocean-nomad-double-bed-amber-window-imsouane.jpg",
         "source": "room4\\WhatsApp Image 2026-11-02 at 20.23.35 (5).jpeg"
       },
       {
-        "asset": "villa-room-4-03.jpg",
+        "asset": "ocean-nomad-single-bed-woven-decor-imsouane.jpg",
         "source": "room4\\WhatsApp Image 2026-11-02 at 20.23.34.jpeg"
       },
       {
-        "asset": "villa-room-4-04.jpg",
+        "asset": "ocean-nomad-double-single-room-washbasin-imsouane.jpg",
         "source": "room4\\WhatsApp Image 2026-11-02 at 20.23.38 (1).jpeg"
       },
       {
-        "asset": "villa-room-4-05.jpg",
+        "asset": "ocean-nomad-double-single-room-shower-imsouane.jpg",
         "source": "room4\\WhatsApp Image 2026-11-02 at 20.23.35.jpeg"
       },
       {
-        "asset": "villa-room-5-01.jpg",
+        "asset": "ocean-nomad-balcony-room-imsouane.jpg",
         "source": "room5  with balcon\\WhatsApp Image 2026-11-02 at 20.14.14.jpeg"
       },
       {
-        "asset": "villa-room-5-02.jpg",
+        "asset": "ocean-nomad-balcony-room-bedding-imsouane.jpg",
         "source": "room5  with balcon\\WhatsApp Ima.14.jpeg"
       },
       {
-        "asset": "villa-room-5-03.jpg",
+        "asset": "ocean-nomad-balcony-room-entrance-imsouane.jpg",
         "source": "room5  with balcon\\i.jpeg"
       },
       {
-        "asset": "villa-room-5-04.jpg",
+        "asset": "ocean-nomad-balcony-street-view-imsouane.jpg",
         "source": "room5  with balcon\\WhatsApp Imat 20.14.16.jpeg"
       },
       {
-        "asset": "villa-room-5-05.jpg",
+        "asset": "ocean-nomad-balcony-room-bathroom-imsouane.jpg",
         "source": "room5  with balcon\\WhatsApp Image 2026-11-02 at 20.14.16.jpeg"
       }
     ]

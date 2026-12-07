@@ -6,9 +6,18 @@ Saved on 7 December 2026, Africa/Casablanca.
 
 The project is already implemented in `C:\Users\marouan\Documents\ocean nomad`. Continue in this repository; do not recreate the starter. Read the original requirements in [prompt.md](../prompt.md) and the setup guide in [README.md](../README.md).
 
-The latest user request was to research and use attractive Imsouane, Taghazout and surf keywords. This is implemented in the EN/FR pages and recorded in [keyword-research.md](keyword-research.md). The [strategy](seo-strategy.md), [12-page metadata map](seo-map.md) and [CSV](seo-map.csv) are current. Continue in this checkout. The earlier animated coastal map remains complete on Home, Surf and About in English and French.
+The latest user request was to apply descriptive image filenames for SEO. All 33 source photos and their 165 optimized versions now have descriptive names; the branded social image was renamed too. All image references and provenance are current. The earlier keyword work is implemented in EN/FR and recorded in [keyword-research.md](keyword-research.md). The [strategy](seo-strategy.md), [12-page metadata map](seo-map.md) and [CSV](seo-map.csv) are current. Continue in this checkout.
 
-## Latest follow-up: researched keywords applied to the website
+## Latest follow-up: descriptive image filenames
+
+- Renamed 24 real room photos using brand, visible room/detail and confirmed Imsouane location, for example `ocean-nomad-balcony-room-imsouane.jpg`. Nine stock files now describe their subjects with an `illustration` suffix and no unverified location. Desktop originals were not modified.
+- Renamed all 165 optimized WebP files while preserving their content hashes and width suffixes. Renamed the branded social card to `ocean-nomad-imsouane-social-card.png` and updated Open Graph/Twitter references and generation. SHA-256 checks verified all 199 renamed image files were byte-for-byte unchanged. `npm run images` reused all 165 outputs, with zero image regeneration.
+- Updated catalogue photo keys/room image arrays, homepage/inner-page/marquee/activity references, existing test fixtures and photo provenance. Room and programme IDs remain stable. Accurate bilingual alt text remains in place.
+- The optional stock downloader now reads its filename/URL list from `docs/photo-sources.json` and does not overwrite owner-photo provenance. A no-download run with all nine source files present succeeded.
+- Verification: catalogue/Astro/TypeScript checks passed with zero errors/warnings/hints; production build succeeded; all 34 tests passed. All 166 generated image/social URLs returned HTTP 200 with an image content type. Browser checks passed all 12 pages at 320/390 pixels without broken loaded images, overflow or browser errors; French booking preference restoration passed. Whitespace check passed. No dependency or live-deployment changes.
+- Ignored migration artifacts in `output/image-filename-update/` contain the old/new mapping, guarded PowerShell rename helper and before/after byte-check CSV. They are review artifacts, not part of the build. Future filename changes must update image keys/references and regenerate the manifest; see [editing-content.md](editing-content.md).
+
+## Earlier follow-up: researched keywords applied to the website
 
 - Researched English/French camp, lesson, accommodation, Morocco surf holiday, longboard and Imsouane-versus-Taghazout search themes. First-party camp pages establish offer vocabulary; official regional/ONMT tourism sources establish destination context. Priorities are qualitative; no search volumes or ranking forecasts were claimed.
 - Updated six titles, eight descriptions and eight H1s across Home, Accommodation, Surf and Activities in both languages. Home retains the editorial two-line serif hero, now “Surf & stay in Imsouane” / “Surf et séjour à Imsouane”. Added descriptive room/surf links and a homepage destination-comparison link.

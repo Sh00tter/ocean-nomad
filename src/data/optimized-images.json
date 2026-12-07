@@ -1,826 +1,826 @@
 {
-  "coast": {
-    "src": "/images/optimized/coast-869ed9793f7c-1800.webp",
-    "srcSet": "/images/optimized/coast-869ed9793f7c-320.webp 320w, /images/optimized/coast-869ed9793f7c-640.webp 640w, /images/optimized/coast-869ed9793f7c-960.webp 960w, /images/optimized/coast-869ed9793f7c-1440.webp 1440w, /images/optimized/coast-869ed9793f7c-1800.webp 1800w",
-    "width": 1800,
-    "height": 1200,
-    "thumbnail": "/images/optimized/coast-869ed9793f7c-160.webp",
-    "variants": [
-      {
-        "width": 320,
-        "src": "/images/optimized/coast-869ed9793f7c-320.webp"
-      },
-      {
-        "width": 640,
-        "src": "/images/optimized/coast-869ed9793f7c-640.webp"
-      },
-      {
-        "width": 960,
-        "src": "/images/optimized/coast-869ed9793f7c-960.webp"
-      },
-      {
-        "width": 1440,
-        "src": "/images/optimized/coast-869ed9793f7c-1440.webp"
-      },
-      {
-        "width": 1800,
-        "src": "/images/optimized/coast-869ed9793f7c-1800.webp"
-      }
-    ]
-  },
-  "coastline": {
-    "src": "/images/optimized/coastline-f9fafa0519dc-1800.webp",
-    "srcSet": "/images/optimized/coastline-f9fafa0519dc-320.webp 320w, /images/optimized/coastline-f9fafa0519dc-640.webp 640w, /images/optimized/coastline-f9fafa0519dc-960.webp 960w, /images/optimized/coastline-f9fafa0519dc-1440.webp 1440w, /images/optimized/coastline-f9fafa0519dc-1800.webp 1800w",
-    "width": 1800,
-    "height": 1166,
-    "thumbnail": "/images/optimized/coastline-f9fafa0519dc-160.webp",
-    "variants": [
-      {
-        "width": 320,
-        "src": "/images/optimized/coastline-f9fafa0519dc-320.webp"
-      },
-      {
-        "width": 640,
-        "src": "/images/optimized/coastline-f9fafa0519dc-640.webp"
-      },
-      {
-        "width": 960,
-        "src": "/images/optimized/coastline-f9fafa0519dc-960.webp"
-      },
-      {
-        "width": 1440,
-        "src": "/images/optimized/coastline-f9fafa0519dc-1440.webp"
-      },
-      {
-        "width": 1800,
-        "src": "/images/optimized/coastline-f9fafa0519dc-1800.webp"
-      }
-    ]
-  },
-  "dunes": {
-    "src": "/images/optimized/dunes-be2b4235e81f-1800.webp",
-    "srcSet": "/images/optimized/dunes-be2b4235e81f-320.webp 320w, /images/optimized/dunes-be2b4235e81f-640.webp 640w, /images/optimized/dunes-be2b4235e81f-960.webp 960w, /images/optimized/dunes-be2b4235e81f-1440.webp 1440w, /images/optimized/dunes-be2b4235e81f-1800.webp 1800w",
-    "width": 1800,
-    "height": 1192,
-    "thumbnail": "/images/optimized/dunes-be2b4235e81f-160.webp",
-    "variants": [
-      {
-        "width": 320,
-        "src": "/images/optimized/dunes-be2b4235e81f-320.webp"
-      },
-      {
-        "width": 640,
-        "src": "/images/optimized/dunes-be2b4235e81f-640.webp"
-      },
-      {
-        "width": 960,
-        "src": "/images/optimized/dunes-be2b4235e81f-960.webp"
-      },
-      {
-        "width": 1440,
-        "src": "/images/optimized/dunes-be2b4235e81f-1440.webp"
-      },
-      {
-        "width": 1800,
-        "src": "/images/optimized/dunes-be2b4235e81f-1800.webp"
-      }
-    ]
-  },
-  "food": {
-    "src": "/images/optimized/food-9e730ada7f0a-1800.webp",
-    "srcSet": "/images/optimized/food-9e730ada7f0a-320.webp 320w, /images/optimized/food-9e730ada7f0a-640.webp 640w, /images/optimized/food-9e730ada7f0a-960.webp 960w, /images/optimized/food-9e730ada7f0a-1440.webp 1440w, /images/optimized/food-9e730ada7f0a-1800.webp 1800w",
+  "avocado-pomegranate-salad-illustration": {
+    "src": "/images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-1800.webp",
+    "srcSet": "/images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-320.webp 320w, /images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-640.webp 640w, /images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-960.webp 960w, /images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-1440.webp 1440w, /images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-1800.webp 1800w",
     "width": 1800,
     "height": 2700,
-    "thumbnail": "/images/optimized/food-9e730ada7f0a-160.webp",
+    "thumbnail": "/images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/food-9e730ada7f0a-320.webp"
+        "src": "/images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/food-9e730ada7f0a-640.webp"
+        "src": "/images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/food-9e730ada7f0a-960.webp"
+        "src": "/images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-960.webp"
       },
       {
         "width": 1440,
-        "src": "/images/optimized/food-9e730ada7f0a-1440.webp"
+        "src": "/images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-1440.webp"
       },
       {
         "width": 1800,
-        "src": "/images/optimized/food-9e730ada7f0a-1800.webp"
+        "src": "/images/optimized/avocado-pomegranate-salad-illustration-9e730ada7f0a-1800.webp"
       }
     ]
   },
-  "interior": {
-    "src": "/images/optimized/interior-245cccaa4d71-1800.webp",
-    "srcSet": "/images/optimized/interior-245cccaa4d71-320.webp 320w, /images/optimized/interior-245cccaa4d71-640.webp 640w, /images/optimized/interior-245cccaa4d71-960.webp 960w, /images/optimized/interior-245cccaa4d71-1440.webp 1440w, /images/optimized/interior-245cccaa4d71-1800.webp 1800w",
+  "desert-sand-dunes-illustration": {
+    "src": "/images/optimized/desert-sand-dunes-illustration-be2b4235e81f-1800.webp",
+    "srcSet": "/images/optimized/desert-sand-dunes-illustration-be2b4235e81f-320.webp 320w, /images/optimized/desert-sand-dunes-illustration-be2b4235e81f-640.webp 640w, /images/optimized/desert-sand-dunes-illustration-be2b4235e81f-960.webp 960w, /images/optimized/desert-sand-dunes-illustration-be2b4235e81f-1440.webp 1440w, /images/optimized/desert-sand-dunes-illustration-be2b4235e81f-1800.webp 1800w",
+    "width": 1800,
+    "height": 1192,
+    "thumbnail": "/images/optimized/desert-sand-dunes-illustration-be2b4235e81f-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/desert-sand-dunes-illustration-be2b4235e81f-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/desert-sand-dunes-illustration-be2b4235e81f-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/desert-sand-dunes-illustration-be2b4235e81f-960.webp"
+      },
+      {
+        "width": 1440,
+        "src": "/images/optimized/desert-sand-dunes-illustration-be2b4235e81f-1440.webp"
+      },
+      {
+        "width": 1800,
+        "src": "/images/optimized/desert-sand-dunes-illustration-be2b4235e81f-1800.webp"
+      }
+    ]
+  },
+  "double-bed-bedroom-illustration": {
+    "src": "/images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-1800.webp",
+    "srcSet": "/images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-320.webp 320w, /images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-640.webp 640w, /images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-960.webp 960w, /images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-1440.webp 1440w, /images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-1800.webp 1800w",
+    "width": 1800,
+    "height": 1200,
+    "thumbnail": "/images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-960.webp"
+      },
+      {
+        "width": 1440,
+        "src": "/images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-1440.webp"
+      },
+      {
+        "width": 1800,
+        "src": "/images/optimized/double-bed-bedroom-illustration-d29c6a3427c6-1800.webp"
+      }
+    ]
+  },
+  "living-room-sofas-plants-illustration": {
+    "src": "/images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-1800.webp",
+    "srcSet": "/images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-320.webp 320w, /images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-640.webp 640w, /images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-960.webp 960w, /images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-1440.webp 1440w, /images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-1800.webp 1800w",
     "width": 1800,
     "height": 1350,
-    "thumbnail": "/images/optimized/interior-245cccaa4d71-160.webp",
+    "thumbnail": "/images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/interior-245cccaa4d71-320.webp"
+        "src": "/images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/interior-245cccaa4d71-640.webp"
+        "src": "/images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/interior-245cccaa4d71-960.webp"
+        "src": "/images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-960.webp"
       },
       {
         "width": 1440,
-        "src": "/images/optimized/interior-245cccaa4d71-1440.webp"
+        "src": "/images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-1440.webp"
       },
       {
         "width": 1800,
-        "src": "/images/optimized/interior-245cccaa4d71-1800.webp"
+        "src": "/images/optimized/living-room-sofas-plants-illustration-245cccaa4d71-1800.webp"
       }
     ]
   },
-  "room": {
-    "src": "/images/optimized/room-d29c6a3427c6-1800.webp",
-    "srcSet": "/images/optimized/room-d29c6a3427c6-320.webp 320w, /images/optimized/room-d29c6a3427c6-640.webp 640w, /images/optimized/room-d29c6a3427c6-960.webp 960w, /images/optimized/room-d29c6a3427c6-1440.webp 1440w, /images/optimized/room-d29c6a3427c6-1800.webp 1800w",
+  "pink-sunset-rocky-shore-illustration": {
+    "src": "/images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-1800.webp",
+    "srcSet": "/images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-320.webp 320w, /images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-640.webp 640w, /images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-960.webp 960w, /images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-1440.webp 1440w, /images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-1800.webp 1800w",
     "width": 1800,
     "height": 1200,
-    "thumbnail": "/images/optimized/room-d29c6a3427c6-160.webp",
+    "thumbnail": "/images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/room-d29c6a3427c6-320.webp"
+        "src": "/images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/room-d29c6a3427c6-640.webp"
+        "src": "/images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/room-d29c6a3427c6-960.webp"
+        "src": "/images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-960.webp"
       },
       {
         "width": 1440,
-        "src": "/images/optimized/room-d29c6a3427c6-1440.webp"
+        "src": "/images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-1440.webp"
       },
       {
         "width": 1800,
-        "src": "/images/optimized/room-d29c6a3427c6-1800.webp"
+        "src": "/images/optimized/pink-sunset-rocky-shore-illustration-b49cbad7b53b-1800.webp"
       }
     ]
   },
-  "sunset": {
-    "src": "/images/optimized/sunset-b49cbad7b53b-1800.webp",
-    "srcSet": "/images/optimized/sunset-b49cbad7b53b-320.webp 320w, /images/optimized/sunset-b49cbad7b53b-640.webp 640w, /images/optimized/sunset-b49cbad7b53b-960.webp 960w, /images/optimized/sunset-b49cbad7b53b-1440.webp 1440w, /images/optimized/sunset-b49cbad7b53b-1800.webp 1800w",
+  "sandy-beach-sunset-illustration": {
+    "src": "/images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-1800.webp",
+    "srcSet": "/images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-320.webp 320w, /images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-640.webp 640w, /images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-960.webp 960w, /images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-1440.webp 1440w, /images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-1800.webp 1800w",
     "width": 1800,
-    "height": 1200,
-    "thumbnail": "/images/optimized/sunset-b49cbad7b53b-160.webp",
+    "height": 1166,
+    "thumbnail": "/images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/sunset-b49cbad7b53b-320.webp"
+        "src": "/images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/sunset-b49cbad7b53b-640.webp"
+        "src": "/images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/sunset-b49cbad7b53b-960.webp"
+        "src": "/images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-960.webp"
       },
       {
         "width": 1440,
-        "src": "/images/optimized/sunset-b49cbad7b53b-1440.webp"
+        "src": "/images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-1440.webp"
       },
       {
         "width": 1800,
-        "src": "/images/optimized/sunset-b49cbad7b53b-1800.webp"
+        "src": "/images/optimized/sandy-beach-sunset-illustration-f9fafa0519dc-1800.webp"
       }
     ]
   },
-  "surf": {
-    "src": "/images/optimized/surf-81ebc0c87809-1920.webp",
-    "srcSet": "/images/optimized/surf-81ebc0c87809-320.webp 320w, /images/optimized/surf-81ebc0c87809-640.webp 640w, /images/optimized/surf-81ebc0c87809-960.webp 960w, /images/optimized/surf-81ebc0c87809-1440.webp 1440w, /images/optimized/surf-81ebc0c87809-1920.webp 1920w",
+  "seated-yoga-meditation-illustration": {
+    "src": "/images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-1800.webp",
+    "srcSet": "/images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-320.webp 320w, /images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-640.webp 640w, /images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-960.webp 960w, /images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-1440.webp 1440w, /images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-1800.webp 1800w",
+    "width": 1800,
+    "height": 2093,
+    "thumbnail": "/images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-960.webp"
+      },
+      {
+        "width": 1440,
+        "src": "/images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-1440.webp"
+      },
+      {
+        "width": 1800,
+        "src": "/images/optimized/seated-yoga-meditation-illustration-9a207a2327a9-1800.webp"
+      }
+    ]
+  },
+  "surfer-inside-turquoise-wave-illustration": {
+    "src": "/images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-1920.webp",
+    "srcSet": "/images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-320.webp 320w, /images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-640.webp 640w, /images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-960.webp 960w, /images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-1440.webp 1440w, /images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-1920.webp 1920w",
     "width": 2400,
     "height": 1600,
-    "thumbnail": "/images/optimized/surf-81ebc0c87809-160.webp",
+    "thumbnail": "/images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/surf-81ebc0c87809-320.webp"
+        "src": "/images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/surf-81ebc0c87809-640.webp"
+        "src": "/images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/surf-81ebc0c87809-960.webp"
+        "src": "/images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-960.webp"
       },
       {
         "width": 1440,
-        "src": "/images/optimized/surf-81ebc0c87809-1440.webp"
+        "src": "/images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-1440.webp"
       },
       {
         "width": 1920,
-        "src": "/images/optimized/surf-81ebc0c87809-1920.webp"
+        "src": "/images/optimized/surfer-inside-turquoise-wave-illustration-81ebc0c87809-1920.webp"
       }
     ]
   },
-  "yoga": {
-    "src": "/images/optimized/yoga-9a207a2327a9-1800.webp",
-    "srcSet": "/images/optimized/yoga-9a207a2327a9-320.webp 320w, /images/optimized/yoga-9a207a2327a9-640.webp 640w, /images/optimized/yoga-9a207a2327a9-960.webp 960w, /images/optimized/yoga-9a207a2327a9-1440.webp 1440w, /images/optimized/yoga-9a207a2327a9-1800.webp 1800w",
+  "surfer-riding-turquoise-wave-illustration": {
+    "src": "/images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-1800.webp",
+    "srcSet": "/images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-320.webp 320w, /images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-640.webp 640w, /images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-960.webp 960w, /images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-1440.webp 1440w, /images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-1800.webp 1800w",
     "width": 1800,
-    "height": 2093,
-    "thumbnail": "/images/optimized/yoga-9a207a2327a9-160.webp",
+    "height": 1200,
+    "thumbnail": "/images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/yoga-9a207a2327a9-320.webp"
+        "src": "/images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/yoga-9a207a2327a9-640.webp"
+        "src": "/images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/yoga-9a207a2327a9-960.webp"
+        "src": "/images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-960.webp"
       },
       {
         "width": 1440,
-        "src": "/images/optimized/yoga-9a207a2327a9-1440.webp"
+        "src": "/images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-1440.webp"
       },
       {
         "width": 1800,
-        "src": "/images/optimized/yoga-9a207a2327a9-1800.webp"
+        "src": "/images/optimized/surfer-riding-turquoise-wave-illustration-869ed9793f7c-1800.webp"
       }
     ]
   },
-  "villa-room-1-01": {
-    "src": "/images/optimized/villa-room-1-01-fa45546bebe8-1280.webp",
-    "srcSet": "/images/optimized/villa-room-1-01-fa45546bebe8-320.webp 320w, /images/optimized/villa-room-1-01-fa45546bebe8-640.webp 640w, /images/optimized/villa-room-1-01-fa45546bebe8-960.webp 960w, /images/optimized/villa-room-1-01-fa45546bebe8-1280.webp 1280w",
+  "ocean-nomad-balcony-room-bathroom-imsouane": {
+    "src": "/images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-320.webp 320w, /images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-640.webp 640w, /images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-960.webp 960w, /images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-1-01-fa45546bebe8-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-1-01-fa45546bebe8-320.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-1-01-fa45546bebe8-640.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-1-01-fa45546bebe8-960.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-1-01-fa45546bebe8-1280.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-bathroom-imsouane-d3c0ee3a315b-1280.webp"
       }
     ]
   },
-  "villa-room-1-02": {
-    "src": "/images/optimized/villa-room-1-02-2a989e441bb9-1280.webp",
-    "srcSet": "/images/optimized/villa-room-1-02-2a989e441bb9-320.webp 320w, /images/optimized/villa-room-1-02-2a989e441bb9-640.webp 640w, /images/optimized/villa-room-1-02-2a989e441bb9-960.webp 960w, /images/optimized/villa-room-1-02-2a989e441bb9-1280.webp 1280w",
+  "ocean-nomad-balcony-room-bedding-imsouane": {
+    "src": "/images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-320.webp 320w, /images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-640.webp 640w, /images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-960.webp 960w, /images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-1-02-2a989e441bb9-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-1-02-2a989e441bb9-320.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-1-02-2a989e441bb9-640.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-1-02-2a989e441bb9-960.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-1-02-2a989e441bb9-1280.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-bedding-imsouane-611c3a5550e1-1280.webp"
       }
     ]
   },
-  "villa-room-1-03": {
-    "src": "/images/optimized/villa-room-1-03-006fccf5dcee-1280.webp",
-    "srcSet": "/images/optimized/villa-room-1-03-006fccf5dcee-320.webp 320w, /images/optimized/villa-room-1-03-006fccf5dcee-640.webp 640w, /images/optimized/villa-room-1-03-006fccf5dcee-960.webp 960w, /images/optimized/villa-room-1-03-006fccf5dcee-1280.webp 1280w",
+  "ocean-nomad-balcony-room-entrance-imsouane": {
+    "src": "/images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-320.webp 320w, /images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-640.webp 640w, /images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-960.webp 960w, /images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-1-03-006fccf5dcee-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-1-03-006fccf5dcee-320.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-1-03-006fccf5dcee-640.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-1-03-006fccf5dcee-960.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-1-03-006fccf5dcee-1280.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-entrance-imsouane-98b7298ecc16-1280.webp"
       }
     ]
   },
-  "villa-room-1-04": {
-    "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-1280.webp",
-    "srcSet": "/images/optimized/villa-room-1-04-7f45a5eb61f3-320.webp 320w, /images/optimized/villa-room-1-04-7f45a5eb61f3-640.webp 640w, /images/optimized/villa-room-1-04-7f45a5eb61f3-960.webp 960w, /images/optimized/villa-room-1-04-7f45a5eb61f3-1280.webp 1280w",
+  "ocean-nomad-balcony-room-imsouane": {
+    "src": "/images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-320.webp 320w, /images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-640.webp 640w, /images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-960.webp 960w, /images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-1-04-7f45a5eb61f3-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-320.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-640.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-960.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-1-04-7f45a5eb61f3-1280.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-room-imsouane-ed8be8409195-1280.webp"
       }
     ]
   },
-  "villa-room-1-05": {
-    "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-1280.webp",
-    "srcSet": "/images/optimized/villa-room-1-05-cc897a02a3a4-320.webp 320w, /images/optimized/villa-room-1-05-cc897a02a3a4-640.webp 640w, /images/optimized/villa-room-1-05-cc897a02a3a4-960.webp 960w, /images/optimized/villa-room-1-05-cc897a02a3a4-1280.webp 1280w",
+  "ocean-nomad-balcony-street-view-imsouane": {
+    "src": "/images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-320.webp 320w, /images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-640.webp 640w, /images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-960.webp 960w, /images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-1-05-cc897a02a3a4-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-320.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-640.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-960.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-1-05-cc897a02a3a4-1280.webp"
+        "src": "/images/optimized/ocean-nomad-balcony-street-view-imsouane-61fb45835f34-1280.webp"
       }
     ]
   },
-  "villa-room-2-01": {
-    "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-1280.webp",
-    "srcSet": "/images/optimized/villa-room-2-01-c13b8b7ee842-320.webp 320w, /images/optimized/villa-room-2-01-c13b8b7ee842-640.webp 640w, /images/optimized/villa-room-2-01-c13b8b7ee842-960.webp 960w, /images/optimized/villa-room-2-01-c13b8b7ee842-1280.webp 1280w",
+  "ocean-nomad-bunk-bed-storage-drawers-imsouane": {
+    "src": "/images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-320.webp 320w, /images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-640.webp 640w, /images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-960.webp 960w, /images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-2-01-c13b8b7ee842-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-320.webp"
+        "src": "/images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-640.webp"
+        "src": "/images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-960.webp"
+        "src": "/images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-2-01-c13b8b7ee842-1280.webp"
+        "src": "/images/optimized/ocean-nomad-bunk-bed-storage-drawers-imsouane-006fccf5dcee-1280.webp"
       }
     ]
   },
-  "villa-room-2-02": {
-    "src": "/images/optimized/villa-room-2-02-863847a827f4-1280.webp",
-    "srcSet": "/images/optimized/villa-room-2-02-863847a827f4-320.webp 320w, /images/optimized/villa-room-2-02-863847a827f4-640.webp 640w, /images/optimized/villa-room-2-02-863847a827f4-960.webp 960w, /images/optimized/villa-room-2-02-863847a827f4-1280.webp 1280w",
+  "ocean-nomad-cosy-room-doorway-imsouane": {
+    "src": "/images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-320.webp 320w, /images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-640.webp 640w, /images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-960.webp 960w, /images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-2-02-863847a827f4-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-2-02-863847a827f4-320.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-2-02-863847a827f4-640.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-2-02-863847a827f4-960.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-2-02-863847a827f4-1280.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-doorway-imsouane-27e296f607bb-1280.webp"
       }
     ]
   },
-  "villa-room-2-03": {
-    "src": "/images/optimized/villa-room-2-03-27e296f607bb-1280.webp",
-    "srcSet": "/images/optimized/villa-room-2-03-27e296f607bb-320.webp 320w, /images/optimized/villa-room-2-03-27e296f607bb-640.webp 640w, /images/optimized/villa-room-2-03-27e296f607bb-960.webp 960w, /images/optimized/villa-room-2-03-27e296f607bb-1280.webp 1280w",
+  "ocean-nomad-cosy-room-tiled-bathroom-imsouane": {
+    "src": "/images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-320.webp 320w, /images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-640.webp 640w, /images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-960.webp 960w, /images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-2-03-27e296f607bb-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-2-03-27e296f607bb-320.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-2-03-27e296f607bb-640.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-2-03-27e296f607bb-960.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-2-03-27e296f607bb-1280.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-tiled-bathroom-imsouane-c4cf8cea2763-1280.webp"
       }
     ]
   },
-  "villa-room-2-04": {
-    "src": "/images/optimized/villa-room-2-04-2901af59156f-1280.webp",
-    "srcSet": "/images/optimized/villa-room-2-04-2901af59156f-320.webp 320w, /images/optimized/villa-room-2-04-2901af59156f-640.webp 640w, /images/optimized/villa-room-2-04-2901af59156f-960.webp 960w, /images/optimized/villa-room-2-04-2901af59156f-1280.webp 1280w",
+  "ocean-nomad-cosy-room-washbasin-doorway-imsouane": {
+    "src": "/images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-320.webp 320w, /images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-640.webp 640w, /images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-960.webp 960w, /images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-2-04-2901af59156f-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-2-04-2901af59156f-320.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-2-04-2901af59156f-640.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-2-04-2901af59156f-960.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-2-04-2901af59156f-1280.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-washbasin-doorway-imsouane-2901af59156f-1280.webp"
       }
     ]
   },
-  "villa-room-2-05": {
-    "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-1280.webp",
-    "srcSet": "/images/optimized/villa-room-2-05-c4cf8cea2763-320.webp 320w, /images/optimized/villa-room-2-05-c4cf8cea2763-640.webp 640w, /images/optimized/villa-room-2-05-c4cf8cea2763-960.webp 960w, /images/optimized/villa-room-2-05-c4cf8cea2763-1280.webp 1280w",
+  "ocean-nomad-cosy-room-wooden-beds-imsouane": {
+    "src": "/images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-320.webp 320w, /images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-640.webp 640w, /images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-960.webp 960w, /images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-1280.webp 1280w",
     "width": 1280,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-2-05-c4cf8cea2763-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-320.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-640.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-960.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-960.webp"
       },
       {
         "width": 1280,
-        "src": "/images/optimized/villa-room-2-05-c4cf8cea2763-1280.webp"
+        "src": "/images/optimized/ocean-nomad-cosy-room-wooden-beds-imsouane-c13b8b7ee842-1280.webp"
       }
     ]
   },
-  "villa-room-3-01": {
-    "src": "/images/optimized/villa-room-3-01-134a4fb264a7-960.webp",
-    "srcSet": "/images/optimized/villa-room-3-01-134a4fb264a7-320.webp 320w, /images/optimized/villa-room-3-01-134a4fb264a7-640.webp 640w, /images/optimized/villa-room-3-01-134a4fb264a7-960.webp 960w",
+  "ocean-nomad-cosy-room-woven-details-imsouane": {
+    "src": "/images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-320.webp 320w, /images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-640.webp 640w, /images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-960.webp 960w, /images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/ocean-nomad-cosy-room-woven-details-imsouane-863847a827f4-1280.webp"
+      }
+    ]
+  },
+  "ocean-nomad-dormitory-bathroom-doorway-imsouane": {
+    "src": "/images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-320.webp 320w, /images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-640.webp 640w, /images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-960.webp 960w, /images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/ocean-nomad-dormitory-bathroom-doorway-imsouane-7f45a5eb61f3-1280.webp"
+      }
+    ]
+  },
+  "ocean-nomad-dormitory-bunk-beds-imsouane": {
+    "src": "/images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-320.webp 320w, /images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-640.webp 640w, /images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-960.webp 960w, /images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/ocean-nomad-dormitory-bunk-beds-imsouane-fa45546bebe8-1280.webp"
+      }
+    ]
+  },
+  "ocean-nomad-dormitory-terracotta-floor-imsouane": {
+    "src": "/images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-320.webp 320w, /images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-640.webp 640w, /images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-960.webp 960w, /images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/ocean-nomad-dormitory-terracotta-floor-imsouane-2a989e441bb9-1280.webp"
+      }
+    ]
+  },
+  "ocean-nomad-dormitory-tiled-shower-imsouane": {
+    "src": "/images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-1280.webp",
+    "srcSet": "/images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-320.webp 320w, /images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-640.webp 640w, /images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-960.webp 960w, /images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-1280.webp 1280w",
+    "width": 1280,
+    "height": 1280,
+    "thumbnail": "/images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-160.webp",
+    "variants": [
+      {
+        "width": 320,
+        "src": "/images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/ocean-nomad-dormitory-tiled-shower-imsouane-cc897a02a3a4-1280.webp"
+      }
+    ]
+  },
+  "ocean-nomad-double-bed-amber-window-imsouane": {
+    "src": "/images/optimized/ocean-nomad-double-bed-amber-window-imsouane-3e060bc4de06-960.webp",
+    "srcSet": "/images/optimized/ocean-nomad-double-bed-amber-window-imsouane-3e060bc4de06-320.webp 320w, /images/optimized/ocean-nomad-double-bed-amber-window-imsouane-3e060bc4de06-640.webp 640w, /images/optimized/ocean-nomad-double-bed-amber-window-imsouane-3e060bc4de06-960.webp 960w",
     "width": 960,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-3-01-134a4fb264a7-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-double-bed-amber-window-imsouane-3e060bc4de06-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-3-01-134a4fb264a7-320.webp"
+        "src": "/images/optimized/ocean-nomad-double-bed-amber-window-imsouane-3e060bc4de06-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-3-01-134a4fb264a7-640.webp"
+        "src": "/images/optimized/ocean-nomad-double-bed-amber-window-imsouane-3e060bc4de06-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-3-01-134a4fb264a7-960.webp"
+        "src": "/images/optimized/ocean-nomad-double-bed-amber-window-imsouane-3e060bc4de06-960.webp"
       }
     ]
   },
-  "villa-room-3-02": {
-    "src": "/images/optimized/villa-room-3-02-ac0558c3b0b0-960.webp",
-    "srcSet": "/images/optimized/villa-room-3-02-ac0558c3b0b0-320.webp 320w, /images/optimized/villa-room-3-02-ac0558c3b0b0-640.webp 640w, /images/optimized/villa-room-3-02-ac0558c3b0b0-960.webp 960w",
+  "ocean-nomad-double-single-room-imsouane": {
+    "src": "/images/optimized/ocean-nomad-double-single-room-imsouane-66e99af0ebe6-960.webp",
+    "srcSet": "/images/optimized/ocean-nomad-double-single-room-imsouane-66e99af0ebe6-320.webp 320w, /images/optimized/ocean-nomad-double-single-room-imsouane-66e99af0ebe6-640.webp 640w, /images/optimized/ocean-nomad-double-single-room-imsouane-66e99af0ebe6-960.webp 960w",
     "width": 960,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-3-02-ac0558c3b0b0-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-double-single-room-imsouane-66e99af0ebe6-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-3-02-ac0558c3b0b0-320.webp"
+        "src": "/images/optimized/ocean-nomad-double-single-room-imsouane-66e99af0ebe6-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-3-02-ac0558c3b0b0-640.webp"
+        "src": "/images/optimized/ocean-nomad-double-single-room-imsouane-66e99af0ebe6-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-3-02-ac0558c3b0b0-960.webp"
+        "src": "/images/optimized/ocean-nomad-double-single-room-imsouane-66e99af0ebe6-960.webp"
       }
     ]
   },
-  "villa-room-3-03": {
-    "src": "/images/optimized/villa-room-3-03-981ec8358e07-960.webp",
-    "srcSet": "/images/optimized/villa-room-3-03-981ec8358e07-320.webp 320w, /images/optimized/villa-room-3-03-981ec8358e07-640.webp 640w, /images/optimized/villa-room-3-03-981ec8358e07-960.webp 960w",
+  "ocean-nomad-double-single-room-shower-imsouane": {
+    "src": "/images/optimized/ocean-nomad-double-single-room-shower-imsouane-133c892ec0c5-960.webp",
+    "srcSet": "/images/optimized/ocean-nomad-double-single-room-shower-imsouane-133c892ec0c5-320.webp 320w, /images/optimized/ocean-nomad-double-single-room-shower-imsouane-133c892ec0c5-640.webp 640w, /images/optimized/ocean-nomad-double-single-room-shower-imsouane-133c892ec0c5-960.webp 960w",
     "width": 960,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-3-03-981ec8358e07-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-double-single-room-shower-imsouane-133c892ec0c5-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-3-03-981ec8358e07-320.webp"
+        "src": "/images/optimized/ocean-nomad-double-single-room-shower-imsouane-133c892ec0c5-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-3-03-981ec8358e07-640.webp"
+        "src": "/images/optimized/ocean-nomad-double-single-room-shower-imsouane-133c892ec0c5-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-3-03-981ec8358e07-960.webp"
+        "src": "/images/optimized/ocean-nomad-double-single-room-shower-imsouane-133c892ec0c5-960.webp"
       }
     ]
   },
-  "villa-room-3-04": {
-    "src": "/images/optimized/villa-room-3-04-6b0a35485a65-960.webp",
-    "srcSet": "/images/optimized/villa-room-3-04-6b0a35485a65-320.webp 320w, /images/optimized/villa-room-3-04-6b0a35485a65-640.webp 640w, /images/optimized/villa-room-3-04-6b0a35485a65-960.webp 960w",
+  "ocean-nomad-double-single-room-washbasin-imsouane": {
+    "src": "/images/optimized/ocean-nomad-double-single-room-washbasin-imsouane-dee37300d024-960.webp",
+    "srcSet": "/images/optimized/ocean-nomad-double-single-room-washbasin-imsouane-dee37300d024-320.webp 320w, /images/optimized/ocean-nomad-double-single-room-washbasin-imsouane-dee37300d024-640.webp 640w, /images/optimized/ocean-nomad-double-single-room-washbasin-imsouane-dee37300d024-960.webp 960w",
     "width": 960,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-3-04-6b0a35485a65-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-double-single-room-washbasin-imsouane-dee37300d024-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-3-04-6b0a35485a65-320.webp"
+        "src": "/images/optimized/ocean-nomad-double-single-room-washbasin-imsouane-dee37300d024-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-3-04-6b0a35485a65-640.webp"
+        "src": "/images/optimized/ocean-nomad-double-single-room-washbasin-imsouane-dee37300d024-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-3-04-6b0a35485a65-960.webp"
+        "src": "/images/optimized/ocean-nomad-double-single-room-washbasin-imsouane-dee37300d024-960.webp"
       }
     ]
   },
-  "villa-room-4-01": {
-    "src": "/images/optimized/villa-room-4-01-66e99af0ebe6-960.webp",
-    "srcSet": "/images/optimized/villa-room-4-01-66e99af0ebe6-320.webp 320w, /images/optimized/villa-room-4-01-66e99af0ebe6-640.webp 640w, /images/optimized/villa-room-4-01-66e99af0ebe6-960.webp 960w",
+  "ocean-nomad-single-bed-woven-decor-imsouane": {
+    "src": "/images/optimized/ocean-nomad-single-bed-woven-decor-imsouane-328f5bc970d4-960.webp",
+    "srcSet": "/images/optimized/ocean-nomad-single-bed-woven-decor-imsouane-328f5bc970d4-320.webp 320w, /images/optimized/ocean-nomad-single-bed-woven-decor-imsouane-328f5bc970d4-640.webp 640w, /images/optimized/ocean-nomad-single-bed-woven-decor-imsouane-328f5bc970d4-960.webp 960w",
     "width": 960,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-4-01-66e99af0ebe6-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-single-bed-woven-decor-imsouane-328f5bc970d4-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-4-01-66e99af0ebe6-320.webp"
+        "src": "/images/optimized/ocean-nomad-single-bed-woven-decor-imsouane-328f5bc970d4-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-4-01-66e99af0ebe6-640.webp"
+        "src": "/images/optimized/ocean-nomad-single-bed-woven-decor-imsouane-328f5bc970d4-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-4-01-66e99af0ebe6-960.webp"
+        "src": "/images/optimized/ocean-nomad-single-bed-woven-decor-imsouane-328f5bc970d4-960.webp"
       }
     ]
   },
-  "villa-room-4-02": {
-    "src": "/images/optimized/villa-room-4-02-3e060bc4de06-960.webp",
-    "srcSet": "/images/optimized/villa-room-4-02-3e060bc4de06-320.webp 320w, /images/optimized/villa-room-4-02-3e060bc4de06-640.webp 640w, /images/optimized/villa-room-4-02-3e060bc4de06-960.webp 960w",
+  "ocean-nomad-sunlit-room-amber-window-imsouane": {
+    "src": "/images/optimized/ocean-nomad-sunlit-room-amber-window-imsouane-134a4fb264a7-960.webp",
+    "srcSet": "/images/optimized/ocean-nomad-sunlit-room-amber-window-imsouane-134a4fb264a7-320.webp 320w, /images/optimized/ocean-nomad-sunlit-room-amber-window-imsouane-134a4fb264a7-640.webp 640w, /images/optimized/ocean-nomad-sunlit-room-amber-window-imsouane-134a4fb264a7-960.webp 960w",
     "width": 960,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-4-02-3e060bc4de06-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-sunlit-room-amber-window-imsouane-134a4fb264a7-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-4-02-3e060bc4de06-320.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-amber-window-imsouane-134a4fb264a7-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-4-02-3e060bc4de06-640.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-amber-window-imsouane-134a4fb264a7-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-4-02-3e060bc4de06-960.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-amber-window-imsouane-134a4fb264a7-960.webp"
       }
     ]
   },
-  "villa-room-4-03": {
-    "src": "/images/optimized/villa-room-4-03-328f5bc970d4-960.webp",
-    "srcSet": "/images/optimized/villa-room-4-03-328f5bc970d4-320.webp 320w, /images/optimized/villa-room-4-03-328f5bc970d4-640.webp 640w, /images/optimized/villa-room-4-03-328f5bc970d4-960.webp 960w",
+  "ocean-nomad-sunlit-room-entrance-imsouane": {
+    "src": "/images/optimized/ocean-nomad-sunlit-room-entrance-imsouane-6b0a35485a65-960.webp",
+    "srcSet": "/images/optimized/ocean-nomad-sunlit-room-entrance-imsouane-6b0a35485a65-320.webp 320w, /images/optimized/ocean-nomad-sunlit-room-entrance-imsouane-6b0a35485a65-640.webp 640w, /images/optimized/ocean-nomad-sunlit-room-entrance-imsouane-6b0a35485a65-960.webp 960w",
     "width": 960,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-4-03-328f5bc970d4-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-sunlit-room-entrance-imsouane-6b0a35485a65-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-4-03-328f5bc970d4-320.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-entrance-imsouane-6b0a35485a65-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-4-03-328f5bc970d4-640.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-entrance-imsouane-6b0a35485a65-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-4-03-328f5bc970d4-960.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-entrance-imsouane-6b0a35485a65-960.webp"
       }
     ]
   },
-  "villa-room-4-04": {
-    "src": "/images/optimized/villa-room-4-04-dee37300d024-960.webp",
-    "srcSet": "/images/optimized/villa-room-4-04-dee37300d024-320.webp 320w, /images/optimized/villa-room-4-04-dee37300d024-640.webp 640w, /images/optimized/villa-room-4-04-dee37300d024-960.webp 960w",
+  "ocean-nomad-sunlit-room-patterned-floor-imsouane": {
+    "src": "/images/optimized/ocean-nomad-sunlit-room-patterned-floor-imsouane-ac0558c3b0b0-960.webp",
+    "srcSet": "/images/optimized/ocean-nomad-sunlit-room-patterned-floor-imsouane-ac0558c3b0b0-320.webp 320w, /images/optimized/ocean-nomad-sunlit-room-patterned-floor-imsouane-ac0558c3b0b0-640.webp 640w, /images/optimized/ocean-nomad-sunlit-room-patterned-floor-imsouane-ac0558c3b0b0-960.webp 960w",
     "width": 960,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-4-04-dee37300d024-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-sunlit-room-patterned-floor-imsouane-ac0558c3b0b0-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-4-04-dee37300d024-320.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-patterned-floor-imsouane-ac0558c3b0b0-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-4-04-dee37300d024-640.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-patterned-floor-imsouane-ac0558c3b0b0-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-4-04-dee37300d024-960.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-patterned-floor-imsouane-ac0558c3b0b0-960.webp"
       }
     ]
   },
-  "villa-room-4-05": {
-    "src": "/images/optimized/villa-room-4-05-133c892ec0c5-960.webp",
-    "srcSet": "/images/optimized/villa-room-4-05-133c892ec0c5-320.webp 320w, /images/optimized/villa-room-4-05-133c892ec0c5-640.webp 640w, /images/optimized/villa-room-4-05-133c892ec0c5-960.webp 960w",
+  "ocean-nomad-sunlit-room-woven-decor-imsouane": {
+    "src": "/images/optimized/ocean-nomad-sunlit-room-woven-decor-imsouane-981ec8358e07-960.webp",
+    "srcSet": "/images/optimized/ocean-nomad-sunlit-room-woven-decor-imsouane-981ec8358e07-320.webp 320w, /images/optimized/ocean-nomad-sunlit-room-woven-decor-imsouane-981ec8358e07-640.webp 640w, /images/optimized/ocean-nomad-sunlit-room-woven-decor-imsouane-981ec8358e07-960.webp 960w",
     "width": 960,
     "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-4-05-133c892ec0c5-160.webp",
+    "thumbnail": "/images/optimized/ocean-nomad-sunlit-room-woven-decor-imsouane-981ec8358e07-160.webp",
     "variants": [
       {
         "width": 320,
-        "src": "/images/optimized/villa-room-4-05-133c892ec0c5-320.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-woven-decor-imsouane-981ec8358e07-320.webp"
       },
       {
         "width": 640,
-        "src": "/images/optimized/villa-room-4-05-133c892ec0c5-640.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-woven-decor-imsouane-981ec8358e07-640.webp"
       },
       {
         "width": 960,
-        "src": "/images/optimized/villa-room-4-05-133c892ec0c5-960.webp"
-      }
-    ]
-  },
-  "villa-room-5-01": {
-    "src": "/images/optimized/villa-room-5-01-ed8be8409195-1280.webp",
-    "srcSet": "/images/optimized/villa-room-5-01-ed8be8409195-320.webp 320w, /images/optimized/villa-room-5-01-ed8be8409195-640.webp 640w, /images/optimized/villa-room-5-01-ed8be8409195-960.webp 960w, /images/optimized/villa-room-5-01-ed8be8409195-1280.webp 1280w",
-    "width": 1280,
-    "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-5-01-ed8be8409195-160.webp",
-    "variants": [
-      {
-        "width": 320,
-        "src": "/images/optimized/villa-room-5-01-ed8be8409195-320.webp"
-      },
-      {
-        "width": 640,
-        "src": "/images/optimized/villa-room-5-01-ed8be8409195-640.webp"
-      },
-      {
-        "width": 960,
-        "src": "/images/optimized/villa-room-5-01-ed8be8409195-960.webp"
-      },
-      {
-        "width": 1280,
-        "src": "/images/optimized/villa-room-5-01-ed8be8409195-1280.webp"
-      }
-    ]
-  },
-  "villa-room-5-02": {
-    "src": "/images/optimized/villa-room-5-02-611c3a5550e1-1280.webp",
-    "srcSet": "/images/optimized/villa-room-5-02-611c3a5550e1-320.webp 320w, /images/optimized/villa-room-5-02-611c3a5550e1-640.webp 640w, /images/optimized/villa-room-5-02-611c3a5550e1-960.webp 960w, /images/optimized/villa-room-5-02-611c3a5550e1-1280.webp 1280w",
-    "width": 1280,
-    "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-5-02-611c3a5550e1-160.webp",
-    "variants": [
-      {
-        "width": 320,
-        "src": "/images/optimized/villa-room-5-02-611c3a5550e1-320.webp"
-      },
-      {
-        "width": 640,
-        "src": "/images/optimized/villa-room-5-02-611c3a5550e1-640.webp"
-      },
-      {
-        "width": 960,
-        "src": "/images/optimized/villa-room-5-02-611c3a5550e1-960.webp"
-      },
-      {
-        "width": 1280,
-        "src": "/images/optimized/villa-room-5-02-611c3a5550e1-1280.webp"
-      }
-    ]
-  },
-  "villa-room-5-03": {
-    "src": "/images/optimized/villa-room-5-03-98b7298ecc16-1280.webp",
-    "srcSet": "/images/optimized/villa-room-5-03-98b7298ecc16-320.webp 320w, /images/optimized/villa-room-5-03-98b7298ecc16-640.webp 640w, /images/optimized/villa-room-5-03-98b7298ecc16-960.webp 960w, /images/optimized/villa-room-5-03-98b7298ecc16-1280.webp 1280w",
-    "width": 1280,
-    "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-5-03-98b7298ecc16-160.webp",
-    "variants": [
-      {
-        "width": 320,
-        "src": "/images/optimized/villa-room-5-03-98b7298ecc16-320.webp"
-      },
-      {
-        "width": 640,
-        "src": "/images/optimized/villa-room-5-03-98b7298ecc16-640.webp"
-      },
-      {
-        "width": 960,
-        "src": "/images/optimized/villa-room-5-03-98b7298ecc16-960.webp"
-      },
-      {
-        "width": 1280,
-        "src": "/images/optimized/villa-room-5-03-98b7298ecc16-1280.webp"
-      }
-    ]
-  },
-  "villa-room-5-04": {
-    "src": "/images/optimized/villa-room-5-04-61fb45835f34-1280.webp",
-    "srcSet": "/images/optimized/villa-room-5-04-61fb45835f34-320.webp 320w, /images/optimized/villa-room-5-04-61fb45835f34-640.webp 640w, /images/optimized/villa-room-5-04-61fb45835f34-960.webp 960w, /images/optimized/villa-room-5-04-61fb45835f34-1280.webp 1280w",
-    "width": 1280,
-    "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-5-04-61fb45835f34-160.webp",
-    "variants": [
-      {
-        "width": 320,
-        "src": "/images/optimized/villa-room-5-04-61fb45835f34-320.webp"
-      },
-      {
-        "width": 640,
-        "src": "/images/optimized/villa-room-5-04-61fb45835f34-640.webp"
-      },
-      {
-        "width": 960,
-        "src": "/images/optimized/villa-room-5-04-61fb45835f34-960.webp"
-      },
-      {
-        "width": 1280,
-        "src": "/images/optimized/villa-room-5-04-61fb45835f34-1280.webp"
-      }
-    ]
-  },
-  "villa-room-5-05": {
-    "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-1280.webp",
-    "srcSet": "/images/optimized/villa-room-5-05-d3c0ee3a315b-320.webp 320w, /images/optimized/villa-room-5-05-d3c0ee3a315b-640.webp 640w, /images/optimized/villa-room-5-05-d3c0ee3a315b-960.webp 960w, /images/optimized/villa-room-5-05-d3c0ee3a315b-1280.webp 1280w",
-    "width": 1280,
-    "height": 1280,
-    "thumbnail": "/images/optimized/villa-room-5-05-d3c0ee3a315b-160.webp",
-    "variants": [
-      {
-        "width": 320,
-        "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-320.webp"
-      },
-      {
-        "width": 640,
-        "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-640.webp"
-      },
-      {
-        "width": 960,
-        "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-960.webp"
-      },
-      {
-        "width": 1280,
-        "src": "/images/optimized/villa-room-5-05-d3c0ee3a315b-1280.webp"
+        "src": "/images/optimized/ocean-nomad-sunlit-room-woven-decor-imsouane-981ec8358e07-960.webp"
       }
     ]
   }

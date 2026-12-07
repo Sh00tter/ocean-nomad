@@ -26,11 +26,13 @@ The `approved` flag enables display of duration, inclusions and price. Published
 
 ## Room photographs
 
-1. Put an owner-approved image in `public/images/rooms/`, using a unique filename with lowercase letters, digits and hyphens. Existing source photographs are in `src/assets/images/`. Supported formats are JPEG, PNG, WebP and AVIF.
+1. Put an owner-approved image in `public/images/rooms/`, using a unique descriptive filename with lowercase letters, digits and hyphens, such as `ocean-nomad-balcony-room-imsouane.jpg`. Include a location only when it is confirmed for the photograph. Existing stock/mood images in `src/assets/images/` use subject descriptions with an `illustration` suffix, without an unverified place name. Supported formats are JPEG, PNG, WebP and AVIF.
 2. Under `photos`, add the filename without its extension as the key. Give it an `alt` object containing accurate `en` and `fr` descriptions, and an `illustrative` boolean.
 3. Keep `illustrative: true` for stock or mood photographs. Set it to `false` only for an actual property photograph that the owner has approved for use. A gallery containing any illustrative photo retains its warning.
 4. Add the image name to the room's `images` array in the desired order. Do not enter file paths or remote URLs.
 5. Run `npm run images`, then `npm run content:check`. The first command creates hashed responsive WebP images; the second checks descriptions and references.
+
+The source filename becomes the image key and the prefix of each public WebP filename. If you rename a source, update its `photos` key, room `images` arrays, any direct component references and [photo provenance](photo-sources.json), then regenerate. Booking room IDs such as `room-5` are separate and should stay stable. Keep alt text accurate in each language; a filename does not replace the description.
 
 The `photos` section currently describes room galleries. Other page photographs and their descriptions remain in the corresponding Astro sections. Global development notices, founder copy, facilities, activities and privacy text still require their own owner review; approving a catalogue entry does not approve the whole website.
 

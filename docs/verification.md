@@ -2,6 +2,19 @@
 
 Latest verification: 7 December 2026 (Africa/Casablanca); earlier checks are dated below. Dependency installation and the first design checks began on 2 December. Environment: Windows PowerShell, Node 24.13.0, npm 11.6.2.
 
+## Descriptive image filename follow-up
+
+Verified on 7 December 2026:
+
+- Renamed 33 source photographs, 165 responsive WebP files and one branded social image. SHA-256 verification confirmed all 199 image files retained exactly the same bytes. `npm run images` reported zero generated and 165 reused outputs from 33 sources.
+- Catalogue checks and Astro/TypeScript diagnostics passed with zero errors, warnings or hints. The production build succeeded and all 34 tests passed using the renamed photo keys and URLs.
+- All 166 optimized-image/social-card URLs returned HTTP 200 and an image content type from the production preview server.
+- Browser checks passed all 12 EN/FR pages at 320 and 390 pixels, with one H1 per page, no broken loaded images, no page overflow and no browser errors. French booking room preference restoration remained functional.
+- The optional stock downloader exited without downloading or rewriting provenance when all nine source files were present. It now reads the current names/URLs from `docs/photo-sources.json`.
+- Source and component references were checked for old room asset names and the old social URL. `git diff --check` passed. No dependencies, image pixels or live hosting settings changed.
+
+The guarded rename plan and byte-check CSV are ignored artifacts in `output/image-filename-update/`. SEO guidance and the applied examples are in [keyword-research.md](keyword-research.md). No live image rankings or traffic gains were measured.
+
 ## Keyword research and website copy follow-up
 
 Verified on 7 December 2026 after applying researched Imsouane, Taghazout and Morocco surf themes:

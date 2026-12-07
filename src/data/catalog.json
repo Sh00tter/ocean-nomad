@@ -1,195 +1,195 @@
 {
   "photos": {
-    "room": {
+    "double-bed-bedroom-illustration": {
       "alt": {
         "en": "A warmly lit bedroom with a double bed and a garden-facing window",
         "fr": "Une chambre à la lumière chaude avec un lit double et une fenêtre sur un jardin"
       },
       "illustrative": true
     },
-    "interior": {
+    "living-room-sofas-plants-illustration": {
       "alt": {
         "en": "A bright living room with sofas, plants and large windows",
         "fr": "Un salon lumineux avec des canapés, des plantes et de grandes fenêtres"
       },
       "illustrative": true
     },
-    "coast": {
+    "surfer-riding-turquoise-wave-illustration": {
       "alt": {
         "en": "A surfer riding a turquoise wave",
         "fr": "Un surfeur sur une vague turquoise"
       },
       "illustrative": true
     },
-    "sunset": {
+    "pink-sunset-rocky-shore-illustration": {
       "alt": {
         "en": "Pink sunset light over a rocky shoreline",
         "fr": "La lumière rose du couchant sur un rivage rocheux"
       },
       "illustrative": true
     },
-    "villa-room-1-01": {
+    "ocean-nomad-dormitory-bunk-beds-imsouane": {
       "alt": {
         "en": "White bunk beds beneath curtained windows and a woven pendant light",
         "fr": "Des lits superposés blancs sous des fenêtres à rideaux et une suspension tressée"
       },
       "illustrative": false
     },
-    "villa-room-1-02": {
+    "ocean-nomad-dormitory-terracotta-floor-imsouane": {
       "alt": {
         "en": "The dormitory’s bunk beds and warm terracotta-coloured floor",
         "fr": "Les lits superposés du dortoir et son sol aux teintes terre cuite"
       },
       "illustrative": false
     },
-    "villa-room-1-03": {
+    "ocean-nomad-bunk-bed-storage-drawers-imsouane": {
       "alt": {
         "en": "A white bunk bed with a ladder and storage drawers below",
         "fr": "Un lit superposé blanc avec une échelle et des tiroirs en dessous"
       },
       "illustrative": false
     },
-    "villa-room-1-04": {
+    "ocean-nomad-dormitory-bathroom-doorway-imsouane": {
       "alt": {
         "en": "A bunk bed beside the doorway to a blue-and-white tiled bathroom",
         "fr": "Un lit superposé près de la porte d’une salle d’eau carrelée en bleu et blanc"
       },
       "illustrative": false
     },
-    "villa-room-1-05": {
+    "ocean-nomad-dormitory-tiled-shower-imsouane": {
       "alt": {
         "en": "A shower with blue-and-white diamond-pattern tiles",
         "fr": "Une douche aux carreaux bleus et blancs en losanges"
       },
       "illustrative": false
     },
-    "villa-room-2-01": {
+    "ocean-nomad-cosy-room-wooden-beds-imsouane": {
       "alt": {
         "en": "Individual wooden beds beneath high windows and a woven pendant",
         "fr": "Des lits individuels en bois sous des fenêtres hautes et une suspension tressée"
       },
       "illustrative": false
     },
-    "villa-room-2-02": {
+    "ocean-nomad-cosy-room-woven-details-imsouane": {
       "alt": {
         "en": "White bedding, woven wall decorations and warm-toned floor tiles",
         "fr": "Du linge blanc, des décorations murales tressées et un carrelage aux tons chauds"
       },
       "illustrative": false
     },
-    "villa-room-2-03": {
+    "ocean-nomad-cosy-room-doorway-imsouane": {
       "alt": {
         "en": "Room two seen through its doorway, with individual wooden beds",
         "fr": "La chambre deux vue depuis sa porte, avec ses lits individuels en bois"
       },
       "illustrative": false
     },
-    "villa-room-2-04": {
+    "ocean-nomad-cosy-room-washbasin-doorway-imsouane": {
       "alt": {
         "en": "A bed beside the doorway to a washbasin area",
         "fr": "Un lit près de la porte d’un espace lavabo"
       },
       "illustrative": false
     },
-    "villa-room-2-05": {
+    "ocean-nomad-cosy-room-tiled-bathroom-imsouane": {
       "alt": {
         "en": "The blue-and-white tiled bathroom in the room two photo set",
         "fr": "La salle d’eau carrelée en bleu et blanc dans les photos de la chambre deux"
       },
       "illustrative": false
     },
-    "villa-room-3-01": {
+    "ocean-nomad-sunlit-room-amber-window-imsouane": {
       "alt": {
         "en": "Individual wooden beds, wall niches and a warm amber-coloured window",
         "fr": "Des lits individuels en bois, des niches murales et une fenêtre aux teintes ambrées"
       },
       "illustrative": false
     },
-    "villa-room-3-02": {
+    "ocean-nomad-sunlit-room-patterned-floor-imsouane": {
       "alt": {
         "en": "A bright room with white bedding and warm patterned floor tiles",
         "fr": "Une chambre lumineuse avec du linge blanc et un carrelage à motifs chaleureux"
       },
       "illustrative": false
     },
-    "villa-room-3-03": {
+    "ocean-nomad-sunlit-room-woven-decor-imsouane": {
       "alt": {
         "en": "Individual beds beneath woven wall decorations and a pendant light",
         "fr": "Des lits individuels sous des décorations murales tressées et une suspension"
       },
       "illustrative": false
     },
-    "villa-room-3-04": {
+    "ocean-nomad-sunlit-room-entrance-imsouane": {
       "alt": {
         "en": "The room three entrance framed by woven wall decorations",
         "fr": "L’entrée de la chambre trois entourée de décorations murales tressées"
       },
       "illustrative": false
     },
-    "villa-room-4-01": {
+    "ocean-nomad-double-single-room-imsouane": {
       "alt": {
         "en": "A double bed and a single bed in a bright room with warm floor tiles",
         "fr": "Un lit double et un lit simple dans une chambre lumineuse au carrelage chaleureux"
       },
       "illustrative": false
     },
-    "villa-room-4-02": {
+    "ocean-nomad-double-bed-amber-window-imsouane": {
       "alt": {
         "en": "A wooden double bed beneath woven wall accents and an amber window",
         "fr": "Un lit double en bois sous des décorations murales tressées et une fenêtre ambrée"
       },
       "illustrative": false
     },
-    "villa-room-4-03": {
+    "ocean-nomad-single-bed-woven-decor-imsouane": {
       "alt": {
         "en": "A wooden single bed against a white wall with colourful woven accents",
         "fr": "Un lit simple en bois contre un mur blanc décoré de touches tressées colorées"
       },
       "illustrative": false
     },
-    "villa-room-4-04": {
+    "ocean-nomad-double-single-room-washbasin-imsouane": {
       "alt": {
         "en": "A bed and the doorway to a washbasin area in room four",
         "fr": "Un lit et la porte d’un espace lavabo dans la chambre quatre"
       },
       "illustrative": false
     },
-    "villa-room-4-05": {
+    "ocean-nomad-double-single-room-shower-imsouane": {
       "alt": {
         "en": "A shower and blue-and-white diamond-pattern bathroom tiles",
         "fr": "Une douche et des carreaux de salle d’eau bleus et blancs en losanges"
       },
       "illustrative": false
     },
-    "villa-room-5-01": {
+    "ocean-nomad-balcony-room-imsouane": {
       "alt": {
         "en": "A double bed, built-in wall shelves and woven decorations in the balcony room",
         "fr": "Un lit double, des étagères murales et des décorations tressées dans la chambre avec balcon"
       },
       "illustrative": false
     },
-    "villa-room-5-02": {
+    "ocean-nomad-balcony-room-bedding-imsouane": {
       "alt": {
         "en": "White bedding and warm wood in the balcony room",
         "fr": "Du linge blanc et du bois chaleureux dans la chambre avec balcon"
       },
       "illustrative": false
     },
-    "villa-room-5-03": {
+    "ocean-nomad-balcony-room-entrance-imsouane": {
       "alt": {
         "en": "The balcony room seen from its doorway, with a double bed and woven accents",
         "fr": "La chambre avec balcon vue depuis sa porte, avec un lit double et des touches tressées"
       },
       "illustrative": false
     },
-    "villa-room-5-04": {
+    "ocean-nomad-balcony-street-view-imsouane": {
       "alt": {
         "en": "The room’s balcony overlooking the street and neighbouring buildings",
         "fr": "Le balcon de la chambre donnant sur la rue et les bâtiments voisins"
       },
       "illustrative": false
     },
-    "villa-room-5-05": {
+    "ocean-nomad-balcony-room-bathroom-imsouane": {
       "alt": {
         "en": "A blue-and-white tiled bathroom from the balcony room photo set",
         "fr": "Une salle d’eau carrelée en bleu et blanc dans les photos de la chambre avec balcon"
@@ -227,11 +227,11 @@
       "priceMAD": null,
       "priceDetails": null,
       "images": [
-        "villa-room-1-01",
-        "villa-room-1-02",
-        "villa-room-1-03",
-        "villa-room-1-04",
-        "villa-room-1-05"
+        "ocean-nomad-dormitory-bunk-beds-imsouane",
+        "ocean-nomad-dormitory-terracotta-floor-imsouane",
+        "ocean-nomad-bunk-bed-storage-drawers-imsouane",
+        "ocean-nomad-dormitory-bathroom-doorway-imsouane",
+        "ocean-nomad-dormitory-tiled-shower-imsouane"
       ]
     },
     {
@@ -263,11 +263,11 @@
       "priceMAD": null,
       "priceDetails": null,
       "images": [
-        "villa-room-2-01",
-        "villa-room-2-02",
-        "villa-room-2-03",
-        "villa-room-2-04",
-        "villa-room-2-05"
+        "ocean-nomad-cosy-room-wooden-beds-imsouane",
+        "ocean-nomad-cosy-room-woven-details-imsouane",
+        "ocean-nomad-cosy-room-doorway-imsouane",
+        "ocean-nomad-cosy-room-washbasin-doorway-imsouane",
+        "ocean-nomad-cosy-room-tiled-bathroom-imsouane"
       ]
     },
     {
@@ -299,10 +299,10 @@
       "priceMAD": null,
       "priceDetails": null,
       "images": [
-        "villa-room-3-01",
-        "villa-room-3-02",
-        "villa-room-3-03",
-        "villa-room-3-04"
+        "ocean-nomad-sunlit-room-amber-window-imsouane",
+        "ocean-nomad-sunlit-room-patterned-floor-imsouane",
+        "ocean-nomad-sunlit-room-woven-decor-imsouane",
+        "ocean-nomad-sunlit-room-entrance-imsouane"
       ]
     },
     {
@@ -334,11 +334,11 @@
       "priceMAD": null,
       "priceDetails": null,
       "images": [
-        "villa-room-4-01",
-        "villa-room-4-02",
-        "villa-room-4-03",
-        "villa-room-4-04",
-        "villa-room-4-05"
+        "ocean-nomad-double-single-room-imsouane",
+        "ocean-nomad-double-bed-amber-window-imsouane",
+        "ocean-nomad-single-bed-woven-decor-imsouane",
+        "ocean-nomad-double-single-room-washbasin-imsouane",
+        "ocean-nomad-double-single-room-shower-imsouane"
       ]
     },
     {
@@ -370,11 +370,11 @@
       "priceMAD": null,
       "priceDetails": null,
       "images": [
-        "villa-room-5-01",
-        "villa-room-5-02",
-        "villa-room-5-03",
-        "villa-room-5-04",
-        "villa-room-5-05"
+        "ocean-nomad-balcony-room-imsouane",
+        "ocean-nomad-balcony-room-bedding-imsouane",
+        "ocean-nomad-balcony-room-entrance-imsouane",
+        "ocean-nomad-balcony-street-view-imsouane",
+        "ocean-nomad-balcony-room-bathroom-imsouane"
       ]
     }
   ],

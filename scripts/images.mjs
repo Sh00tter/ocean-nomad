@@ -42,7 +42,7 @@ const serialized = JSON.stringify(manifest, null, 2) + '\n';
 const previous = await readFile(manifestPath, 'utf8').catch(() => '');
 if (previous !== serialized) await writeFile(manifestPath, serialized);
 // A branded social image avoids implying stock accommodation is the actual villa.
-const socialPath = 'public/social-card.png';
+const socialPath = 'public/ocean-nomad-imsouane-social-card.png';
 try { await access(socialPath); }
 catch {
   const svg = `<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg"><rect width="1200" height="630" fill="#F2EDE4"/><circle cx="1030" cy="110" r="240" fill="#A9C3C9"/><path d="M0 520Q150 400 300 520T600 520T900 520T1200 520" stroke="#A5BDB0" stroke-width="3" fill="none"/><text x="80" y="280" font-family="Georgia,serif" font-size="120" fill="#514034">ocean nomad</text><text x="88" y="355" font-family="sans-serif" font-size="27" letter-spacing="6" fill="#514034">IMSOUANE · MOROCCO</text><text x="88" y="430" font-family="Georgia,serif" font-size="36" font-style="italic" fill="#514034">Find your own rhythm.</text></svg>`;

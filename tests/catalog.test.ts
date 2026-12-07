@@ -26,7 +26,7 @@ test('catalogue rejects missing photos, descriptions and invalid prices or capac
   const missingPhoto = copy();
   missingPhoto.rooms[0].images = ['missing-photo'];
   assert.throws(() => parseCatalog(missingPhoto, images), /descriptions/);
-  assert.throws(() => parseCatalog(copy(), images.filter(image => image !== 'room')), /Optimized image is missing/);
+  assert.throws(() => parseCatalog(copy(), images.filter(image => image !== 'double-bed-bedroom-illustration')), /Optimized image is missing/);
   for (const priceMAD of [-1, Infinity, NaN, 123.456]) {
     const value = copy();
     Object.assign(value.packages[0], { priceMAD });
@@ -79,14 +79,14 @@ test('unapproved programme prices and inclusions stay out of rendered page conte
 test('room photo descriptions distinguish illustrative and owner-approved photographs', () => {
   for (const lang of ['en', 'fr'] as const) {
     const catalogue = parseCatalog(copy(), images);
-    const props = { lang, name: 'Test gallery', images: ['room'], photographs: catalogue.photos };
+    const props = { lang, name: 'Test gallery', images: ['double-bed-bedroom-illustration'], photographs: catalogue.photos };
     const illustrative = renderToStaticMarkup(createElement(RoomGallery, props));
-    assert.ok(illustrative.includes(catalogue.photos.room.alt[lang]));
+    assert.ok(illustrative.includes(catalogue.photos['double-bed-bedroom-illustration'].alt[lang]));
     const disclaimer = lang === 'fr' ? 'pas la chambre réelle' : 'not the actual room';
     assert.ok(illustrative.includes(disclaimer));
-    catalogue.photos.room.illustrative = false;
+    catalogue.photos['double-bed-bedroom-illustration'].illustrative = false;
     const approved = renderToStaticMarkup(createElement(RoomGallery, props));
-    assert.ok(approved.includes(catalogue.photos.room.alt[lang]));
+    assert.ok(approved.includes(catalogue.photos['double-bed-bedroom-illustration'].alt[lang]));
     assert.ok(!approved.includes(disclaimer));
   }
 });

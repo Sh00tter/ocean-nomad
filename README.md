@@ -71,7 +71,7 @@ The room photographs were supplied by the owner and show the villa. Surf/activit
 | `scripts/start.mjs` | Production HTTP server, headers, static caching and redirects |
 | `tests/` | Automated tests against an actual production server and isolated test storage |
 
-Replace source images with owner-approved photographs and run `npm run images`. Asset hashes depend on source bytes and settings, so unchanged outputs are reused. Build runs this automatically; no external photo downloads occur during a normal build. Update image descriptions when replacing photos.
+Replace source images with owner-approved photographs and run `npm run images`. Use short descriptive filenames, such as `ocean-nomad-balcony-room-imsouane.jpg`, with verified locations only. Generated WebP filenames retain that name plus a content hash and width. Asset hashes depend on source bytes and settings, so unchanged outputs are reused. Build runs this automatically; no external photo downloads occur during a normal build. Update image descriptions when replacing photos.
 
 Follow [the content editing guide](docs/editing-content.md) to add verified room details, programme inclusions and real prices. The same catalogue drives pages, booking selections and server validation. Development, diagnostics and builds check it automatically.
 
