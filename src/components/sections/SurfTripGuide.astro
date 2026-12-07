@@ -1,0 +1,52 @@
+---
+import { pathFor, type Lang } from '../../lib/routes';
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const fr = lang === 'fr';
+const source = fr ? 'https://explore-agadirsoussmassa.com/fr/surf-trip-maroc/' : 'https://explore-agadirsoussmassa.com/en/circuit-surf-trip-in-the-souss-massa/';
+const comparisons = [
+  { label: fr ? 'Les spots repères' : 'Surf landmarks', imsouane: fr ? 'La Baie et la Cathédrale.' : 'The Bay and Cathedral.', taghazout: fr ? 'Anchor Point, Killer Point et les spots de la côte.' : 'Anchor Point, Killer Point and breaks along the coast.' },
+  { label: fr ? 'À explorer' : 'What to explore', imsouane: fr ? 'La Baie est associée au longboard ; la Cathédrale est plus exposée à la houle.' : 'The Bay is associated with longboard surfing; Cathedral is more exposed to swell.', taghazout: fr ? 'Plusieurs point breaks connus, dont certains demandent de l’expérience.' : 'A choice of well-known point breaks, some demanding experience.' },
+  { label: fr ? 'Avant de réserver' : 'Before booking', imsouane: fr ? 'Comparez chambre, cours, matériel et conditions du séjour.' : 'Compare the room, lessons, equipment and stay terms.', taghazout: fr ? 'Vérifiez le lieu réel du camp et les déplacements vers les spots.' : 'Check the camp’s actual location and travel to the surf spots.' },
+];
+const questions = [
+  { question: fr ? 'Comment préparer des cours de surf débutant à Imsouane ?' : 'How do I plan beginner surf lessons in Imsouane?', answer: fr ? 'Indiquez votre expérience et votre aisance dans l’eau. Avant de réserver, demandez qui encadre les cours, la taille du groupe, le matériel prévu et la façon dont le spot est choisi selon les conditions. Les cours et prestations Ocean Nomad restent à confirmer pour vos dates.' : 'Share your experience and confidence in the water. Before booking, ask who teaches, how big the group is, what equipment is provided and how the spot is chosen for the conditions. Ocean Nomad lessons and inclusions still need confirmation for your dates.' },
+  { question: fr ? 'Et pour un séjour longboard à Imsouane ?' : 'What about a longboard surf trip to Imsouane?', answer: fr ? 'La Baie attire les amateurs de longboard. Pour préparer votre séjour, vérifiez les planches disponibles, les possibilités de cours et les conditions locales. Apportez-vous votre planche ou souhaitez-vous en louer une ? Précisez-le dans votre demande.' : 'The Bay attracts longboard surfers. When planning your stay, check board availability, coaching options and local conditions. Bringing your own board or hoping to rent one? Include that in your enquiry.' },
+  { question: fr ? 'Comment comparer les formules de surf camp au Maroc ?' : 'How do I compare surf camp packages in Morocco?', answer: fr ? 'Regardez le nombre de nuits, le type de chambre, les heures de cours, le matériel, les repas, les transports et les exclusions. Demandez le prix total et les conditions d’annulation par écrit. Chez Ocean Nomad, une demande sert à discuter de ces détails avant toute confirmation.' : 'Compare nights, room type, lesson hours, equipment, meals, transport and exclusions. Ask for the total price and cancellation terms in writing. An Ocean Nomad enquiry starts that conversation before any stay is confirmed.' },
+];
+---
+
+<section class="surf-trip-guide container section" id="imsouane-or-taghazout" aria-labelledby="surf-trip-heading">
+  <div class="section-heading"><div><span class="eyebrow">{fr ? 'Votre surf trip au Maroc' : 'Your Morocco surf trip'}</span><h2 id="surf-trip-heading">{fr ? 'Imsouane ou ' : 'Imsouane or '}<em>{fr ? 'Taghazout ?' : 'Taghazout?'}</em></h2></div><p>{fr ? 'Vous comparez les surf camps de Taghazout et les séjours à Imsouane ? Commencez par votre niveau et vos envies. La villa Ocean Nomad se trouve à Imsouane, au nord de Taghazout.' : 'Comparing surf camps in Taghazout with a stay in Imsouane? Start with your level and the trip you have in mind. Ocean Nomad’s villa is in Imsouane, north of Taghazout.'}</p></div>
+  <div class="comparison-scroll" role="region" aria-label={fr ? 'Comparer les destinations surf' : 'Compare the surf destinations'} tabindex="0">
+    <table><caption>{fr ? 'Deux destinations pour préparer votre séjour surf au Maroc' : 'Two destinations for planning your Morocco surf holiday'}</caption><thead><tr><th scope="col">{fr ? 'Votre voyage' : 'Your trip'}</th><th scope="col">Imsouane</th><th scope="col">Taghazout</th></tr></thead><tbody>{comparisons.map(item => <tr><th scope="row">{item.label}</th><td>{item.imsouane}</td><td>{item.taghazout}</td></tr>)}</tbody></table>
+  </div>
+  <p class="guide-source"><a href={source} target="_blank" rel="noopener noreferrer">{fr ? 'Repères des spots : guide régional Agadir Souss Massa' : 'Surf spot context: Agadir Souss Massa regional guide'}<span class="sr-only">{fr ? ' (nouvel onglet)' : ' (new tab)'}</span></a></p>
+  <div class="guide-questions"><div><h3>{fr ? 'Un séjour qui' : 'A surf trip that'}<br/><em>{fr ? 'vous ressemble.' : 'feels like you.'}</em></h3><p>{fr ? 'L’envie de débuter, le plaisir du longboard ou simplement une chambre pour votre voyage : partagez ce que vous recherchez.' : 'Your first lesson, a little longboard time or simply a room for your trip: tell us what you’re looking for.'}</p><a class="text-link" href={pathFor('accommodation', lang)}>{fr ? 'Voir les cinq chambres à Imsouane' : 'Explore the five rooms in Imsouane'}</a><a class="text-link" href={pathFor('book', lang)}>{fr ? 'Parlons de votre séjour surf' : 'Ask about your surf stay'}</a></div><div>{questions.map(item => <details class="faq"><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div></div>
+</section>
+
+<style>
+  .surf-trip-guide { border-block: 1px solid var(--line); scroll-margin-top: 2rem; background: #e8ebe2; }
+  .surf-trip-guide .section-heading > p { max-width: 30rem; }
+  .comparison-scroll { max-width: 100%; overflow-x: auto; scrollbar-width: thin; }
+  table { width: 100%; min-width: 540px; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; }
+  caption { text-align: left; font-size: .8125rem; margin-bottom: 1.25rem; color: #6b5c50; }
+  th, td { text-align: left; vertical-align: top; padding: 1.25rem 1rem; border-top: 1px solid var(--line); overflow-wrap: break-word; }
+  thead th { font-family: var(--font-editorial); font-size: 2rem; font-weight: 400; }
+  th:first-child { width: 24%; padding-left: 0; }
+  tbody th { font-weight: 500; font-size: .8125rem; }
+  .guide-source { font-size: .75rem; margin-top: 1rem; color: #6b5c50; }
+  .guide-source a { text-decoration: underline; text-underline-offset: 3px; }
+  .guide-questions { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(2rem, 6vw, 6rem); margin-top: 3rem; }
+  .guide-questions h3 { margin-bottom: 1.5rem; }
+  .guide-questions > div > p { font-size: .9375rem; margin-bottom: 1.5rem; }
+  .guide-questions > div > a { display: block; margin-top: .75rem; }
+  @media (max-width: 760px) {
+    .guide-questions { grid-template-columns: 1fr; }
+    table { min-width: 0; font-size: .8125rem; }
+    th, td { padding: 1rem .5rem; }
+    thead th { font-size: 1.5rem; }
+    tbody th { font-size: .75rem; }
+    caption { font-size: .75rem; }
+  }
+</style>

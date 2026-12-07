@@ -1,6 +1,19 @@
 # Verification performed
 
-Latest verification: 4 December 2026 (Africa/Casablanca); earlier checks are dated below. Dependency installation and the first design checks began on 2 December. Environment: Windows PowerShell, Node 24.13.0, npm 11.6.2.
+Latest verification: 7 December 2026 (Africa/Casablanca); earlier checks are dated below. Dependency installation and the first design checks began on 2 December. Environment: Windows PowerShell, Node 24.13.0, npm 11.6.2.
+
+## Keyword research and website copy follow-up
+
+Verified on 7 December 2026 after applying researched Imsouane, Taghazout and Morocco surf themes:
+
+- `npm run check` passed catalogue validation and reported zero Astro/TypeScript errors, warnings or hints.
+- Production build succeeded. All 34 existing tests passed against the final build after adjusting the comparison table for narrow screens. No dependencies were changed. The earlier project review on this date also returned zero npm audit vulnerabilities.
+- Browser checks against production passed all 12 pages at 320 and 390 pixels: HTTP 200, one H1, no page overflow, no broken loaded images and no browser errors. Existing French booking room preference restoration also passed.
+- The new static comparison on both Surf pages fit 320, 390, 768 and 1280 pixels without table overflow. The initial mobile layout required horizontal scrolling; it was changed to fit both destination columns and rechecked. Both homepage hero headings were checked at 320 pixels and were not clipped.
+- The French homepage comparison link reached `/fr/surf#imsouane-or-taghazout`; a native FAQ opened and showed its answer. Desktop and French mobile screenshots of the hero and comparison were inspected. Artifacts remain ignored under `output/playwright/seo-keywords-*`.
+- Regenerated the metadata reports and verified 12 unique CSV routes, current metadata and local documentation links. `git diff --check` passed.
+
+Research sources and applied keywords are recorded in [keyword-research.md](keyword-research.md). No domain, live indexing, search-volume dataset, ranking, organic traffic or live-service delivery was verified by this content change. Owner approval of programme details remains outstanding.
 
 ## Animated coastal map follow-up
 

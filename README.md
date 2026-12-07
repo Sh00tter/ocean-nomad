@@ -77,6 +77,6 @@ Follow [the content editing guide](docs/editing-content.md) to add verified room
 
 ## Before launch
 
-Read [the content checklist](docs/content-needed.md), [deployment instructions](docs/deployment.md), [storage and security notes](docs/security-and-operations.md) and [verification results](docs/verification.md). Start SEO work with [the strategy and 90-day plan](docs/seo-strategy.md); the page metadata map is available in [Markdown](docs/seo-map.md) and [CSV](docs/seo-map.csv). Regenerate the map after metadata changes with `npx tsx scripts/seo-map.ts`. Proposed headings in these reports are recommendations, not applied site changes.
+Read [the content checklist](docs/content-needed.md), [deployment instructions](docs/deployment.md), [storage and security notes](docs/security-and-operations.md) and [verification results](docs/verification.md). Start SEO work with [the strategy and 90-day plan](docs/seo-strategy.md) and [keyword research](docs/keyword-research.md); the page metadata map is available in [Markdown](docs/seo-map.md) and [CSV](docs/seo-map.csv). Regenerate the map after metadata changes with `npx tsx scripts/seo-map.ts`. Matching current/proposed fields are implemented; differing proposed headings remain recommendations.
 
 A live deployment and custom domain are not configured. The included Render blueprint provides a starting point for a Node web service with a persistent disk. A static-only host cannot run these forms or preserve JSONL submissions.

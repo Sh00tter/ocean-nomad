@@ -6,9 +6,18 @@ Saved on 7 December 2026, Africa/Casablanca.
 
 The project is already implemented in `C:\Users\marouan\Documents\ocean nomad`. Continue in this repository; do not recreate the starter. Read the original requirements in [prompt.md](../prompt.md) and the setup guide in [README.md](../README.md).
 
-The latest user request was an SEO strategy. This is saved in [seo-strategy.md](seo-strategy.md), with the refreshed [12-page metadata map](seo-map.md) and [CSV](seo-map.csv). Continue in this checkout. The earlier animated coastal map remains complete on Home, Surf and About in English and French.
+The latest user request was to research and use attractive Imsouane, Taghazout and surf keywords. This is implemented in the EN/FR pages and recorded in [keyword-research.md](keyword-research.md). The [strategy](seo-strategy.md), [12-page metadata map](seo-map.md) and [CSV](seo-map.csv) are current. Continue in this checkout. The earlier animated coastal map remains complete on Home, Surf and About in English and French.
 
-## Latest follow-up: project review and SEO strategy
+## Latest follow-up: researched keywords applied to the website
+
+- Researched English/French camp, lesson, accommodation, Morocco surf holiday, longboard and Imsouane-versus-Taghazout search themes. First-party camp pages establish offer vocabulary; official regional/ONMT tourism sources establish destination context. Priorities are qualitative; no search volumes or ranking forecasts were claimed.
+- Updated six titles, eight descriptions and eight H1s across Home, Accommodation, Surf and Activities in both languages. Home retains the editorial two-line serif hero, now “Surf & stay in Imsouane” / “Surf et séjour à Imsouane”. Added descriptive room/surf links and a homepage destination-comparison link.
+- Added static `SurfTripGuide.astro` to both Surf pages at `#imsouane-or-taghazout`: sourced destination table, beginner/longboard planning questions, native FAQ controls and links to rooms/enquiry. Ocean Nomad remains located in Imsouane; no Taghazout property or unapproved service, price or included transfer was claimed. Programme approval notices remain.
+- Refreshed the strategy, map generator, both maps and README; added the keyword research record. Matching current/proposed headings are implemented; About/Book heading proposals remain unapplied.
+- Verification: content/TypeScript/Astro checks passed; final production build succeeded; all 34 tests passed after the responsive table adjustment; all 12 pages fit 320/390 pixels; comparison tables fit EN/FR at 320/390/768/1280 pixels; hero headings were not clipped at 320 pixels; the French comparison link and FAQ worked. No browser errors. Local docs links and all 12 CSV routes checked; whitespace check passed. Ignored screenshots use `output/playwright/seo-keywords-*`.
+- No deployment, indexing submission, analytics or external-account changes. Real service details and launch configuration remain the next owner-dependent work.
+
+## Earlier follow-up: project review and SEO strategy
 
 - Rechecked the project on 7 December: production build succeeded; all 34 tests passed; content validation and Astro/TypeScript reported no errors, warnings or hints; npm audit reported zero vulnerabilities. Browser checks passed all 12 pages at 320 and 390 pixels, plus map selection, room deep links, lightbox keyboard/focus behavior and a French booking room preference. No browser errors were observed. Temporary browser/preview processes were closed.
 - Researched current English/French search samples, three first-party camp sites and official Google guidance. `docs/seo-strategy.md` covers page/topic ownership, owner-dependent content, guide briefs, technical launch checks, conditional Business Profile eligibility, a 90-day work schedule and measurement. It makes no volume or ranking forecasts.

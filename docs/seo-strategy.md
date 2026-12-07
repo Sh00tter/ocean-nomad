@@ -2,6 +2,8 @@
 
 Reviewed 7 December 2026, Africa/Casablanca. Scope: the existing 12 English/French pages. This is a working plan for the owner and developer; it does not publish content or configure external accounts.
 
+Keyword implementation follow-up: the owner subsequently asked to research and use Imsouane, Taghazout and surf terms. Home, Accommodation, Surf and Activities now have updated bilingual metadata/headings and relevant introductions. Surf includes a sourced Imsouane-or-Taghazout comparison and lesson/longboard planning answers; Home links to it. See [the research and implementation record](keyword-research.md). These copy changes do not approve the provisional surf offers or enable live indexing.
+
 ## Goal and immediate priority
 
 Attract travellers looking for an Imsouane surf stay, help them compare the actual rooms and approved offers, and turn relevant visits into qualified enquiries. A saved enquiry is not a confirmed booking.
@@ -35,7 +37,7 @@ Each pair serves the same need in the visitor's language. These are candidate ta
 | `/about` · `/fr/a-propos` | Ocean Nomad Imsouane · contact Ocean Nomad | Who runs it, where is it, and how do I contact them? | Contact or stay enquiry |
 | `/book` · `/fr/reservation` | Ocean Nomad booking · réservation Ocean Nomad | How do I request my dates? | Saved enquiry; owner follow-up |
 
-Home is the main camp overview; Surf explains lessons and programmes in depth. Accommodation owns room comparisons. Broad terms such as “surf retreat Morocco” are secondary future opportunities after a real retreat offer exists. Use the [12-page metadata map](seo-map.md) and [CSV](seo-map.csv) for supporting terms and current/proposed copy.
+Home is the main camp overview, with Morocco surf holiday context; Surf explains lesson planning and programmes in depth and helps visitors comparing Imsouane with Taghazout. Accommodation owns room comparisons. Broad terms such as “surf retreat Morocco” remain future opportunities after a real retreat offer exists. Use the [12-page metadata map](seo-map.md) and [CSV](seo-map.csv) for supporting terms and current/proposed copy.
 
 ## Content work in priority order
 
@@ -45,7 +47,7 @@ Home is the main camp overview; Surf explains lessons and programmes in depth. A
 | P0 | Complete Surf in EN/FR | Confirm lesson availability, levels served, instructor qualifications, session duration, group sizes, equipment, language, package inclusions/exclusions and price basis. Remove or retain concept labels according to actual approval |
 | P0 | Complete About and Book | Official name/contact, exact location, real owner/team story, enquiry process, booking/cancellation terms and approved privacy notice. Claims must match the operator's actual process |
 | P1 | Clarify the homepage | State the offering and Imsouane location near the top; link to rooms and surf using descriptive text. Retain the editorial design. Add approved reasons to choose the villa; use real shared-space/team/surf photography as supplied |
-| P1 | Improve headings and page answers | Review the proposed location-specific H1s in the map. An alternative is to keep the existing editorial H1 and add a descriptive H2/intro. Use natural wording, not repeated exact phrases. Titles should describe the actual page; Google may choose different result titles. [Google title guidance](https://developers.google.com/search/docs/appearance/title-link) |
+| P1 | Improve headings and page answers | Location-specific H1s are now implemented for Home, Accommodation, Surf and Activities. About/Book proposals remain unapplied. Use natural wording, not repeated exact phrases. Titles should describe the actual page; Google may choose different result titles. [Google title guidance](https://developers.google.com/search/docs/appearance/title-link) |
 | P1 | Make Activities useful | Separate confirmed Ocean Nomad services from independent visitor ideas. Explain practical arrangements only when verified. Add original local photographs and first-hand notes with review dates |
 
 Questions worth answering visibly on the relevant page: shared versus private room; bathrooms; what's included in a programme; who a lesson suits; whether equipment or transfers are included; how an enquiry becomes a confirmed stay. An owner-approved answer is required for each. Useful answers do not require adding FAQ structured data.

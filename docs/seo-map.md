@@ -1,18 +1,22 @@
 # Ocean Nomad SEO map
 
-Research reviewed: 7 December 2026 (Africa/Casablanca). Current title, description and H1 values come from the existing repository metadata, not a live Google listing. Proposed headings are recommendations and have not been applied. Titles and descriptions are retained pending owner-approved service details.
+Research reviewed: 7 December 2026 (Africa/Casablanca). Current title, description and H1 values reflect the applied keyword pass in the repository, not a live Google listing. Matching current/proposed fields are implemented; different proposed headings remain recommendations. Owner approval is still needed for service details.
 
 Read [the SEO strategy](seo-strategy.md) for priorities, content briefs, the launch checklist and measurement plan. Regenerate these Markdown/CSV reports with `npx tsx scripts/seo-map.ts` after metadata changes.
 
+The [keyword research and implementation record](keyword-research.md) explains the Imsouane, Taghazout and Morocco clusters, their intent and the copy changes.
+
 ## Research and limits
 
-English/French search samples and the first-party pages below suggest distinct camp, lesson/package and accommodation needs. This is a qualitative inference, not a search-volume study or a ranking audit. Home owns the main camp topic; Surf owns lessons and programmes. Broader Morocco retreat terms are a later opportunity after the offer is confirmed. Lesson, beginner and package targets are conditional on services actually offered. No volume, difficulty or ranking forecasts are supplied.
+English/French search samples and the first-party pages below suggest distinct camp, lesson/package and accommodation needs. This is a qualitative inference, not a search-volume study or a ranking audit. Home owns the main camp topic with Morocco surf holiday context; Surf owns lesson planning, longboard and the Imsouane-or-Taghazout comparison. Taghazout is a comparison destination, not Ocean Nomad’s address. Lesson planning copy does not promise approved instruction. No volume, difficulty or ranking forecasts are supplied.
 
 Primary sources reviewed:
 
 - [N’tona Surf Camp](https://ntonasurfcamp.com/): English camp, lessons and accommodation vocabulary.
 - [Olas French site](https://olassurfmorocco.com/fr/): camp overview and separate stay/yoga offers.
 - [The Little Kasbah programmes](https://www.thelittlekasbah.com/surf-camp-imsouane): concrete package and room information.
+- [Surf Berbere](https://surfberbere.com/): Taghazout surf camp and Morocco surf holiday vocabulary.
+- [Agadir Souss Massa regional surf guide](https://explore-agadirsoussmassa.com/en/circuit-surf-trip-in-the-souss-massa/): destination and spot context for the comparison.
 - [Google: localized versions](https://developers.google.com/search/docs/specialty/international/localized-versions): reciprocal language alternates.
 - [Google: title links](https://developers.google.com/search/docs/appearance/title-link): unique descriptive titles.
 - [Google: noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing): robots blocking alone does not guarantee exclusion from search.
@@ -28,15 +32,15 @@ With the current local configuration, HTML includes noindex and robots disallows
 ### EN /
 
 - Intent: Commercial investigation
-- Keywords: surf camp Imsouane; surf stay Imsouane
+- Keywords: surf camp Imsouane; surf camp Morocco; Morocco surf holiday
 - Priorities: Primary camp overview; clear Imsouane introduction; links to rooms and surf; approved differentiators and non-room photos
 - Internal links: /surf; /accommodation; /activities; /about; /book
-- Current title: Ocean Nomad | Surf Camp & Villa in Imsouane, Morocco
-- Proposed title (retained): Ocean Nomad | Surf Camp & Villa in Imsouane, Morocco
-- Current description: Find your own rhythm in Imsouane with Ocean Nomad. Explore a surf camp and villa concept on Morocco’s Atlantic coast and enquire about your stay.
-- Proposed description (retained): Find your own rhythm in Imsouane with Ocean Nomad. Explore a surf camp and villa concept on Morocco’s Atlantic coast and enquire about your stay.
-- Current H1: Find your own rhythm.
-- Proposed H1 (not applied): Your surf stay in Imsouane.
+- Current title: Surf Camp & Villa in Imsouane, Morocco | Ocean Nomad
+- Proposed title (retained): Surf Camp & Villa in Imsouane, Morocco | Ocean Nomad
+- Current description: Plan your Morocco surf holiday in Imsouane with Ocean Nomad. Explore five villa rooms, compare surf stay ideas and enquire about dates and availability.
+- Proposed description (retained): Plan your Morocco surf holiday in Imsouane with Ocean Nomad. Explore five villa rooms, compare surf stay ideas and enquire about dates and availability.
+- Current H1: Surf & stay in Imsouane.
+- Proposed H1 (implemented): Surf & stay in Imsouane.
 
 ### EN /accommodation
 
@@ -44,25 +48,25 @@ With the current local configuration, HTML includes noindex and robots disallows
 - Keywords: accommodation Imsouane; surf villa Imsouane; rooms Imsouane
 - Priorities: Keep five real room galleries; confirm names, occupancy, bathroom arrangements, amenities and price basis; useful room comparison
 - Internal links: /book; /surf; /about
-- Current title: Surf Villa & Accommodation in Imsouane | Ocean Nomad
-- Proposed title (retained): Surf Villa & Accommodation in Imsouane | Ocean Nomad
-- Current description: Step inside Ocean Nomad’s five villa rooms in Imsouane. Browse real photographs, explore the shared and balcony rooms, and enquire about your stay.
-- Proposed description (retained): Step inside Ocean Nomad’s five villa rooms in Imsouane. Browse real photographs, explore the shared and balcony rooms, and enquire about your stay.
-- Current H1: A slower kind of stay.
-- Proposed H1 (not applied): Five villa rooms in Imsouane.
+- Current title: Imsouane Accommodation & Surf Villa Rooms | Ocean Nomad
+- Proposed title (retained): Imsouane Accommodation & Surf Villa Rooms | Ocean Nomad
+- Current description: Looking for accommodation in Imsouane? Explore Ocean Nomad’s five villa rooms, from shared to balcony rooms, with real photos and pricing on enquiry.
+- Proposed description (retained): Looking for accommodation in Imsouane? Explore Ocean Nomad’s five villa rooms, from shared to balcony rooms, with real photos and pricing on enquiry.
+- Current H1: Your room in Imsouane.
+- Proposed H1 (implemented): Your room in Imsouane.
 
 ### EN /surf
 
 - Intent: Commercial investigation
-- Keywords: surf lessons Imsouane; beginner surf lessons Imsouane; Imsouane surf packages
-- Priorities: Target lesson/package queries only for approved services; verify levels, qualifications, equipment, duration, group sizes, inclusions and prices
+- Keywords: surf lessons Imsouane; beginner surf lessons Imsouane; Imsouane longboard; Imsouane or Taghazout; surf trip Morocco
+- Priorities: Lesson/longboard planning answers and Imsouane–Taghazout comparison implemented; confirm services, qualifications, equipment, duration, group sizes, inclusions and prices before promising offers
 - Internal links: /book; /activities; /accommodation
-- Current title: Surf Lessons & Surf Retreats in Imsouane | Ocean Nomad
-- Proposed title (retained): Surf Lessons & Surf Retreats in Imsouane | Ocean Nomad
-- Current description: Plan your surf experience in Imsouane, Morocco. Explore lesson and surf retreat concepts, yoga interests and the Bay, then request a tailored proposal.
-- Proposed description (retained): Plan your surf experience in Imsouane, Morocco. Explore lesson and surf retreat concepts, yoga interests and the Bay, then request a tailored proposal.
-- Current H1: Let the ocean set the pace.
-- Proposed H1 (not applied): Explore surfing in Imsouane.
+- Current title: Surf in Imsouane: Lessons & Surf Trip Ideas | Ocean Nomad
+- Proposed title (retained): Surf in Imsouane: Lessons & Surf Trip Ideas | Ocean Nomad
+- Current description: Planning surf lessons or a longboard trip in Imsouane? Explore the Bay, compare Imsouane and Taghazout, and ask about Ocean Nomad’s proposed surf stays.
+- Proposed description (retained): Planning surf lessons or a longboard trip in Imsouane? Explore the Bay, compare Imsouane and Taghazout, and ask about Ocean Nomad’s proposed surf stays.
+- Current H1: Surf in Imsouane, at your pace.
+- Proposed H1 (implemented): Surf in Imsouane, at your pace.
 
 ### EN /activities
 
@@ -72,10 +76,10 @@ With the current local configuration, HTML includes noindex and robots disallows
 - Internal links: /surf; /book; /about
 - Current title: Things to Do in Imsouane | Ocean Nomad Experiences
 - Proposed title (retained): Things to Do in Imsouane | Ocean Nomad Experiences
-- Current description: Explore ideas for your time in Imsouane: sandboarding, excursions, yoga, Moroccan food and Atlantic sunsets. Ask Ocean Nomad about current options.
-- Proposed description (retained): Explore ideas for your time in Imsouane: sandboarding, excursions, yoga, Moroccan food and Atlantic sunsets. Ask Ocean Nomad about current options.
-- Current H1: Beyond the breaking waves.
-- Proposed H1 (not applied): Things to do in Imsouane.
+- Current description: Explore things to do in Imsouane beyond surfing: Moroccan food, Atlantic sunsets, yoga and excursion ideas. Ask about options for your Morocco surf trip.
+- Proposed description (retained): Explore things to do in Imsouane beyond surfing: Moroccan food, Atlantic sunsets, yoga and excursion ideas. Ask about options for your Morocco surf trip.
+- Current H1: Things to do in Imsouane.
+- Proposed H1 (implemented): Things to do in Imsouane.
 
 ### EN /about
 
@@ -106,15 +110,15 @@ With the current local configuration, HTML includes noindex and robots disallows
 ### FR /fr
 
 - Intent: Commercial investigation
-- Keywords: surf camp Imsouane; séjour surf Imsouane
+- Keywords: surf camp Imsouane; surf camp Maroc; séjour surf Maroc
 - Priorities: Primary camp overview; clear Imsouane introduction; links to rooms and surf; approved differentiators and non-room photos
 - Internal links: /fr/surf; /fr/hebergement; /fr/activites; /fr/a-propos; /fr/reservation
-- Current title: Ocean Nomad | Surf Camp et Villa à Imsouane, Maroc
-- Proposed title (retained): Ocean Nomad | Surf Camp et Villa à Imsouane, Maroc
-- Current description: Trouvez votre rythme à Imsouane avec Ocean Nomad. Découvrez un projet de surf camp et de villa sur la côte atlantique du Maroc et préparez votre séjour.
-- Proposed description (retained): Trouvez votre rythme à Imsouane avec Ocean Nomad. Découvrez un projet de surf camp et de villa sur la côte atlantique du Maroc et préparez votre séjour.
-- Current H1: Trouvez votre propre rythme.
-- Proposed H1 (not applied): Votre séjour surf à Imsouane.
+- Current title: Surf Camp et Villa à Imsouane, Maroc | Ocean Nomad
+- Proposed title (retained): Surf Camp et Villa à Imsouane, Maroc | Ocean Nomad
+- Current description: Préparez votre séjour surf au Maroc à Imsouane avec Ocean Nomad. Découvrez cinq chambres de villa et nos idées de séjour, puis demandez les disponibilités.
+- Proposed description (retained): Préparez votre séjour surf au Maroc à Imsouane avec Ocean Nomad. Découvrez cinq chambres de villa et nos idées de séjour, puis demandez les disponibilités.
+- Current H1: Surf et séjour à Imsouane.
+- Proposed H1 (implemented): Surf et séjour à Imsouane.
 
 ### FR /fr/hebergement
 
@@ -122,25 +126,25 @@ With the current local configuration, HTML includes noindex and robots disallows
 - Keywords: hébergement Imsouane; villa surf Imsouane; chambres Imsouane
 - Priorities: Keep five real room galleries; confirm names, occupancy, bathroom arrangements, amenities and price basis; useful room comparison
 - Internal links: /fr/reservation; /fr/surf; /fr/a-propos
-- Current title: Villa Surf et Hébergement à Imsouane | Ocean Nomad
-- Proposed title (retained): Villa Surf et Hébergement à Imsouane | Ocean Nomad
-- Current description: Entrez dans les cinq chambres de la villa Ocean Nomad à Imsouane. Découvrez les photos, le dortoir et la chambre avec balcon, puis préparez votre séjour.
-- Proposed description (retained): Entrez dans les cinq chambres de la villa Ocean Nomad à Imsouane. Découvrez les photos, le dortoir et la chambre avec balcon, puis préparez votre séjour.
-- Current H1: Le goût de prendre son temps.
-- Proposed H1 (not applied): Cinq chambres de villa à Imsouane.
+- Current title: Chambres et Hébergement à Imsouane | Ocean Nomad
+- Proposed title (retained): Chambres et Hébergement à Imsouane | Ocean Nomad
+- Current description: Vous cherchez un hébergement à Imsouane ? Explorez les cinq chambres de la villa Ocean Nomad, du dortoir au balcon, avec photos réelles et tarifs sur demande.
+- Proposed description (retained): Vous cherchez un hébergement à Imsouane ? Explorez les cinq chambres de la villa Ocean Nomad, du dortoir au balcon, avec photos réelles et tarifs sur demande.
+- Current H1: Votre chambre à Imsouane.
+- Proposed H1 (implemented): Votre chambre à Imsouane.
 
 ### FR /fr/surf
 
 - Intent: Commercial investigation
-- Keywords: cours de surf Imsouane; cours de surf débutant Imsouane; stage surf Imsouane
-- Priorities: Target lesson/package queries only for approved services; verify levels, qualifications, equipment, duration, group sizes, inclusions and prices
+- Keywords: cours de surf Imsouane; cours de surf débutant Imsouane; longboard Imsouane; Taghazout ou Imsouane; surf trip Maroc
+- Priorities: Lesson/longboard planning answers and Imsouane–Taghazout comparison implemented; confirm services, qualifications, equipment, duration, group sizes, inclusions and prices before promising offers
 - Internal links: /fr/reservation; /fr/activites; /fr/hebergement
-- Current title: Cours de Surf et Séjours à Imsouane | Ocean Nomad
-- Proposed title (retained): Cours de Surf et Séjours à Imsouane | Ocean Nomad
-- Current description: Préparez votre expérience surf à Imsouane au Maroc. Explorez nos idées de cours, de séjours et de yoga, découvrez la Baie et demandez une proposition.
-- Proposed description (retained): Préparez votre expérience surf à Imsouane au Maroc. Explorez nos idées de cours, de séjours et de yoga, découvrez la Baie et demandez une proposition.
-- Current H1: Au rythme de l’océan.
-- Proposed H1 (not applied): Découvrez le surf à Imsouane.
+- Current title: Surf à Imsouane : Cours et Idées de Séjour | Ocean Nomad
+- Proposed title (retained): Surf à Imsouane : Cours et Idées de Séjour | Ocean Nomad
+- Current description: Envie de cours de surf ou de longboard à Imsouane ? Découvrez la Baie, comparez Imsouane et Taghazout et renseignez-vous sur nos projets de séjour surf.
+- Proposed description (retained): Envie de cours de surf ou de longboard à Imsouane ? Découvrez la Baie, comparez Imsouane et Taghazout et renseignez-vous sur nos projets de séjour surf.
+- Current H1: Le surf à Imsouane, à votre rythme.
+- Proposed H1 (implemented): Le surf à Imsouane, à votre rythme.
 
 ### FR /fr/activites
 
@@ -150,10 +154,10 @@ With the current local configuration, HTML includes noindex and robots disallows
 - Internal links: /fr/surf; /fr/reservation; /fr/a-propos
 - Current title: Que Faire à Imsouane ? | Expériences Ocean Nomad
 - Proposed title (retained): Que Faire à Imsouane ? | Expériences Ocean Nomad
-- Current description: Inspirez votre séjour à Imsouane : sandboard, excursions, yoga, cuisine marocaine et couchers de soleil. Renseignez-vous sur les activités disponibles.
-- Proposed description (retained): Inspirez votre séjour à Imsouane : sandboard, excursions, yoga, cuisine marocaine et couchers de soleil. Renseignez-vous sur les activités disponibles.
-- Current H1: L’aventure continue à terre.
-- Proposed H1 (not applied): Que faire à Imsouane ?
+- Current description: Que faire à Imsouane en dehors du surf ? Cuisine marocaine, couchers de soleil, yoga et idées d’excursions pour préparer votre séjour au Maroc.
+- Proposed description (retained): Que faire à Imsouane en dehors du surf ? Cuisine marocaine, couchers de soleil, yoga et idées d’excursions pour préparer votre séjour au Maroc.
+- Current H1: Que faire à Imsouane ?
+- Proposed H1 (implemented): Que faire à Imsouane ?
 
 ### FR /fr/a-propos
 
